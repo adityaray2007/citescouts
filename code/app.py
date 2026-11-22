@@ -22,13 +22,39 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom SaaS Theme Styling (Matching CoachPro: Soft mint sidebar & canvas, white cards, deep teal accents)
+# Custom SaaS Theme Styling (Matching CoachPro: Soft mint canvas & sidebar, white cards, deep teal accents)
 st.markdown("""
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
     html, body, [class*="css"] {
         font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    }
+
+    /* TOP HEADER FIX — Make the top bar completely transparent and seamless */
+    header[data-testid="stHeader"] {
+        background: transparent !important;
+        background-color: transparent !important;
+    }
+    .stApp > header {
+        background: transparent !important;
+        background-color: transparent !important;
+    }
+    div[data-testid="stDecoration"] {
+        display: none !important;
+    }
+    div[data-testid="stToolbar"] {
+        color: #0A4D54 !important;
+    }
+    header[data-testid="stHeader"] button {
+        color: #0A4D54 !important;
+    }
+
+    /* Container Spacing */
+    .block-container {
+        padding-top: 1.5rem !important;
+        padding-bottom: 3rem !important;
+        max-width: 95% !important;
     }
 
     /* Main background with subtle pastel gradient matching CoachPro reference */
@@ -41,8 +67,8 @@ st.markdown("""
 
     /* SIDEBAR STYLING — Exactly matching CoachPro soft mint aesthetic */
     section[data-testid="stSidebar"] {
-        background-color: #E6F3F2 !important;
-        background: linear-gradient(180deg, #E8F5F4 0%, #DFEFEB 100%) !important;
+        background-color: #E8F5F4 !important;
+        background: linear-gradient(180deg, #EBF6F5 0%, #DFEFEB 100%) !important;
         border-right: 1px solid rgba(13, 92, 99, 0.12) !important;
     }
     section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
@@ -65,15 +91,6 @@ st.markdown("""
         text-transform: uppercase !important;
         letter-spacing: 0.5px !important;
     }
-    section[data-testid="stSidebar"] .stSelectbox [data-baseweb="select"] {
-        background-color: #FFFFFF !important;
-        border: 1px solid #C4DEDB !important;
-        border-radius: 10px !important;
-    }
-    section[data-testid="stSidebar"] hr {
-        border-color: rgba(13, 92, 99, 0.12) !important;
-        margin: 16px 0 !important;
-    }
 
     /* Sidebar Menu Item Badges */
     .nav-item-active {
@@ -90,7 +107,7 @@ st.markdown("""
         box-shadow: 0 4px 12px rgba(13, 92, 99, 0.2);
     }
     .nav-item {
-        background: rgba(255, 255, 255, 0.6);
+        background: rgba(255, 255, 255, 0.65);
         color: #1A3E44 !important;
         padding: 9px 14px;
         border-radius: 12px;
@@ -100,7 +117,7 @@ st.markdown("""
         align-items: center;
         gap: 10px;
         margin-bottom: 6px;
-        border: 1px solid rgba(13, 92, 99, 0.06);
+        border: 1px solid rgba(13, 92, 99, 0.08);
     }
 
     /* Top Navigation Header */
@@ -177,7 +194,7 @@ st.markdown("""
         color: #6C8289;
     }
 
-    /* ALL LABELS IN MAIN AREA — Deep teal & completely readable */
+    /* ALL LABELS — Deep teal, 100% visible */
     label, .stSelectbox label, .stTextInput label, .stSlider label {
         color: #0A4D54 !important;
         font-weight: 700 !important;
@@ -187,23 +204,33 @@ st.markdown("""
         opacity: 1 !important;
     }
 
-    /* SaaS White Cards */
-    .saas-card {
-        background: #FFFFFF;
-        border: 1px solid rgba(13, 92, 99, 0.08);
-        border-radius: 20px;
-        padding: 24px;
-        box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04), 0 2px 6px rgba(0,0,0,0.02);
-        margin-bottom: 20px;
+    /* ALL SELECTBOXES & INPUTS — Pure White, readable dark text */
+    div[data-baseweb="select"] > div {
+        background-color: #FFFFFF !important;
+        color: #1A2E35 !important;
+        border: 1px solid #C4DEDB !important;
+        border-radius: 12px !important;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.02) !important;
     }
-    .saas-card-header {
-        font-size: 18px;
-        font-weight: 800;
-        color: #0A4D54;
-        margin-bottom: 14px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
+    div[data-baseweb="select"] * {
+        color: #1A2E35 !important;
+        font-weight: 600 !important;
+    }
+    div[data-baseweb="popover"], div[data-baseweb="menu"] {
+        background-color: #FFFFFF !important;
+        color: #1A2E35 !important;
+    }
+    .stTextInput input {
+        border-radius: 12px !important;
+        border: 1px solid #C4DEDB !important;
+        background-color: #FFFFFF !important;
+        color: #1A2E35 !important;
+        font-size: 14.5px !important;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.02) !important;
+    }
+    .stTextInput input:focus {
+        border-color: #0D5C63 !important;
+        box-shadow: 0 0 0 3px rgba(13, 92, 99, 0.15) !important;
     }
 
     /* Metric Cards Grid matching CoachPro reference */
@@ -268,7 +295,7 @@ st.markdown("""
     /* Tabs Styling */
     .stTabs [data-baseweb="tab-list"] {
         gap: 8px;
-        background: rgba(255, 255, 255, 0.8) !important;
+        background: rgba(255, 255, 255, 0.85) !important;
         padding: 6px !important;
         border-radius: 14px !important;
         border: 1px solid rgba(13, 92, 99, 0.08) !important;
@@ -307,20 +334,6 @@ st.markdown("""
     .stButton>button:hover {
         transform: translateY(-1px) !important;
         box-shadow: 0 8px 20px rgba(13, 92, 99, 0.35) !important;
-    }
-
-    /* Input Fields */
-    .stTextInput input, .stSelectbox [data-baseweb="select"] {
-        border-radius: 12px !important;
-        border: 1px solid #C4DEDB !important;
-        background-color: #FFFFFF !important;
-        color: #1A2E35 !important;
-        font-size: 14.5px !important;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.02) !important;
-    }
-    .stTextInput input:focus {
-        border-color: #0D5C63 !important;
-        box-shadow: 0 0 0 3px rgba(13, 92, 99, 0.15) !important;
     }
 
     /* Audit Badges */
@@ -436,7 +449,7 @@ preset_options = {
 }
 
 st.markdown("""
-<div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 8px;">
+<div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 6px;">
     🎯 Research Inquiry Setup
 </div>
 """, unsafe_allow_html=True)
@@ -539,32 +552,48 @@ else:
 
     # Tab 1: P1 Query Planner
     with tab1:
-        st.markdown('<div class="saas-card">', unsafe_allow_html=True)
-        st.markdown('<div class="saas-card-header">🗺️ Stage 1: Inquiry Decomposition Plan (Prompt P1)</div>', unsafe_allow_html=True)
-        st.write(f"**Primary Inquiry:** *\"{plan['master_question']}\"*")
-        st.caption("Prompt P1 breaks the inquiry into 3 orthogonal sub-questions with academic search keywords, preventing topic drift.")
-
-        col1, col2, col3 = st.columns(3)
-        for i, sub in enumerate(plan["decomposed_queries"]):
-            target_col = [col1, col2, col3][i]
-            with target_col:
-                st.markdown(f"""
-                <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px; height: 100%;">
-                    <div style="font-size: 12px; font-weight: 800; color: #0D5C63; text-transform: uppercase; margin-bottom: 6px;">Sub-Investigation #{sub['id']}</div>
-                    <div style="font-size: 16px; font-weight: 700; color: #0B3C42; margin-bottom: 8px;">{sub['facet']}</div>
-                    <div style="font-size: 13.5px; color: #475569; line-height: 1.5; margin-bottom: 12px;">{sub['sub_question']}</div>
-                    <div style="background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 12px; font-family: monospace; font-size: 12px; color: #0D5C63;">
-                        🔑 {', '.join(sub['search_keywords'])}
+        st.markdown(f"""
+        <div style="background: #FFFFFF; border: 1px solid rgba(13, 92, 99, 0.08); border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04); margin-bottom: 20px;">
+            <div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 6px;">🗺️ Stage 1: Inquiry Decomposition Plan (Prompt P1)</div>
+            <div style="font-size: 14.5px; color: #1A3E44; margin-bottom: 4px;"><b>Primary Inquiry:</b> <i>"{plan['master_question']}"</i></div>
+            <div style="font-size: 13px; color: #557279; margin-bottom: 20px;">Prompt P1 breaks the inquiry into 3 orthogonal sub-questions with academic search keywords, preventing topic drift.</div>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+                <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px;">
+                    <div style="font-size: 12px; font-weight: 800; color: #0D5C63; text-transform: uppercase; margin-bottom: 6px;">Sub-Investigation #1</div>
+                    <div style="font-size: 15px; font-weight: 700; color: #0B3C42; margin-bottom: 8px;">{plan['decomposed_queries'][0]['facet']}</div>
+                    <div style="font-size: 13px; color: #475569; line-height: 1.5; margin-bottom: 12px;">{plan['decomposed_queries'][0]['sub_question']}</div>
+                    <div style="background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 12px; font-family: monospace; font-size: 11.5px; color: #0D5C63;">
+                        🔑 {', '.join(plan['decomposed_queries'][0]['search_keywords'])}
                     </div>
                 </div>
-                """, unsafe_allow_html=True)
-        st.markdown('</div>', unsafe_allow_html=True)
+                <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px;">
+                    <div style="font-size: 12px; font-weight: 800; color: #0D5C63; text-transform: uppercase; margin-bottom: 6px;">Sub-Investigation #2</div>
+                    <div style="font-size: 15px; font-weight: 700; color: #0B3C42; margin-bottom: 8px;">{plan['decomposed_queries'][1]['facet']}</div>
+                    <div style="font-size: 13px; color: #475569; line-height: 1.5; margin-bottom: 12px;">{plan['decomposed_queries'][1]['sub_question']}</div>
+                    <div style="background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 12px; font-family: monospace; font-size: 11.5px; color: #0D5C63;">
+                        🔑 {', '.join(plan['decomposed_queries'][1]['search_keywords'])}
+                    </div>
+                </div>
+                <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 14px; padding: 18px;">
+                    <div style="font-size: 12px; font-weight: 800; color: #0D5C63; text-transform: uppercase; margin-bottom: 6px;">Sub-Investigation #3</div>
+                    <div style="font-size: 15px; font-weight: 700; color: #0B3C42; margin-bottom: 8px;">{plan['decomposed_queries'][2]['facet']}</div>
+                    <div style="font-size: 13px; color: #475569; line-height: 1.5; margin-bottom: 12px;">{plan['decomposed_queries'][2]['sub_question']}</div>
+                    <div style="background: #FFFFFF; border: 1px solid #CBD5E1; border-radius: 8px; padding: 8px 12px; font-family: monospace; font-size: 11.5px; color: #0D5C63;">
+                        🔑 {', '.join(plan['decomposed_queries'][2]['search_keywords'])}
+                    </div>
+                </div>
+            </div>
+        </div>
+        """, unsafe_allow_html=True)
 
     # Tab 2: P2 Evidence Extractor
     with tab2:
-        st.markdown('<div class="saas-card">', unsafe_allow_html=True)
-        st.markdown('<div class="saas-card-header">📚 Stage 2: Grounded Evidence Cards (Prompt P2)</div>', unsafe_allow_html=True)
-        st.caption("Prompt P2 extracts empirical findings and verbatim quotes directly from primary literature, binding each to verified metadata.")
+        st.markdown(f"""
+        <div style="background: #FFFFFF; border: 1px solid rgba(13, 92, 99, 0.08); border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04); margin-bottom: 20px;">
+            <div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 6px;">📚 Stage 2: Grounded Evidence Cards (Prompt P2)</div>
+            <div style="font-size: 13px; color: #557279; margin-bottom: 16px;">Prompt P2 extracts empirical findings and verbatim quotes directly from primary literature, binding each to verified metadata.</div>
+        </div>
+        """, unsafe_allow_html=True)
 
         for card in evidence:
             with st.expander(f"Source [{card['source_id']}] — {card['source_title']} ({card['source_year']})", expanded=True):
@@ -579,34 +608,34 @@ else:
                 st.markdown("**Extracted Factual Findings:**")
                 for f in card["findings"]:
                     st.markdown(f"- **[{f['data_type']}]** {f['statement']}")
-        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 3: P3 Report Generator
     with tab3:
-        st.markdown('<div class="saas-card">', unsafe_allow_html=True)
-        st.markdown('<div class="saas-card-header">📝 Stage 3: Synthesized Research Brief (Prompt P3)</div>', unsafe_allow_html=True)
-        st.caption("Prompt P3 synthesizes a concise, structured report using ONLY verified evidence cards. Every statement includes an inline [n] tag and Fact/Interpretation label.")
-
         st.markdown(f"""
-        <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 24px; line-height: 1.7; font-size: 15px;">
-            {report.replace(chr(10), '<br/>')}
+        <div style="background: #FFFFFF; border: 1px solid rgba(13, 92, 99, 0.08); border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04); margin-bottom: 20px;">
+            <div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 6px;">📝 Stage 3: Synthesized Research Brief (Prompt P3)</div>
+            <div style="font-size: 13px; color: #557279; margin-bottom: 16px;">Prompt P3 synthesizes a concise, structured report using ONLY verified evidence cards. Every statement includes an inline [n] tag and Fact/Interpretation label.</div>
+            <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 14px; padding: 20px; line-height: 1.7; font-size: 15px;">
+                {report.replace(chr(10), '<br/>')}
+            </div>
         </div>
         """, unsafe_allow_html=True)
 
-        st.write("")
         st.download_button(
             label="📥 Download Verified Report (.md)",
             data=report,
             file_name="CiteScout_Verified_Report.md",
             mime="text/markdown"
         )
-        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 4: P4 NLI Claim Verifier
     with tab4:
-        st.markdown('<div class="saas-card">', unsafe_allow_html=True)
-        st.markdown('<div class="saas-card-header">🛡️ Stage 4: Autonomous Citation Audit & NLI Entailment (Prompt P4)</div>', unsafe_allow_html=True)
-        st.caption("Prompt P4 acts as an independent NLI judge: atomizing each sentence, matching it with the referenced source text, and computing premise-hypothesis entailment.")
+        st.markdown(f"""
+        <div style="background: #FFFFFF; border: 1px solid rgba(13, 92, 99, 0.08); border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04); margin-bottom: 20px;">
+            <div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 6px;">🛡️ Stage 4: Autonomous Citation Audit & NLI Entailment (Prompt P4)</div>
+            <div style="font-size: 13px; color: #557279; margin-bottom: 16px;">Prompt P4 acts as an independent NLI judge: atomizing each sentence, matching it with the referenced source text, and computing premise-hypothesis entailment.</div>
+        </div>
+        """, unsafe_allow_html=True)
 
         for c in audit["claims"]:
             badge_html = '<span class="badge-supported">✅ SUPPORTED</span>' if c["verdict"] == "SUPPORTED" else '<span class="badge-partial">⚠️ PARTIALLY SUPPORTED</span>'
@@ -623,14 +652,9 @@ else:
                 </div>
             </div>
             """, unsafe_allow_html=True)
-        st.markdown('</div>', unsafe_allow_html=True)
 
     # Tab 5: Benchmark Test Suite
     with tab5:
-        st.markdown('<div class="saas-card">', unsafe_allow_html=True)
-        st.markdown('<div class="saas-card-header">🧪 Milestone 2 Benchmark Test Suite (12 Cases)</div>', unsafe_allow_html=True)
-        st.caption("Evaluates CiteScout across 7 Normal cases, 3 Edge cases (conflicting literature, data scarcity, multilingual), and 2 Invalid/adversarial cases.")
-
         test_file = os.path.join(os.path.dirname(__file__), "..", "test-data", "test_cases.json")
         if os.path.exists(test_file):
             with open(test_file, "r") as tf:
@@ -651,23 +675,26 @@ else:
                 """
 
             st.markdown(f"""
-            <table style="width: 100%; border-collapse: collapse; background: #FFFFFF; border-radius: 12px; overflow: hidden; border: 1px solid #E2E8F0;">
-                <thead style="background: #F8FAFC; color: #0B3C42; font-size: 13px; text-transform: uppercase;">
-                    <tr>
-                        <th style="padding: 12px; text-align: left;">#</th>
-                        <th style="padding: 12px; text-align: left;">Input</th>
-                        <th style="padding: 12px; text-align: left;">Type</th>
-                        <th style="padding: 12px; text-align: left;">Expected Output</th>
-                        <th style="padding: 12px; text-align: left;">Actual Output</th>
-                        <th style="padding: 12px; text-align: left;">Status</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {table_rows}
-                </tbody>
-            </table>
+            <div style="background: #FFFFFF; border: 1px solid rgba(13, 92, 99, 0.08); border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04); margin-bottom: 20px;">
+                <div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 6px;">🧪 Milestone 2 Benchmark Test Suite (12 Cases)</div>
+                <div style="font-size: 13px; color: #557279; margin-bottom: 16px;">Evaluates CiteScout across 7 Normal cases, 3 Edge cases (conflicting literature, data scarcity, multilingual), and 2 Invalid/adversarial cases.</div>
+                <table style="width: 100%; border-collapse: collapse; background: #FFFFFF; border-radius: 12px; overflow: hidden; border: 1px solid #E2E8F0;">
+                    <thead style="background: #F8FAFC; color: #0B3C42; font-size: 13px; text-transform: uppercase;">
+                        <tr>
+                            <th style="padding: 12px; text-align: left;">#</th>
+                            <th style="padding: 12px; text-align: left;">Input</th>
+                            <th style="padding: 12px; text-align: left;">Type</th>
+                            <th style="padding: 12px; text-align: left;">Expected Output</th>
+                            <th style="padding: 12px; text-align: left;">Actual Output</th>
+                            <th style="padding: 12px; text-align: left;">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {table_rows}
+                    </tbody>
+                </table>
+            </div>
             """, unsafe_allow_html=True)
-        st.markdown('</div>', unsafe_allow_html=True)
 
 st.markdown("""
 <div style="text-align: center; color: #83979D; font-size: 13px; margin-top: 30px; padding-bottom: 20px;">
