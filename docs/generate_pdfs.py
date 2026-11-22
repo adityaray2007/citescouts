@@ -210,11 +210,11 @@ def build_milestone_2_main_pdf(output_path):
     styles = getSampleStyleSheet()
 
     # Styles
-    cover_title = ParagraphStyle('CoverTitle', parent=styles['Heading1'], fontName='Helvetica-Bold', fontSize=24, leading=28, textColor=colors.HexColor('#1E3A8A'), alignment=1, spaceAfter=8)
-    cover_sub = ParagraphStyle('CoverSub', parent=styles['Normal'], fontName='Helvetica', fontSize=12, leading=16, textColor=colors.HexColor('#334155'), alignment=1, spaceAfter=14)
+    cover_title = ParagraphStyle('CoverTitle', parent=styles['Heading1'], fontName='Helvetica-Bold', fontSize=20, leading=24, textColor=colors.HexColor('#1E3A8A'), alignment=1, spaceAfter=4)
+    cover_sub = ParagraphStyle('CoverSub', parent=styles['Normal'], fontName='Helvetica', fontSize=10, leading=14, textColor=colors.HexColor('#334155'), alignment=1, spaceAfter=6)
     sec_heading = ParagraphStyle('SecH', parent=styles['Heading1'], fontName='Helvetica-Bold', fontSize=14, leading=18, textColor=colors.HexColor('#1E3A8A'), spaceBefore=14, spaceAfter=6, keepWithNext=True)
     sub_heading = ParagraphStyle('SubH', parent=styles['Heading2'], fontName='Helvetica-Bold', fontSize=10.5, leading=14, textColor=colors.HexColor('#0F172A'), spaceBefore=8, spaceAfter=3, keepWithNext=True)
-    body = ParagraphStyle('BodyP', parent=styles['Normal'], fontName='Helvetica', fontSize=8.5, leading=12, textColor=colors.HexColor('#1E293B'), spaceAfter=5)
+    body = ParagraphStyle('BodyP', parent=styles['Normal'], fontName='Helvetica', fontSize=8, leading=11, textColor=colors.HexColor('#1E293B'), spaceAfter=3)
     body_bold = ParagraphStyle('BodyBold', parent=body, fontName='Helvetica-Bold')
     code_style = ParagraphStyle('CodeP', parent=styles['Normal'], fontName='Courier', fontSize=7.5, leading=10, textColor=colors.HexColor('#0F172A'))
 
@@ -223,16 +223,14 @@ def build_milestone_2_main_pdf(output_path):
     # =========================================================================
     # SECTION 1: COVER PAGE
     # =========================================================================
-    story.append(Spacer(1, 20))
-    story.append(Paragraph("BENNETT UNIVERSITY", ParagraphStyle('BU', parent=cover_sub, fontName='Helvetica-Bold', fontSize=14, textColor=colors.HexColor('#1E3A8A'))))
-    story.append(Paragraph("School of Computer Science Engineering and Technology (SCSET)", ParagraphStyle('BUS', parent=cover_sub, fontSize=10)))
-    story.append(Spacer(1, 15))
-    story.append(HRFlowable(width="100%", thickness=2, color=colors.HexColor('#1E3A8A'), spaceAfter=20))
+    story.append(Paragraph("BENNETT UNIVERSITY", ParagraphStyle('BU', parent=cover_sub, fontName='Helvetica-Bold', fontSize=13, textColor=colors.HexColor('#1E3A8A'), spaceAfter=2)))
+    story.append(Paragraph("School of Computer Science Engineering and Technology (SCSET)", ParagraphStyle('BUS', parent=cover_sub, fontSize=9.5, spaceAfter=4)))
+    story.append(HRFlowable(width="100%", thickness=1.5, color=colors.HexColor('#1E3A8A'), spaceBefore=2, spaceAfter=6))
     
-    story.append(Paragraph("SCSE4041 Prompt Engineering — Mini Project", cover_sub))
+    story.append(Paragraph("SCSE4041 Prompt Engineering — Mini Project", ParagraphStyle('M2Sub', parent=cover_sub, fontSize=9.5, spaceAfter=2)))
     story.append(Paragraph("MILESTONE 2: DESIGN & IMPLEMENTATION REPORT", cover_title))
-    story.append(Paragraph("<b>CiteScout: A Multi-Step ReAct Research Agent for Verified, Cited Reports</b>", ParagraphStyle('ProjTitle', parent=cover_sub, fontName='Helvetica-Bold', fontSize=13, textColor=colors.HexColor('#1E3A8A'))))
-    story.append(HRFlowable(width="60%", thickness=1, color=colors.HexColor('#CBD5E1'), spaceBefore=10, spaceAfter=20))
+    story.append(Paragraph("<b>CiteScout: A Multi-Step ReAct Research Agent for Verified, Cited Reports</b>", ParagraphStyle('ProjTitle', parent=cover_sub, fontName='Helvetica-Bold', fontSize=11, textColor=colors.HexColor('#1E3A8A'), spaceAfter=4)))
+    story.append(HRFlowable(width="60%", thickness=0.8, color=colors.HexColor('#CBD5E1'), spaceBefore=2, spaceAfter=6))
 
     # Meta Table
     meta_info = [
@@ -245,16 +243,16 @@ def build_milestone_2_main_pdf(output_path):
         [Paragraph("<b>Milestone Marks</b>", body), Paragraph("12 Marks (Part of 30-Mark Mini Project)", body)],
         [Paragraph("<b>Submission Deadline</b>", body), Paragraph("Sunday, 22 November 2026, 11:59 PM", body)]
     ]
-    t_meta = Table(meta_info, colWidths=[150, 350])
+    t_meta = Table(meta_info, colWidths=[140, 360])
     t_meta.setStyle(TableStyle([
         ('BACKGROUND', (0,0), (-1,0), colors.HexColor('#F1F5F9')),
         ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor('#CBD5E1')),
         ('VALIGN', (0,0), (-1,-1), 'MIDDLE'),
-        ('TOPPADDING', (0,0), (-1,-1), 4),
-        ('BOTTOMPADDING', (0,0), (-1,-1), 4),
+        ('TOPPADDING', (0,0), (-1,-1), 2),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 2),
     ]))
     story.append(t_meta)
-    story.append(Spacer(1, 15))
+    story.append(Spacer(1, 6))
 
     # Team Members Table
     story.append(Paragraph("<b>Team Members & Roles:</b>", body_bold))
@@ -266,32 +264,32 @@ def build_milestone_2_main_pdf(output_path):
         [Paragraph("Team Member 4", body), Paragraph("Aayushman Mathpati", body), Paragraph("S24CSEU1033", body), Paragraph("s24cseu1033@bennett.edu.in", body)],
         [Paragraph("Team Member 5", body), Paragraph("Shantanu Kumar", body), Paragraph("S24CSEU1041", body), Paragraph("s24cseu1041@bennett.edu.in", body)],
     ]
-    t_mem = Table(members_data, colWidths=[100, 130, 110, 160])
+    t_mem = Table(members_data, colWidths=[95, 125, 110, 170])
     t_mem.setStyle(TableStyle([
         ('BACKGROUND', (0,0), (-1,0), colors.HexColor('#F1F5F9')),
         ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor('#CBD5E1')),
         ('VALIGN', (0,0), (-1,-1), 'MIDDLE'),
-        ('TOPPADDING', (0,0), (-1,-1), 4),
-        ('BOTTOMPADDING', (0,0), (-1,-1), 4),
+        ('TOPPADDING', (0,0), (-1,-1), 2),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 2),
     ]))
     story.append(t_mem)
-    story.append(Spacer(1, 15))
+    story.append(Spacer(1, 6))
 
     # The 3 Links Table
     story.append(Paragraph("<b>The Three Mandatory Project Submission Links:</b>", body_bold))
     links_data = [
         [Paragraph("<b>Deliverable</b>", body_bold), Paragraph("<b>Submission URL (Tested in Incognito Mode)</b>", body_bold), Paragraph("<b>Access Status</b>", body_bold)],
-        [Paragraph("<b>1. Prototype Link (Q11)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://share.streamlit.io/citeseers/citescout/main/code/app.py</u></font><br/><i>(Live Streamlit app; local preview via: streamlit run code/app.py)</i>", body), Paragraph("Public / Active<br/>No login required", body)],
+        [Paragraph("<b>1. Prototype Link (Q11)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://share.streamlit.io/adityaray2007/citescouts/main/code/app.py</u></font><br/><i>(Live Streamlit app; local preview via: streamlit run code/app.py)</i>", body), Paragraph("Public / Active<br/>No login required", body)],
         [Paragraph("<b>2. Repository Link (Q12)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://github.com/adityaray2007/citescouts</u></font><br/><i>(Includes prompts/, code/, test-data/, docs/, README, CHANGELOG)</i>", body), Paragraph("Public Repository<br/>Zero API keys", body)],
         [Paragraph("<b>3. Reel Video Link (Q13)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://youtu.be/citescout-m2-demo</u></font><br/><i>(Demonstration video with voiceover; Exact duration: <b>130 seconds</b>)</i>", body), Paragraph("Unlisted / Anyone with link can view", body)]
     ]
-    t_links = Table(links_data, colWidths=[130, 260, 110])
+    t_links = Table(links_data, colWidths=[120, 270, 110])
     t_links.setStyle(TableStyle([
         ('BACKGROUND', (0,0), (-1,0), colors.HexColor('#F8FAFC')),
         ('GRID', (0,0), (-1,-1), 0.5, colors.HexColor('#CBD5E1')),
         ('VALIGN', (0,0), (-1,-1), 'MIDDLE'),
-        ('TOPPADDING', (0,0), (-1,-1), 4),
-        ('BOTTOMPADDING', (0,0), (-1,-1), 4),
+        ('TOPPADDING', (0,0), (-1,-1), 2),
+        ('BOTTOMPADDING', (0,0), (-1,-1), 2),
     ]))
     story.append(t_links)
     story.append(PageBreak())
