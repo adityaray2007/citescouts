@@ -22,21 +22,85 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# Custom SaaS Theme Styling (Soft mint/teal background, glassmorphic white cards, modern typography)
+# Custom SaaS Theme Styling (Matching CoachPro: Soft mint sidebar & canvas, white cards, deep teal accents)
 st.markdown("""
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
     html, body, [class*="css"] {
-        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
     }
 
     /* Main background with subtle pastel gradient matching CoachPro reference */
     .stApp {
-        background: radial-gradient(circle at 10% 10%, rgba(200, 240, 235, 0.45) 0%, transparent 45%),
-                    radial-gradient(circle at 90% 90%, rgba(225, 215, 250, 0.4) 0%, transparent 45%),
-                    #F4F9F9;
-        color: #1A2E35;
+        background: radial-gradient(circle at 15% 15%, rgba(200, 240, 235, 0.5) 0%, transparent 45%),
+                    radial-gradient(circle at 85% 85%, rgba(230, 220, 252, 0.45) 0%, transparent 45%),
+                    #F3F9F9 !important;
+        color: #1A2E35 !important;
+    }
+
+    /* SIDEBAR STYLING — Exactly matching CoachPro soft mint aesthetic */
+    section[data-testid="stSidebar"] {
+        background-color: #E6F3F2 !important;
+        background: linear-gradient(180deg, #E8F5F4 0%, #DFEFEB 100%) !important;
+        border-right: 1px solid rgba(13, 92, 99, 0.12) !important;
+    }
+    section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+    section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] li,
+    section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] span {
+        color: #1A3E44 !important;
+        font-size: 13.5px !important;
+    }
+    section[data-testid="stSidebar"] h1,
+    section[data-testid="stSidebar"] h2,
+    section[data-testid="stSidebar"] h3 {
+        color: #0A4D54 !important;
+        font-weight: 800 !important;
+        letter-spacing: -0.3px !important;
+    }
+    section[data-testid="stSidebar"] label {
+        color: #0D5C63 !important;
+        font-weight: 700 !important;
+        font-size: 12.5px !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.5px !important;
+    }
+    section[data-testid="stSidebar"] .stSelectbox [data-baseweb="select"] {
+        background-color: #FFFFFF !important;
+        border: 1px solid #C4DEDB !important;
+        border-radius: 10px !important;
+    }
+    section[data-testid="stSidebar"] hr {
+        border-color: rgba(13, 92, 99, 0.12) !important;
+        margin: 16px 0 !important;
+    }
+
+    /* Sidebar Menu Item Badges */
+    .nav-item-active {
+        background: #0D5C63;
+        color: #FFFFFF !important;
+        padding: 10px 14px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 6px;
+        box-shadow: 0 4px 12px rgba(13, 92, 99, 0.2);
+    }
+    .nav-item {
+        background: rgba(255, 255, 255, 0.6);
+        color: #1A3E44 !important;
+        padding: 9px 14px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 6px;
+        border: 1px solid rgba(13, 92, 99, 0.06);
     }
 
     /* Top Navigation Header */
@@ -51,31 +115,31 @@ st.markdown("""
     .saas-brand {
         display: flex;
         align-items: center;
-        gap: 12px;
+        gap: 14px;
     }
     .brand-logo-icon {
-        background: linear-gradient(135deg, #0D5C63 0%, #19959E 100%);
+        background: linear-gradient(135deg, #0D5C63 0%, #178D96 100%);
         color: white;
-        font-size: 22px;
-        width: 44px;
-        height: 44px;
-        border-radius: 12px;
+        font-size: 24px;
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 4px 12px rgba(13, 92, 99, 0.25);
+        box-shadow: 0 6px 16px rgba(13, 92, 99, 0.25);
     }
     .brand-name {
-        font-size: 26px;
+        font-size: 28px;
         font-weight: 800;
-        color: #0B3C42;
+        color: #0A4349;
         letter-spacing: -0.5px;
         margin: 0;
         line-height: 1.1;
     }
     .brand-subtitle {
-        font-size: 13px;
-        color: #5A7178;
+        font-size: 13.5px;
+        color: #557279;
         font-weight: 500;
         margin: 0;
     }
@@ -85,14 +149,14 @@ st.markdown("""
         align-items: center;
         gap: 12px;
         background: #FFFFFF;
-        padding: 6px 14px;
+        padding: 7px 16px;
         border-radius: 30px;
         border: 1px solid rgba(0,0,0,0.06);
-        box-shadow: 0 4px 14px rgba(0,0,0,0.03);
+        box-shadow: 0 4px 14px rgba(0,0,0,0.04);
     }
     .user-avatar {
-        width: 32px;
-        height: 32px;
+        width: 34px;
+        height: 34px;
         border-radius: 50%;
         background: #0D5C63;
         color: white;
@@ -113,20 +177,30 @@ st.markdown("""
         color: #6C8289;
     }
 
+    /* ALL LABELS IN MAIN AREA — Deep teal & completely readable */
+    label, .stSelectbox label, .stTextInput label, .stSlider label {
+        color: #0A4D54 !important;
+        font-weight: 700 !important;
+        font-size: 14px !important;
+        margin-bottom: 6px !important;
+        display: block !important;
+        opacity: 1 !important;
+    }
+
     /* SaaS White Cards */
     .saas-card {
         background: #FFFFFF;
-        border: 1px solid rgba(0, 0, 0, 0.05);
+        border: 1px solid rgba(13, 92, 99, 0.08);
         border-radius: 20px;
         padding: 24px;
         box-shadow: 0 10px 30px rgba(13, 92, 99, 0.04), 0 2px 6px rgba(0,0,0,0.02);
         margin-bottom: 20px;
     }
     .saas-card-header {
-        font-size: 17px;
-        font-weight: 700;
-        color: #0B3C42;
-        margin-bottom: 12px;
+        font-size: 18px;
+        font-weight: 800;
+        color: #0A4D54;
+        margin-bottom: 14px;
         display: flex;
         align-items: center;
         gap: 8px;
@@ -141,7 +215,7 @@ st.markdown("""
     }
     .stat-card {
         background: #FFFFFF;
-        border: 1px solid rgba(0, 0, 0, 0.04);
+        border: 1px solid rgba(13, 92, 99, 0.06);
         border-radius: 18px;
         padding: 18px 20px;
         display: flex;
@@ -152,7 +226,7 @@ st.markdown("""
     }
     .stat-card:hover {
         transform: translateY(-2px);
-        box-shadow: 0 12px 28px rgba(13, 92, 99, 0.06);
+        box-shadow: 0 12px 28px rgba(13, 92, 99, 0.07);
     }
     .stat-icon-circle {
         width: 48px;
@@ -181,7 +255,7 @@ st.markdown("""
     .stat-value {
         font-size: 26px;
         font-weight: 800;
-        color: #0B3C42;
+        color: #0A4349;
         line-height: 1.1;
     }
     .stat-sub {
@@ -194,27 +268,27 @@ st.markdown("""
     /* Tabs Styling */
     .stTabs [data-baseweb="tab-list"] {
         gap: 8px;
-        background: rgba(255, 255, 255, 0.7);
-        padding: 6px;
-        border-radius: 14px;
-        border: 1px solid rgba(0, 0, 0, 0.05);
-        margin-bottom: 20px;
+        background: rgba(255, 255, 255, 0.8) !important;
+        padding: 6px !important;
+        border-radius: 14px !important;
+        border: 1px solid rgba(13, 92, 99, 0.08) !important;
+        margin-bottom: 20px !important;
     }
     .stTabs [data-baseweb="tab"] {
-        height: 44px;
-        border-radius: 10px;
-        font-size: 14px;
-        font-weight: 600;
-        color: #5A7178;
-        padding: 0 16px;
+        height: 44px !important;
+        border-radius: 10px !important;
+        font-size: 14px !important;
+        font-weight: 600 !important;
+        color: #557279 !important;
+        padding: 0 16px !important;
         border: none !important;
-        background: transparent;
-        transition: all 0.2s ease;
+        background: transparent !important;
+        transition: all 0.2s ease !important;
     }
     .stTabs [aria-selected="true"] {
         background: #0D5C63 !important;
         color: #FFFFFF !important;
-        box-shadow: 0 4px 12px rgba(13, 92, 99, 0.25);
+        box-shadow: 0 4px 12px rgba(13, 92, 99, 0.25) !important;
     }
 
     /* Primary Action Button */
@@ -238,10 +312,11 @@ st.markdown("""
     /* Input Fields */
     .stTextInput input, .stSelectbox [data-baseweb="select"] {
         border-radius: 12px !important;
-        border: 1px solid #D5E2E4 !important;
+        border: 1px solid #C4DEDB !important;
         background-color: #FFFFFF !important;
         color: #1A2E35 !important;
         font-size: 14.5px !important;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.02) !important;
     }
     .stTextInput input:focus {
         border-color: #0D5C63 !important;
@@ -268,18 +343,10 @@ st.markdown("""
         border-radius: 6px;
         font-size: 12px;
     }
-    .badge-unsupported {
-        background-color: #FEE2E2;
-        color: #B91C1C;
-        font-weight: 700;
-        padding: 4px 10px;
-        border-radius: 6px;
-        font-size: 12px;
-    }
 
     /* Simulation Progress Banner */
     .sim-banner {
-        background: linear-gradient(135deg, #0B3C42 0%, #0D5C63 100%);
+        background: linear-gradient(135deg, #0A4349 0%, #0D5C63 100%);
         color: white;
         border-radius: 16px;
         padding: 16px 20px;
@@ -287,28 +354,16 @@ st.markdown("""
         display: flex;
         align-items: center;
         justify-content: space-between;
-        box-shadow: 0 8px 24px rgba(13, 92, 99, 0.15);
+        box-shadow: 0 8px 24px rgba(13, 92, 99, 0.18);
     }
     .sim-step {
         display: flex;
         align-items: center;
         gap: 8px;
-        font-size: 14px;
-        font-weight: 600;
+        font-size: 14.5px;
+        font-weight: 700;
     }
 
-    /* Code & Findings Boxes */
-    .code-card {
-        background: #F8FAFC;
-        border: 1px solid #E2E8F0;
-        border-radius: 12px;
-        padding: 14px 18px;
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 13px;
-        color: #0F172A;
-        line-height: 1.6;
-        margin-top: 8px;
-    }
     .quote-callout {
         background: #F0FDF4;
         border-left: 4px solid #16A34A;
@@ -342,7 +397,7 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-# Sidebar Configuration
+# Sidebar Configuration (Styled like CoachPro left panel)
 with st.sidebar:
     st.markdown("### ⚙️ Workspace Settings")
     selected_model = st.selectbox(
@@ -354,20 +409,25 @@ with st.sidebar:
     verification_mode = st.selectbox("NLI Verification Strictness", ["Strict (Zero Tolerance)", "Balanced Entailment", "Permissive"], index=0)
 
     st.markdown("---")
-    st.markdown("### 👥 Project Team (Cite Seers)")
+    st.markdown("### 👥 Project Roster")
     st.markdown("""
-    * **Aditya Ray** (`S24CSEU1020`) — Lead & Pipeline Architecture
-    * **Himanshu Shekhar** (`S24CSEU1016`) — Evidence Grounding (P2)
-    * **Prashan Mishra** (`S24CSEU1011`) — Report Synthesis (P3)
-    * **Aayushman Mathpati** (`S24CSEU1033`) — NLI Verification (P4)
-    * **Shantanu Kumar** (`S24CSEU1041`) — Benchmarking & Tests
-    """)
-    st.caption("SCSE4041 Milestone 2 | Bennett University 2026")
+    <div class="nav-item-active">👤 <b>Aditya Ray</b> (Lead · S24CSEU1020)</div>
+    <div class="nav-item">📚 Himanshu Shekhar (S24CSEU1016)</div>
+    <div class="nav-item">📝 Prashan Mishra (S24CSEU1011)</div>
+    <div class="nav-item">🛡️ Aayushman Mathpati (S24CSEU1033)</div>
+    <div class="nav-item">🧪 Shantanu Kumar (S24CSEU1041)</div>
+    """, unsafe_allow_html=True)
 
-# Inquiry Input Card
-st.markdown('<div class="saas-card">', unsafe_allow_html=True)
-st.markdown('<div class="saas-card-header">🎯 Research Inquiry Setup</div>', unsafe_allow_html=True)
+    st.markdown("---")
+    st.markdown("""
+    <div style="font-size: 12px; color: #4B6B70; line-height: 1.5;">
+        <b>Milestone:</b> M2 Prototype<br/>
+        <b>Course:</b> SCSE4041 Prompt Eng<br/>
+        <b>Institution:</b> Bennett University
+    </div>
+    """, unsafe_allow_html=True)
 
+# Main Inquiry Setup Card
 preset_options = {
     "1. Academic AI Adoption & Citation Errors (Test Case 1)": "Impact of generative AI on academic integrity in higher education",
     "2. Fabricated Legal Precedents in Courts (Test Case 6)": "Fabricated citations and hallucination rates in commercial legal AI tools",
@@ -375,24 +435,27 @@ preset_options = {
     "4. Custom Inquiry": ""
 }
 
+st.markdown("""
+<div style="font-size: 18px; font-weight: 800; color: #0A4D54; margin-bottom: 8px;">
+    🎯 Research Inquiry Setup
+</div>
+""", unsafe_allow_html=True)
+
 selected_preset_key = st.selectbox("Select a Benchmark Preset or Type Custom Inquiry:", list(preset_options.keys()))
 default_query = preset_options[selected_preset_key]
 
 col_q, col_btn = st.columns([4, 1.2])
 with col_q:
-    user_query = st.text_input("Research Question:", value=default_query if default_query else "Impact of generative AI on academic integrity in higher education")
+    user_query = st.text_input("Enter Research Question:", value=default_query if default_query else "Impact of generative AI on academic integrity in higher education")
 with col_btn:
     st.write("")
     st.write("")
     run_agent = st.button("🚀 Run CiteScout", type="primary", use_container_width=True)
 
-st.markdown('</div>', unsafe_allow_html=True)
-
 pipeline = CiteScoutPipeline(model_name=selected_model)
 
 # Interactive Simulation Trigger
 if run_agent:
-    # Visual simulation container showing step-by-step progress
     sim_placeholder = st.empty()
     sim_progress = st.progress(0)
 
