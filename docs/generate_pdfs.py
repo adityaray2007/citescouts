@@ -118,7 +118,7 @@ def build_technical_report(output_path):
     story.append(Paragraph("TECHNICAL REPORT: CITESCOUT", title_style))
     story.append(Paragraph("Autonomous Multi-Step ReAct Research Agent with Natural Language Inference Citation Verification", sub_title_style))
     story.append(Paragraph("<b>Course:</b> SCSE4041 Prompt Engineering — Milestone 2 Supporting Document | <b>Problem ID:</b> C24<br/>"
-                           "<b>Team Name:</b> Cite Seers (Team ID: T24) | <b>Supervisor:</b> Dr. Surabhi Solanki<br/>"
+                           "<b>Team Name:</b> Cite Seers (Team ID: T24) | <b>Supervisor:</b> Dr. Sonal Kukreja Bhardwaj<br/>"
                            "<b>Authors:</b> Aditya Ray (S24CSEU1020), Himanshu Shekhar (S24CSEU1016), Prashan Mishra (S24CSEU1011), Aayushman Mathpati (S24CSEU1033), Shantanu Kumar (S24CSEU1041)<br/>"
                            "<b>Affiliation:</b> School of Computer Science Engineering & Technology (SCSET), Bennett University", body_style))
     story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor('#1E3A8A'), spaceBefore=4, spaceAfter=8))
@@ -241,7 +241,7 @@ def build_milestone_2_main_pdf(output_path):
         [Paragraph("<b>Team Name</b>", body), Paragraph("<b>Cite Seers</b>", body)],
         [Paragraph("<b>Problem Pool ID</b>", body), Paragraph("<b>C24</b> (Research Assistant & Fact/Citation Verification)", body)],
         [Paragraph("<b>Batch</b>", body), Paragraph("<b>B13 - B24</b> (Semester V, B.Tech CSE)", body)],
-        [Paragraph("<b>Faculty Supervisor</b>", body), Paragraph("<b>Dr. Surabhi Solanki</b> (N2-CUB-012 | surabhi.solanki@bennett.edu.in)", body)],
+        [Paragraph("<b>Faculty Supervisor</b>", body), Paragraph("<b>Dr. Sonal Kukreja Bhardwaj</b> (School of Computer Science Engineering & Technology)", body)],
         [Paragraph("<b>Milestone Marks</b>", body), Paragraph("12 Marks (Part of 30-Mark Mini Project)", body)],
         [Paragraph("<b>Submission Deadline</b>", body), Paragraph("Sunday, 22 November 2026, 11:59 PM", body)]
     ]

@@ -9,7 +9,7 @@
 > **Team Name:** Cite Seers  
 > **Team ID:** T24  
 > **Problem Pool ID:** C24 (Research Assistant & Citation Verification)  
-> **Faculty Supervisor:** Dr. Surabhi Solanki  
+> **Faculty Supervisor:** Dr. Sonal Kukreja Bhardwaj  
 > **Batch:** B13-B24, Semester V  
 > **Institution:** School of Computer Science Engineering and Technology (SCSET), Bennett University  
 
