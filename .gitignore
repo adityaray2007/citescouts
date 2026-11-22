@@ -1,0 +1,16 @@
+# Video & Audio Generation Artifacts (DO NOT TRACK OR PUSH)
+*.mp4
+*.m4a
+*.aiff
+generate_video.py
+voiceover_preview.*
+full_narration_*
+app_screenshot.png
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+.DS_Store

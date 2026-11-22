@@ -1,4 +1,4 @@
-# CiteScout: Multi-Step ReAct Research Agent with Autonomous Citation Entailment Verification
+
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
@@ -43,6 +43,7 @@ Undergraduate students and researchers frequently rely on large language models 
 ├── code/
 │   ├── app.py                 # Interactive Streamlit application
 │   ├── pipeline.py            # 4-stage pipeline execution engine
+│   ├── CiteScout_Prototype.ipynb # Pre-executed Jupyter/Colab prototype notebook
 │   └── requirements.txt       # Dependencies
 ├── prompts/
 │   ├── v1/
@@ -63,7 +64,7 @@ Undergraduate students and researchers frequently rely on large language models 
 └── docs/
     ├── M2_T24_CiteScout.pdf              # Official Milestone 2 Submission PDF (7 sections)
     ├── CiteSeers_TechnicalReport.pdf     # Supporting Document PDF (Section 6 & Q16)
-    └── reel_script.md                    # 115-second timed video storyboard
+    └── reel_script.md                    # 130-second timed video storyboard
 ```
 
 ---
@@ -73,8 +74,8 @@ Undergraduate students and researchers frequently rely on large language models 
 ### 1. Installation
 Clone the repository and install the lightweight requirements:
 ```bash
-git clone https://github.com/CiteSeers/CiteScout.git
-cd CiteScout
+git clone https://github.com/adityaray2007/citescouts.git
+cd citescouts
 pip install -r code/requirements.txt
 ```
 
@@ -94,6 +95,6 @@ Open your browser at `http://localhost:8501`.
 ---
 
 ## 🔗 Submission Links
-* **Prototype URL:** [CiteScout Streamlit App](https://share.streamlit.io/citeseers/citescout/main/code/app.py) *(or local preview via `streamlit run code/app.py`)*
-* **GitHub Repository:** [https://github.com/CiteSeers/CiteScout](https://github.com/CiteSeers/CiteScout)
-* **Demo Reel Link:** [CiteScout 115s Walkthrough (Unlisted YouTube)](https://youtu.be/citescout-m2-demo) *(Exact length: 115 seconds)*
+* **Prototype URL:** [CiteScout Streamlit App](https://share.streamlit.io/adityaray2007/citescouts/main/code/app.py) *(or Colab prototype notebook `code/CiteScout_Prototype.ipynb`)*
+* **GitHub Repository:** [https://github.com/adityaray2007/citescouts](https://github.com/adityaray2007/citescouts)
+* **Demo Reel Link:** [CiteScout 130s Walkthrough (Unlisted YouTube)](https://youtu.be/citescout-m2-demo) *(Exact length: 130 seconds)*

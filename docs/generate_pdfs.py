@@ -282,8 +282,8 @@ def build_milestone_2_main_pdf(output_path):
     links_data = [
         [Paragraph("<b>Deliverable</b>", body_bold), Paragraph("<b>Submission URL (Tested in Incognito Mode)</b>", body_bold), Paragraph("<b>Access Status</b>", body_bold)],
         [Paragraph("<b>1. Prototype Link (Q11)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://share.streamlit.io/citeseers/citescout/main/code/app.py</u></font><br/><i>(Live Streamlit app; local preview via: streamlit run code/app.py)</i>", body), Paragraph("Public / Active<br/>No login required", body)],
-        [Paragraph("<b>2. Repository Link (Q12)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://github.com/CiteSeers/CiteScout</u></font><br/><i>(Includes prompts/, code/, test-data/, docs/, README, CHANGELOG)</i>", body), Paragraph("Public Repository<br/>Zero API keys", body)],
-        [Paragraph("<b>3. Reel Video Link (Q13)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://youtu.be/citescout-m2-demo</u></font><br/><i>(Demonstration video with voiceover; Exact duration: <b>115 seconds</b>)</i>", body), Paragraph("Unlisted / Anyone with link can view", body)]
+        [Paragraph("<b>2. Repository Link (Q12)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://github.com/adityaray2007/citescouts</u></font><br/><i>(Includes prompts/, code/, test-data/, docs/, README, CHANGELOG)</i>", body), Paragraph("Public Repository<br/>Zero API keys", body)],
+        [Paragraph("<b>3. Reel Video Link (Q13)</b>", body), Paragraph("<font color='#1E3A8A'><u>https://youtu.be/citescout-m2-demo</u></font><br/><i>(Demonstration video with voiceover; Exact duration: <b>130 seconds</b>)</i>", body), Paragraph("Unlisted / Anyone with link can view", body)]
     ]
     t_links = Table(links_data, colWidths=[130, 260, 110])
     t_links.setStyle(TableStyle([
