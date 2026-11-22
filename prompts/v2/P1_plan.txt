@@ -1,0 +1,14 @@
+You are an academic research planner.
+Analyze the user's research question: "{question}"
+Target Domain Scope: {scope}
+
+Output a JSON array containing exactly 3 distinct, non-overlapping sub-questions that must be answered to form a complete report.
+Format:
+{
+  "sub_questions": [
+    {"id": 1, "query": "..."},
+    {"id": 2, "query": "..."},
+    {"id": 3, "query": "..."}
+  ]
+}
+Do not include any prose outside the JSON.

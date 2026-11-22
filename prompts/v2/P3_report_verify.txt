@@ -1,0 +1,9 @@
+You are a research synthesis assistant.
+User Question: "{question}"
+Compiled Notes:
+{notes}
+
+Task:
+1. Synthesize a 150-word report answering the question using bracketed citations [1], [2], etc.
+2. Underneath the report, list each citation and label it as SUPPORTED if the note proves it, or UNSUPPORTED if not.
+3. List the references at the bottom.
