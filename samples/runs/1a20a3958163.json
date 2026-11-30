@@ -1,0 +1,592 @@
+{
+ "id": "1a20a3958163",
+ "question": "How did the Earth form?",
+ "created": "2026-11-29T14:32:51.659844+00:00",
+ "models": {
+  "writer": "gemini-3.5-flash-lite",
+  "judge": "openai/gpt-oss-120b"
+ },
+ "plan": {
+  "is_research_question": true,
+  "reason": "The formation of the Earth is a well-studied topic in planetary science and geology that can be thoroughly addressed by published academic literature.",
+  "language": "English",
+  "question_en": "How did the Earth form?",
+  "sub_questions": [
+   {
+    "id": 1,
+    "facet": "Accretion and Planetesimals",
+    "question": "What role did planetesimals and accretion play in the early aggregation of Earth's mass?",
+    "query": "planetary accretion planetesimals terrestrial planet formation"
+   },
+   {
+    "id": 2,
+    "facet": "Core Differentiation and Mantle",
+    "question": "How did core-mantle differentiation occur during Earth's early geological history?",
+    "query": "core differentiation mantle evolution early earth"
+   },
+   {
+    "id": 3,
+    "facet": "Late Heavy Bombardment and Atmosphere",
+    "question": "How did impacts and outgassing shape the early atmosphere and crust of the Earth?",
+    "query": "late heavy bombardment atmospheric outgassing crust formation"
+   }
+  ]
+ },
+ "trace": [
+  {
+   "sub_question": 1,
+   "query": "planetary accretion planetesimals terrestrial planet formation",
+   "sources": 5,
+   "quotes": 4
+  },
+  {
+   "sub_question": 2,
+   "query": "core differentiation mantle evolution early earth",
+   "sources": 5,
+   "quotes": 1
+  },
+  {
+   "sub_question": 3,
+   "query": "late heavy bombardment atmospheric outgassing crust formation",
+   "sources": 5,
+   "quotes": 2
+  }
+ ],
+ "warnings": [],
+ "sources": {
+  "S1": {
+   "title": "Terrestrial planet formation from a ring of planetesimals (Invited)",
+   "authors": [
+    "Alessandro Morbidelli",
+    "Jason Woo",
+    "Max Goldberg",
+    "Katherine Dale",
+    "David Nesvorny"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.5194/epsc-dps2025-354",
+   "abstract": "The formation of terrestrial planets from a ring of planetesimals was initially proposed by Hansen (2009) as a solution to the planet’s mass distribution pattern, namely with two small planets at the edges of the semi major axis distribution and two major ones at the center, rather than a system of planets with uniform masses.An early attempt to explain why planetesimals should have been concentrated into a ring invoked a specific inward-then-outward migration pattern of Jupiter, dubbed the Grand Tack (Walsh et al., 2011). However, modern models of planetesimal formation predict that the first planetesimals naturally form in rings (Drazkowska et al., 2016; Morbidelli et al., 2022; Izidoro et al., 2022; Marchall and Morbidelli, 2024). These works support the fundaments of the ring formation model.Whereas early simulations of terrestrial planet formations assumed the existence of a narrow ring of planetesimals and planetary embryos after gas removal (Hansen et al., 2009; Nesvorny et al., 2021), more recent simulations start from a ring of sole planetesimals (super-particles) and simulate the growth of planetary embryos during the gas-disk stage (Woo et al. 2023, 2024). This phase leads to the spreading of the ring and the formation of numerous mini-planets, unless the radial profile of the gas surface density distribution peaks itself near 1 au (Broz et al., 2021). In these conditions, it is not necessary that the ring of planetesimals is located at 1 au.Although the terrestrial planets formed from almost exclusively non-carbonaceous material from the inner Solar system, the chemistry of the Earth’s mantle, in particular the moderately siderophile element depletion pattern and FeO and SiO2 abundances, reveal that our planet should have started its accretion by incorporating reduced material, akin (in terms of oxygen fugacity) to Aubrites and enstatite chondrites, and incorporated later more oxidized material, akin to the known non-carbonaceous iron meteorite parent bodies or of ordinary chondrites (Rubie et al., 2011). This cannot be explained if the terrestrial planets formed from a narrow ring of planetesimals (Dale et al., 2025 and at this conference).New, still unpublished models will be presented in this review, where the terrestrial planets form from two rings. The first ring, located near 0.5 au, is due to the silicate sublimation line and comprises reduced planetesimals, where the second one, located near 1.5 au, is made of more oxidized planetesimal",
+   "doi": "10.5194/epsc-dps2025-354",
+   "provider": "Crossref",
+   "score": 1.05,
+   "sid": "S1"
+  },
+  "S2": {
+   "title": "Linking planetary embryo formation to planetesimal formation: II. The effect of pebble accretion in the terrestrial planet zone",
+   "authors": [
+    "Oliver Voelkel",
+    "Rogerio Deienno",
+    "Katherine A. Kretke",
+    "Hubert Klahr"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.1051/0004-6361/202039245",
+   "abstract": "Context. The accretion of pebbles onto planetary cores has been widely studied in recent years and is found to be a highly effective mechanism for planetary growth. While most studies assume planetary cores as an initial condition in their simulation, the question of the manner, location, and time at which these cores form is often neglected. Aims. We study the effect of pebble accretion during the formation phase and subsequent evolution of planetary embryos in the early stages of circumstellar disk evolution. In doing so, we aim to quantify the timescales and local dependence of planetary embryo formation based on the solid evolution of the disk. Methods. We connected a one-dimensional two-population model for solid evolution and pebble-flux-regulated planetesimal formation to theN-body code LIPAD. We focused on the growth of planetesimals with an initial size of 100 km in diameter by planetesimal collisions and pebble accretion for the first one million years of a viscously evolving disk. We compared 18 differentN-body simulations in which we varied the total planetesimal mass after one million years, the surface density profile of the planetesimal disk, the radial pebble flux, and the possibility of pebble accretion. Results. Pebble accretion leads to the formation of fewer but substantially more massive embryos. The area of possible embryo formation is weakly affected by the accretion of pebbles, and the innermost embryos tend to form slightly earlier than in simulations in which pebble accretion is neglected. Conclusions. Pebble accretion strongly enhances the formation of super-Earths in the terrestrial planet region, but it does not enhance the formation of embryos at larger distances.",
+   "doi": "10.1051/0004-6361/202039245",
+   "provider": "OpenAlex",
+   "score": 0.9667,
+   "sid": "S2"
+  },
+  "S3": {
+   "title": "Linking planetary embryo formation to planetesimal formation II: The impact of pebble accretion in the terrestrial planet zone",
+   "authors": [
+    "Oliver Voelkel",
+    "Rogerio Deienno",
+    "Katherine Kretke",
+    "Hubert Klahr"
+   ],
+   "year": 2020,
+   "url": "https://arxiv.org/abs/2008.10442v1",
+   "abstract": "The accretion of pebbles on planetary cores has been widely studied in recent years and is found to be a highly effective mechanism for planetary growth. While most studies assume planetary cores as an initial condition in their simulation, the question how, where and when these cores form is often neglected. We study the impact of pebble accretion during the formation phase and subsequent evolution of planetary embryos in the early stages of circumstellar disk evolution. In doing so we aim to quantify the timescales and local dependency of planetary embryo formation, based on the solid evolution of the disk. We connect a one dimensional two population model for solid evolution and pebble flux regulated planetesimal formation to the N-body code LIPAD. In our study we focus on the growth of planetesimals with an initial size of 100 km in diameter by planetesimal collisions and pebble accretion for the first 1 million years of a viscously evolving disk. We compare 18 different N-body simulations in which we vary the total planetesimal mass after 1 million years, the surface density profile of the planetesimal disk, the radial pebble flux and the possibility of pebble accretion. Pebble accretion leads to the formation of fewer, but substantially more massive embryos. The area of possible embryo formation is weakly influenced by the accretion of pebbles and the innermost embryos tend to form slightly earlier compared to the simulations in which pebble accretion is neglected. Pebble accretion strongly enhances the formation of super earths in the terrestrial planet region, but it does not enhance the formation of embryos at larger distances.",
+   "doi": "10.1051/0004-6361/202039214",
+   "provider": "arXiv",
+   "score": 0.9667,
+   "sid": "S3"
+  },
+  "S4": {
+   "title": "Late veneer and late accretion to the terrestrial planets",
+   "authors": [
+    "R. Brasser",
+    "S. J. Mojzsis",
+    "S. C. Werner",
+    "S. Matsumura",
+    "S. Ida"
+   ],
+   "year": 2016,
+   "url": "https://arxiv.org/abs/1609.01785v1",
+   "abstract": "It is generally accepted that silicate-metal (`rocky') planet formation relies on coagulation from a mixture of sub-Mars sized planetary embryos and (smaller) planetesimals that dynamically emerge from the evolving circum-solar disc in the first few million years of our Solar System. Once the planets have, for the most part, assembled after a giant impact phase, they continue to be bombarded by a multitude of planetesimals left over from accretion. Here we place limits on the mass and evolution of these planetesimals based on constraints from the highly siderophile element (HSE) budget of the Moon. Outcomes from a combination of N-body and Monte Carlo simulations of planet formation lead us to four key conclusions about the nature of this early epoch. First, matching the terrestrial to lunar HSE ratio requires either that the late veneer on Earth consisted of a single lunar-size impactor striking the Earth before 4.45 Ga, or that it originated from the impact that created the Moon. An added complication is that analysis of lunar samples indicates the Moon does not preserve convincing evidence for a late veneer like Earth. Second, the expected chondritic veneer component on Mars is 0.06 weight percent. Third, the flux of terrestrial impactors must have been low ( <=10^(-6) M_earth/Myr) to avoid wholesale melting of Earth's crust after 4.4~Ga, and to simultaneously match the number of observed lunar basins. This conclusion leads to an Hadean eon which is more clement than assumed previously. Last, after the terrestrial planets had fully formed, the mass in remnant planetesimals was ~10^(-3) M_earth, lower by at least an order of magnitude than most previous models suggest. Our dynamically and geochemically self-consistent scenario requires that future N-body simulations of rocky planet formation either directly incorporate collisional grinding or rely on pebble accretion.",
+   "doi": "10.1016/j.epsl.2016.09.013",
+   "provider": "arXiv",
+   "score": 0.85,
+   "sid": "S4"
+  },
+  "S5": {
+   "title": "Dynamics and accretion of planetesimals",
+   "authors": [
+    "E. Kokubo",
+    "S. Ida"
+   ],
+   "year": 2012,
+   "url": "https://doi.org/10.1093/ptep/pts032",
+   "abstract": "In the standard scenario of planet formation, planets are formed from a protoplanetary disk that consists of gas and dust. The building blocks of solid planets are called planetesimals; they are formed by coagulation of dust. We review the basic dynamics and accretion of planetesimals by showing N-body simulations. The orbits of planetesimals evolve through two-body gravitational relaxation: viscous stirring increases the random velocity and dynamical friction realizes the equiparation of the random energy. In the early stage of planetesimal accretion, the growth mode of planetesimals is runaway growth, where larger planetesimals grow faster than smaller ones. When a protoplanet (a runaway-growing planetesimal) exceeds a critical mass, the growth mode shifts to oligarchic growth, where similar-sized protoplanets grow while keeping a certain orbital separation. The final stage of terrestrial planet formation is collision among protoplanets, known as giant impacts. We also summarize the dynamical effects of disk gas on planets and the core accretion model for the formation of gas giants, and discuss the diversity of planetary systems.",
+   "doi": "10.1093/ptep/pts032",
+   "provider": "OpenAlex",
+   "score": 0.7667,
+   "sid": "S5"
+  },
+  "S6": {
+   "title": "The Earth's mantle: composition, structure, and evolution",
+   "authors": [],
+   "year": 1999,
+   "url": "https://doi.org/10.5860/choice.36-4498",
+   "abstract": "Part I. Accretion and Differentiation of the Earth: 1. Composition of the silicate Earth: implications for accretion and core formation H. St. C. O'Neill and H. Palme 2. Early differentiation of the Earth: an isotopic perspective M. T. McCulloch and V. C. Bennett 3. Primordial solar noble gas component in the Earth: consequences for the origin and evolution of the Earth and its atmosphere I. McDougall and N. Honda Part II. Dynamics and Evolution of the Earth's Mantle: 4. Understanding mantle dynamics through mathematical models and laboratory experiments R. W. Griffiths and J. S. Turner 5. Plates, plumes, mantle convection and mantle evolution G. F. Davies 6. The mantle's chemical structure: insights from the melting products of mantle plumes I. H. Campbell 7. Pyrolite: a ringwood concept and its current expression D. H. Green and T. J. Falloon Part III. Structure and Mechanical Behaviour of the Modern Mantle: 8. Seismic structure of the mantle - from subduction zone to craton B. L. N. Kennett and R. D. van der Hilst 9. Composition and temperature of the Earth's mantle: seismological models interpreted through experimental studies of mantle materials I. Jackson and S. M. Rigden 10. The viscosity of the mantle from analyses of glacial rebound phenomena K. Lambeck and P. Johnston 11. Mantle rheology: insights from laboratory studies of the processes of deformation and phase transformation M. R. Drury and J. D. Fitz Gerald.",
+   "doi": "10.5860/choice.36-4498",
+   "provider": "OpenAlex",
+   "score": 0.9,
+   "sid": "S6"
+  },
+  "S7": {
+   "title": "The role of impact and radiogenic heating in the early thermal evolution of Mars",
+   "authors": [
+    "S. Sahijpal",
+    "G. K. Bhatia"
+   ],
+   "year": 2014,
+   "url": "https://arxiv.org/abs/1408.3341v2",
+   "abstract": "The planetary differentiation models of Mars are proposed that take into account core-mantle and core-mantle-crust differentiation. The numerical simulations are presented for the early thermal evolution of Mars spanning up to the initial 25 million years (Ma) of the early solar system, probably for the first time, by taking into account the radiogenic heating due to the short-lived nuclides, 26Al and 60Fe. The influence of impact heating during the accretion of Mars is also incorporated in the simulations. The early accretion of Mars would necessitate a substantial role played by the short-lived nuclides in its heating. 26Al along with impact heating could have provided sufficient thermal energy to the entire body to substantially melt and trigger planetary scale differentiation. This is contrary to the thermal models based exclusively on the impact heating that could not produce widespread melting and planetary differentiation. The early onset of the accretion of Mars perhaps within the initial ~1.5 Ma in the early solar system could have resulted in substantial differentiation of Mars provide it accreted over the timescale of ~1 Ma. This seems to be consistent with the chronological records of the Martian meteorites.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.9,
+   "sid": "S7"
+  },
+  "S8": {
+   "title": "Tectonics, Mantle Dynamics and Coupled Lithosphere-Mantle-Core Evolution of Earth and Other Rocky Worlds",
+   "authors": [
+    "Paul Tackley"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.5194/egusphere-egu25-19527",
+   "abstract": "In recent years, our ability to model the coupled evolution of the tectonics, mantle dynamics and core cooling of Earth and terrestrial planets has improved dramatically, with corresponding improvements in our understanding of these. Simultaneously, the discovery of many rocky exoplanets plus increasingly detailed observations of Earth and solar system planets such as Mars and Venus have given additional motivation to such studies.While planetary tectonics has generally been thought of in terms of the endmembers plate tectonics and stagnant lid (perhaps alternating), we now realise that there is a spectrum of planetary tectonic modes influenced by effective lithospheric strength (~yield stress), intrusive and extrusive magmatism, and other factors. While a simple rheological description of temperature-dependence + plastic yielding can give Earth-like plate tectonics (Tackley, 2000), indicated by reproducing the oceanic plate age-area distribution (Coltice+, 2012) and plate size-frequency distribution (Mallard+, 2016), melting and magmatism facilitate further tectonic modes and greatly influence planetary evolution. While vigorous extrusive magmatism can act as an important &#8220;heat pipe&#8221; heat transport mechanism (Nakagawa+Tackley, 2012), vigorous intrusive magmatism, which is probably volumetrically larger, can produce a soft, deformable lithosphere resulting in a &#8220;plutonic squishy lid&#8221; mode (Lourenco+, 2018; 2020) that matches observations of Venus&#8217; lithosphere (Byrne+, 2023; Tian+, 2023). Combinations of these various modes can also exist (Tackley, 2023; Lourenco+Rozel, 2023).Melting and magmatism also have key influences on mantle structure and evolution due to the compositional differentiation that they produce, which tends to result in a build-up of recycled basaltic crust above the core-mantle boundary (influencing core heat flow and evolution (Nakagawa+Tackley, 2014) and at the base of the transition zone (Yan+, 2020), creating partial layering between upper and lower mantles. Indeed, the latter &#8220;basalt barrier&#8221; effect is found to be much stronger than layering induced by the negative Clapeyron slope of the ringwoodite to bridgmanite+ferropericlase transition.Further important influences include impacts, which may strongly influence early Earth/planetary tectonics (Borgeat+Tackley, 2022) and Mars crustal dichotomy (Cheng+, 2024), grain-size evolution, which strongly influences viscosity and may produce feedback",
+   "doi": "10.5194/egusphere-egu25-19527",
+   "provider": "Crossref",
+   "score": 0.9,
+   "sid": "S8"
+  },
+  "S9": {
+   "title": "Mechanisms of Earth differentiation: Consequences for the chemical structure of the mantle",
+   "authors": [
+    "Richard W. Carlson"
+   ],
+   "year": 1994,
+   "url": "https://doi.org/10.1029/94rg01874",
+   "abstract": "Compared to the mantles of the Moon and perhaps Mars, the Earth's mantle is much less differentiated chemically. Both the Moon and Mars appear to have undergone a major differentiation accompanying planet formation. The only clear signature of a similar event on the Earth is core formation. While this might imply that the Earth did not experience extensive melting and differentiation during planet formation, the higher pressures and temperatures present in the Earth could have led to a distinctly different chemical evolution for this initial differentiation. The most significant potential outcome of early differentiation on the Earth's mantle is formation of chemically distinct upper and lower mantles distinguished by Mg/Si higher and lower than chondritic, respectively. Plate tectonics on Earth provides a continuing mechanism for planet differentiation that forms crust at the expense of chemical differentiation of the mantle. Plate tectonics, however, also offers a mechanism to return the chemically distinct materials of the crust back into the mantle. Mixing of subducted crustal material into the mantle through the stirring provided by mantle convection can serve to negate the effects of crust formation on the chemical composition of the mantle. Similarly, mixing within the mantle could serve to destroy evidence of early differentiation, if such differentiation occurred on Earth. Completely efficient operation of the plate tectonic cycle would result in remixing of crust and differentiated mantle, with the end result being a homogenous mantle with composition identical to that of the bulk earth minus the materials segregated into the core. In part, this may explain the relatively undifferentiated nature of the Earth's mantle. Plate tectonics has not been completely efficient on Earth, however. Both oceanic and continental crust exist, and there is widespread evidence for chemical variability in the mantle. At least four chemically and isotopically distinct components are observed in mantle‐derived rocks. The nature of these components points to the importance of crust formation and recycling in determining the chemical variability of the mantle. Mapping of the surface expression of chemical heterogeneity in the mantle is providing new views of the chemical structure of the mantle and the geodynamic processes that operate in the Earth's interior.",
+   "doi": "10.1029/94rg01874",
+   "provider": "OpenAlex",
+   "score": 0.85,
+   "sid": "S9"
+  },
+  "S10": {
+   "title": "Effects of Earth's rotation on the early differentiation of a terrestrial magma ocean",
+   "authors": [
+    "Christian Maas",
+    "Ulrich Hansen"
+   ],
+   "year": 2015,
+   "url": "https://doi.org/10.1002/2015jb012053",
+   "abstract": "Similar to other terrestrial planets like Moon and Mars, Earth experienced a magma ocean period about 4.5 billion years ago. On Earth differentiation processes in the magma ocean set the initial conditions for core formation and mantle evolution. During the magma ocean period Earth was rotating significantly faster than today. Further, the viscosity of the magma was low, thus that planetary rotation potentially played an important role for differentiation. However, nearly all previous studies neglect rotational effects. All in all, our results suggest that planetary rotation plays an important role for magma ocean crystallization. We employ a 3‐D numerical model to study crystal settling in a rotating and vigorously convecting early magma ocean. We show that crystal settling in a terrestrial magma ocean is crucially affected by latitude as well as by rotational strength and crystal density. Due to rotation an inhomogeneous accumulation of crystals during magma ocean solidification with a distinct crystal settling between pole and equator could occur. One could speculate that this may have potentially strong effects on the magma ocean solidification time and the early mantle composition. It could support the development of a basal magma ocean and the formation of anomalies at the core‐mantle boundary in the equatorial region, reaching back to the time of magma ocean solidification.",
+   "doi": "10.1002/2015jb012053",
+   "provider": "OpenAlex",
+   "score": 0.8429,
+   "sid": "S10"
+  },
+  "S11": {
+   "title": "SPITZER EVIDENCE FOR A LATE-HEAVY BOMBARDMENT AND THE FORMATION OF UREILITES IN η CORVI At ∼1 Gyr",
+   "authors": [
+    "C. M. Lisse",
+    "Mark C. Wyatt",
+    "C. H. Chen",
+    "A. Morlok",
+    "D. M. Watson",
+    "P. Manoj"
+   ],
+   "year": 2012,
+   "url": "https://doi.org/10.1088/0004-637x/747/2/93",
+   "abstract": "We have analyzed Spitzer and NASA/IRTF 2–35 μm spectra of the warm, ∼350 K circumstellar dust around the nearby MS star η Corvi (F2V, 1.4 ± 0.3 Gyr). The spectra show clear evidence for warm, water- and carbon-rich dust at ∼3 AU from the central star, in the system's terrestrial habitability zone. Spectral features due to ultra-primitive cometary material were found, in addition to features due to impact produced silica and high-temperature carbonaceous phases. At least 9 × 10 18 kg of 0.1–100 μm warm dust is present in a collisional equilibrium distribution with dn / da ∼ a −3.5 , the equivalent of a 130 km radius Kuiper Belt object (KBO) of 1.0 g cm 3 density and similar to recent estimates of the mass delivered to the Earth at 0.6–0.8 Gyr during the late-heavy bombardment. We conclude that the parent body was a Kuiper Belt body or bodies which captured a large amount of early primitive material in the first megayears of the system's lifetime and preserved it in deep freeze at ∼150 AU. At ∼1.4 Gyr they were prompted by dynamical stirring of their parent Kuiper Belt into spiraling into the inner system, eventually colliding at 5–10 km s −1 with a rocky planetary body of mass ⩽ M Earth at ∼3 AU, delivering large amounts of water (>0.1% of M Earth 's Oceans ) and carbon-rich material. The Spitzer spectrum also closely matches spectra reported for the Ureilite meteorites of the Sudan Almahata Sitta fall in 2008, suggesting that one of the Ureilite parent bodies was a KBO.",
+   "doi": "10.1088/0004-637x/747/2/93",
+   "provider": "OpenAlex",
+   "score": 0.8,
+   "sid": "S11"
+  },
+  "S12": {
+   "title": "Identifiable Acetylene Features Predicted for Young Earth-like Exoplanets with Reducing Atmospheres Undergoing Heavy Bombardment",
+   "authors": [
+    "Paul Brandon Rimmer",
+    "Martin Ferus",
+    "Ingo P. Waldmann",
+    "Antonín Knížek",
+    "D. Kalvaitis",
+    "Ondřej Ivanek"
+   ],
+   "year": 2019,
+   "url": "https://doi.org/10.3847/1538-4357/ab55e8",
+   "abstract": "The chemical environments of young planets are assumed to be largely influenced by the impacts of bodies lingering on unstable trajectories after the dissolution of the protoplanetary disk. We explore the chemical consequences of impacts within the context of reducing planetary atmospheres dominated by carbon monoxide, methane, and molecular nitrogen. A terawatt high-power laser was selected in order to simulate the airglow plasma and blast wave surrounding the impactor. The chemical results of these experiments are then applied to a theoretical atmospheric model. The impact simulation results in substantial volume mixing ratios within the reactor of 5% hydrogen cyanide (HCN), 8% acetylene (C2H2), 5% cyanoacetylene (HC3N), and 1% ammonia (NH3). These yields are combined with estimated impact rates for the early Earth to predict surface boundary conditions for an atmospheric model. We show that impacts might have served as sources of energy that would have led to steady-state surface quantities of 0.4% C2H2, 400 ppm HCN, and 40 ppm NH3. We provide simulated transit spectra for an Earth-like exoplanet with this reducing atmosphere during and shortly after eras of intense impacts. We predict that acetylene is as observable as other molecular features on exoplanets with reducing atmospheres that have recently gone through their own “heavy bombardments,” with prominent features at 3.05 and 10.5 μm.",
+   "doi": "10.3847/1538-4357/ab55e8",
+   "provider": "OpenAlex",
+   "score": 0.7333,
+   "sid": "S12"
+  },
+  "S13": {
+   "title": "Fluorine abundances show effective shutdown of lunar volatile outgassing by crust formation",
+   "authors": [
+    "Jie-Jun Jing",
+    "Jasper Berndt",
+    "Stephan Klemme",
+    "Wim van Westrenen"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.5194/epsc2022-629",
+   "abstract": "&lt;p&gt;The observed strong depletions of volatile compounds, including chlorine and lead, in lunar rocks compared to terrestrial samples have been used to argue for significant early volatile loss from the Moon due to degassing (e.g., Sharp et al., 2010; Boyce et al., 2015; Barnes et al., 2016; 2019; Snape et al., 2022). However, the number of major degassing events and their timing are currently not well constrained. Here, we use experimentally determined mineral-melt partition coefficients of key lunar minerals (orthopyroxene, plagioclase and ilmenite) for the volatile element fluorine (F) to quantify the evolution of fluorine abundances in the Moon during the crystallization of the lunar magma ocean (LMO). We constrain the F abundance in residual lunar magma in equilibrium with initial crust-forming plagioclase in ferroan anorthosites to 18-36 ppm, &gt;70% lower than expected in the absence of outgassing with an initial LMO F abundance being identical to bulk silicate Earth. We subsequently model the F abundance evolution in the residual lunar magma ocean after crust formation starts. The modeling result suggests 334-667 F was present in the lunar urKREEP reservoir by the time 99 per cent of the initial magma ocean had solidified without further outgassing. This abundance is in excellent agreement with the 660 ppm F in urKREEP estimated from analyses of lunar samples (Treiman et al., 2014). Our results indicate significant volatile loss from the silicate Moon before crust formation followed by insignificant fluorine loss from the Moon after plagioclase started to float to form the lunar crust. This indicates major volatile degassing from the Moon essentially ended with the formation of an insulating lunar crust (Figure 1).&lt;/p&gt; &lt;p&gt;&amp;#160;&lt;/p&gt; &lt;p&gt;References&lt;/p&gt; &lt;p&gt;Barnes, J. J., Franchi, I. A., McCubbin, F. M., &amp; Anand, M. (2019). Multiple reservoirs of volatiles in the Moon revealed by the isotopic composition of chlorine in lunar basalts. Geochimica et Cosmochimica Acta, 266, 144-162.&lt;/p&gt; &lt;p&gt;Barnes, J. J., Tartese, R., Anand, M., Mccubbin, F. M., Neal, C. R., &amp; Franchi, I. A. (2016). Early degassing of lunar urKREEP by crust-breaching impact (s). Earth and Planetary Science Letters, 447, 84-94.&lt;/p&gt; &lt;p&gt;Boyce, J. W., Treiman, A. H., Guan, Y., Ma, C., Eiler, J. M., Gross, J., ... &amp; Stolper, E. M. (2015). The chlorine isotope fingerprint of the lunar magma ocean. Science Advances, ",
+   "doi": "10.5194/epsc2022-629",
+   "provider": "Crossref",
+   "score": 0.7167,
+   "sid": "S13"
+  },
+  "S14": {
+   "title": "Reduced Late Bombardment on Rocky Exoplanets around M Dwarfs",
+   "authors": [
+    "Tim Lichtenberg",
+    "Matthew S. Clement"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.3847/2041-8213/ac9521",
+   "abstract": "Ocean-vaporizing impacts of chemically reduced planetesimals onto the early Earth have been suggested to catalyze atmospheric production of reduced nitrogen compounds and trigger prebiotic synthesis despite an oxidized lithosphere. While geochemical evidence supports a dry, highly reduced late veneer on Earth, the composition of late-impacting debris around lower-mass stars is subject to variable volatile loss as a result of their hosts’ extended pre-main-sequence phase. We perform simulations of late-stage planet formation across the M-dwarf mass spectrum to derive upper limits on reducing bombardment epochs in Hadean-analog environments. We contrast the solar system scenario with varying initial volatile distributions due to extended primordial runaway greenhouse phases on protoplanets and the desiccation of smaller planetesimals by internal radiogenic heating. We find a decreasing rate of late-accreting reducing impacts with decreasing stellar mass. Young planets around stars ≤0.4 M ⊙ experience no impacts of sufficient mass to generate prebiotically relevant concentrations of reduced atmospheric compounds once their stars have reached the main sequence. For M-dwarf planets to not exceed Earth-like concentrations of volatiles, both planetesimals, and larger protoplanets must undergo extensive devolatilization processes and can typically emerge from long-lived magma ocean phases with sufficient atmophile content to outgas secondary atmospheres. Our results suggest that transiently reducing surface conditions on young rocky exoplanets are favored around FGK stellar types relative to M dwarfs.",
+   "doi": "10.3847/2041-8213/ac9521",
+   "provider": "OpenAlex",
+   "score": 0.6833,
+   "sid": "S14"
+  },
+  "S15": {
+   "title": "Analytical thermochronometric models of Earth&#8217;s crust during the late accretionary bombardment epoch (4.5-3.5 Ga)",
+   "authors": [
+    "Stephen J. Mojzsis",
+    "Oleg Abramov"
+   ],
+   "year": 2020,
+   "url": "https://doi.org/10.5194/egusphere-egu2020-3675",
+   "abstract": "&lt;p&gt;Late accretionary bombardments in the first billion years of solar system history strongly affected the initial physical and chemical states of the Earth. Evidence of ancient impacts can be preserved in the oldest known terrestrial zircons with ages up to ca. 4.4 Ga. Here, we use the Hadean zircon record to directly assess the thermal effects of impact bombardment on the early Earth&amp;#8217;s crust, couple the results to models of closure temperature-dependent diffusive loss and U-Pb age-resetting in zircon, derive zircon ages, and compare them to published ages.&lt;/p&gt;&lt;p&gt;The impact bombardment model consists of (i) a stochastic cratering model which populates the surface with craters within constraints derived from the lunar cratering record, the size/frequency distribution of the asteroid belt, and dynamical models; (ii) analytical expressions that calculate a temperature field for each crater; and (iii) a three-dimensional thermal model of the terrestrial lithosphere, where craters are allowed to cool by conduction and radiation. Equations for diffusion in zircon are coupled to these thermal models to estimate the amount of age-resetting.&lt;/p&gt;&lt;p&gt;We present modeling results for the Earth between 4.5 Ga and 3.5 Ga based new mass-production functions. Mean surface temperatures and geothermal gradients were assumed as 20 &amp;#176;C and 70 &amp;#176;C/km. Total delivered mass was estimated at 0.0013(M&lt;sub&gt;planet&lt;/sub&gt;), or 7.8 &amp;#215; 10&lt;sup&gt;21&lt;/sup&gt; kg. The size-frequency distributions of the impacts were derived from dynamical modeling. We begin model runs with a global magma ocean, which would have been formed by the Moon-forming impact. Mean impactor density of 3000 kg/m&lt;sup&gt;3&lt;/sup&gt; and impactor velocity distribution from [1,2] was used, and impact angle of each impactor was stochastically generated from a gaussian centered at 45 degrees. The typical impact velocity of the Earth is ~21 km s&lt;sup&gt;-1&lt;/sup&gt;.&lt;/p&gt;&lt;p&gt;It is important to note that the model age outputs we report omit normal processes of generation of zircon-saturated magmas that were operative in the Hadean. We find that as the impact flux decreases with time and becomes negligible for the purposes of thermal modeling by ca. 3.5 Ga. We find that the probability of randomly selecting a zircon of a given age increases with increasing age, predicting a large number of very old zircons. This contrasts with ",
+   "doi": "10.5194/egusphere-egu2020-3675",
+   "provider": "Crossref",
+   "score": 0.65,
+   "sid": "S15"
+  }
+ },
+ "evidence": {
+  "E1": {
+   "sub_question": 1,
+   "source_id": "S1",
+   "quote": "Although the terrestrial planets formed from almost exclusively non-carbonaceous material from the inner Solar system, the chemistry of the Earth’s mantle, in particular the moderately siderophile element depletion pattern and FeO and SiO2 abundances, reveal that our planet should have started its accretion by incorporating reduced material, akin (in terms of oxygen fugacity) to Aubrites and enstatite chondrites, and incorporated later more oxidized material, akin to the known non-carbonaceous iron meteorite parent bodies or of ordinary chondrites (Rubie et al., 2011).",
+   "statement": "The chemistry of Earth's mantle indicates that Earth began its accretion by incorporating reduced material and later incorporated more oxidized material.",
+   "eid": "E1"
+  },
+  "E2": {
+   "sub_question": 1,
+   "source_id": "S4",
+   "quote": "It is generally accepted that silicate-metal (`rocky') planet formation relies on coagulation from a mixture of sub-Mars sized planetary embryos and (smaller) planetesimals that dynamically emerge from the evolving circum-solar disc in the first few million years of our Solar System.",
+   "statement": "Rocky planet formation relies on coagulation from a mixture of planetary embryos and smaller planetesimals emerging from the evolving circum-solar disc.",
+   "eid": "E2"
+  },
+  "E3": {
+   "sub_question": 1,
+   "source_id": "S5",
+   "quote": "The building blocks of solid planets are called planetesimals; they are formed by coagulation of dust.",
+   "statement": "Planetesimals, formed by the coagulation of dust, serve as the building blocks of solid planets.",
+   "eid": "E3"
+  },
+  "E4": {
+   "sub_question": 1,
+   "source_id": "S5",
+   "quote": "In the early stage of planetesimal accretion, the growth mode of planetesimals is runaway growth, where larger planetesimals grow faster than smaller ones.",
+   "statement": "During the early stage of planetesimal accretion, larger planetesimals experience runaway growth by growing faster than smaller ones.",
+   "eid": "E4"
+  },
+  "E5": {
+   "sub_question": 2,
+   "source_id": "S10",
+   "quote": "On Earth differentiation processes in the magma ocean set the initial conditions for core formation and mantle evolution.",
+   "statement": "Differentiation processes occurring in the early Earth magma ocean established the initial conditions for core formation and mantle evolution.",
+   "eid": "E5"
+  },
+  "E6": {
+   "sub_question": 3,
+   "source_id": "S12",
+   "quote": "The chemical environments of young planets are assumed to be largely influenced by the impacts of bodies lingering on unstable trajectories after the dissolution of the protoplanetary disk.",
+   "statement": "The chemical environments of young planets are thought to be heavily influenced by the impacts of lingering bodies after the protoplanetary disk dissolves.",
+   "eid": "E6"
+  },
+  "E7": {
+   "sub_question": 3,
+   "source_id": "S15",
+   "quote": "Late accretionary bombardments in the first billion years of solar system history strongly affected the initial physical and chemical states of the Earth.",
+   "statement": "Late accretionary bombardments during the first billion years strongly shaped the initial physical and chemical conditions of the Earth.",
+   "eid": "E7"
+  }
+ },
+ "rejected_quotes": [],
+ "sections": [
+  {
+   "heading": "Accretion and Material Composition",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "heading": "Differentiation and Later Impacts",
+   "claim_ids": [
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "heading": "Analysis",
+   "claim_ids": [
+    "C7"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Terrestrial planets formed from non-carbonaceous material originating in the inner Solar system, and the Earth specifically started its accretion by incorporating reduced material before later incorporating more oxidized material.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states terrestrial planets formed from non-carbonaceous inner Solar system material and Earth began with reduced material then later incorporated oxidized material.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Rocky planet formation relies on coagulation from planetary embryos and planetesimals emerging from the circum-solar disc during the first few million years of the Solar System.",
+   "type": "fact",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence explicitly says rocky planet formation relies on coagulation of sub‑Mars embryos and planetesimals emerging from the disc in the first few million years.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Planetesimals, which serve as the building blocks of solid planets, are formed through the coagulation of dust and initially experience a runaway growth mode where larger planetesimals grow faster than smaller ones.",
+   "type": "fact",
+   "evidence_ids": [
+    "E3",
+    "E4"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence confirms planetesimals form by dust coagulation and early growth follows a runaway mode where larger bodies grow faster.",
+   "missing_numbers": [],
+   "citations": [
+    3
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Differentiation processes occurring within a magma ocean on Earth established the initial conditions for core formation and mantle evolution.",
+   "type": "fact",
+   "evidence_ids": [
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence states that magma‑ocean differentiation set the initial conditions for core formation and mantle evolution on Earth.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The initial physical and chemical states of the Earth were strongly affected by late accretionary bombardments taking place during the first billion years of solar system history.",
+   "type": "fact",
+   "evidence_ids": [
+    "E7"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states the same claim",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Young planet chemical environments are assumed to be influenced significantly by impacts from bodies remaining on unstable trajectories after the dissolution of the protoplanetary disk.",
+   "type": "fact",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly matches the claim wording",
+   "missing_numbers": [],
+   "citations": [
+    6
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The sequential shift from reduced to oxidized material incorporation suggests that the chemical building blocks available to the Earth changed as accretion progressed.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence provides the described sequential shift",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  }
+ ],
+ "removed_claims": [],
+ "gaps": [
+  "The precise chronological timeline detailing every specific step between dust coagulation and the final fully formed Earth is not fully provided."
+ ],
+ "references": [
+  {
+   "n": 1,
+   "sid": "S1",
+   "title": "Terrestrial planet formation from a ring of planetesimals (Invited)",
+   "authors": [
+    "Alessandro Morbidelli",
+    "Jason Woo",
+    "Max Goldberg",
+    "Katherine Dale",
+    "David Nesvorny"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.5194/epsc-dps2025-354",
+   "doi": "10.5194/epsc-dps2025-354",
+   "provider": "Crossref"
+  },
+  {
+   "n": 2,
+   "sid": "S4",
+   "title": "Late veneer and late accretion to the terrestrial planets",
+   "authors": [
+    "R. Brasser",
+    "S. J. Mojzsis",
+    "S. C. Werner",
+    "S. Matsumura",
+    "S. Ida"
+   ],
+   "year": 2016,
+   "url": "https://arxiv.org/abs/1609.01785v1",
+   "doi": "10.1016/j.epsl.2016.09.013",
+   "provider": "arXiv"
+  },
+  {
+   "n": 3,
+   "sid": "S5",
+   "title": "Dynamics and accretion of planetesimals",
+   "authors": [
+    "E. Kokubo",
+    "S. Ida"
+   ],
+   "year": 2012,
+   "url": "https://doi.org/10.1093/ptep/pts032",
+   "doi": "10.1093/ptep/pts032",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 4,
+   "sid": "S10",
+   "title": "Effects of Earth's rotation on the early differentiation of a terrestrial magma ocean",
+   "authors": [
+    "Christian Maas",
+    "Ulrich Hansen"
+   ],
+   "year": 2015,
+   "url": "https://doi.org/10.1002/2015jb012053",
+   "doi": "10.1002/2015jb012053",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 5,
+   "sid": "S15",
+   "title": "Analytical thermochronometric models of Earth&#8217;s crust during the late accretionary bombardment epoch (4.5-3.5 Ga)",
+   "authors": [
+    "Stephen J. Mojzsis",
+    "Oleg Abramov"
+   ],
+   "year": 2020,
+   "url": "https://doi.org/10.5194/egusphere-egu2020-3675",
+   "doi": "10.5194/egusphere-egu2020-3675",
+   "provider": "Crossref"
+  },
+  {
+   "n": 6,
+   "sid": "S12",
+   "title": "Identifiable Acetylene Features Predicted for Young Earth-like Exoplanets with Reducing Atmospheres Undergoing Heavy Bombardment",
+   "authors": [
+    "Paul Brandon Rimmer",
+    "Martin Ferus",
+    "Ingo P. Waldmann",
+    "Antonín Knížek",
+    "D. Kalvaitis",
+    "Ondřej Ivanek"
+   ],
+   "year": 2019,
+   "url": "https://doi.org/10.3847/1538-4357/ab55e8",
+   "doi": "10.3847/1538-4357/ab55e8",
+   "provider": "OpenAlex"
+  }
+ ],
+ "answer": {
+  "id": "A",
+  "stance": "summary",
+  "text": "The Earth formed through the accretion of material from the solar system, starting with the incorporation of reduced material followed by more oxidized material. Its formation process also involved planetesimal coagulation, early magma ocean differentiation, and later accretionary bombardments.",
+  "type": "answer",
+  "evidence_ids": [
+   "E1",
+   "E2",
+   "E3",
+   "E5",
+   "E7"
+  ],
+  "citations": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "reason": "The evidence directly states that Earth accreted reduced then oxidized material, formed via planetesimal coagulation, experienced early magma ocean differentiation, and underwent later accretionary bombardments, matching the claim.",
+  "missing_numbers": [],
+  "verdict": "SUPPORTED"
+ },
+ "metrics": {
+  "sources_read": 15,
+  "quotes_confirmed": 7,
+  "quotes_rejected": 0,
+  "draft_claims": 7,
+  "draft_supported": 7,
+  "draft_partial": 0,
+  "draft_unsupported": 0,
+  "not_checked": 0,
+  "repaired": 0,
+  "removed": 0,
+  "final_claims": 7,
+  "seconds": 25.7
+ },
+ "markdown": "# How did the Earth form?\n\n**Short answer (summary):** The Earth formed through the accretion of material from the solar system, starting with the incorporation of reduced material followed by more oxidized material. Its formation process also involved planetesimal coagulation, early magma ocean differentiation, and later accretionary bombardments. [1][2][3][4][5]\n\n## Accretion and Material Composition\n- Terrestrial planets formed from non-carbonaceous material originating in the inner Solar system, and the Earth specifically started its accretion by incorporating reduced material before later incorporating more oxidized material. [1] *(fact, supported)*\n- Rocky planet formation relies on coagulation from planetary embryos and planetesimals emerging from the circum-solar disc during the first few million years of the Solar System. [2] *(fact, supported)*\n- Planetesimals, which serve as the building blocks of solid planets, are formed through the coagulation of dust and initially experience a runaway growth mode where larger planetesimals grow faster than smaller ones. [3] *(fact, supported)*\n\n## Differentiation and Later Impacts\n- Differentiation processes occurring within a magma ocean on Earth established the initial conditions for core formation and mantle evolution. [4] *(fact, supported)*\n- The initial physical and chemical states of the Earth were strongly affected by late accretionary bombardments taking place during the first billion years of solar system history. [5] *(fact, supported)*\n- Young planet chemical environments are assumed to be influenced significantly by impacts from bodies remaining on unstable trajectories after the dissolution of the protoplanetary disk. [6] *(fact, supported)*\n\n## Analysis\n- The sequential shift from reduced to oxidized material incorporation suggests that the chemical building blocks available to the Earth changed as accretion progressed. [1] *(interpretation, supported)*\n\n## Not covered by the evidence\n- The precise chronological timeline detailing every specific step between dust coagulation and the final fully formed Earth is not fully provided.\n\n## References\n[1] Alessandro Morbidelli, Jason Woo, Max Goldberg (2025). Terrestrial planet formation from a ring of planetesimals (Invited). https://doi.org/10.5194/epsc-dps2025-354\n[2] R. Brasser, S. J. Mojzsis, S. C. Werner (2016). Late veneer and late accretion to the terrestrial planets. https://arxiv.org/abs/1609.01785v1\n[3] E. Kokubo, S. Ida (2012). Dynamics and accretion of planetesimals. https://doi.org/10.1093/ptep/pts032\n[4] Christian Maas, Ulrich Hansen (2015). Effects of Earth's rotation on the early differentiation of a terrestrial magma ocean. https://doi.org/10.1002/2015jb012053\n[5] Stephen J. Mojzsis, Oleg Abramov (2020). Analytical thermochronometric models of Earth&#8217;s crust during the late accretionary bombardment epoch (4.5-3.5 Ga). https://doi.org/10.5194/egusphere-egu2020-3675\n[6] Paul Brandon Rimmer, Martin Ferus, Ingo P. Waldmann (2019). Identifiable Acetylene Features Predicted for Young Earth-like Exoplanets with Reducing Atmospheres Undergoing Heavy Bombardment. https://doi.org/10.3847/1538-4357/ab55e8\n\n_Based on abstracts only. Automated verdicts can be wrong; check the sources._"
+}

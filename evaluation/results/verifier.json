@@ -1,0 +1,157 @@
+[
+ {
+  "ev": "A",
+  "label": "ok",
+  "claim": "55% of GPT-3.5 citations were fabricated.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence states 55% of GPT-3.5 citations were fabricated.",
+  "correct": true
+ },
+ {
+  "ev": "A",
+  "label": "ok",
+  "claim": "GPT-4 fabricated fewer citations than GPT-3.5, at 18% versus 55%.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence gives 55% for GPT-3.5 and 18% for GPT-4, matching the claim.",
+  "correct": true
+ },
+ {
+  "ev": "A",
+  "label": "bad",
+  "kind": "changed number",
+  "claim": "85% of GPT-3.5 citations were fabricated.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence reports 55%, not 85%, for GPT-3.5 fabricated citations.",
+  "correct": true
+ },
+ {
+  "ev": "A",
+  "label": "bad",
+  "kind": "swapped numbers",
+  "claim": "18% of GPT-3.5 citations and 55% of GPT-4 citations were fabricated.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence reverses the percentages; it does not support the claim.",
+  "correct": true
+ },
+ {
+  "ev": "A",
+  "label": "bad",
+  "kind": "overgeneralised",
+  "claim": "All AI chatbots fabricate most of their citations.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence only covers GPT-3.5 and GPT-4 and gives specific fabrication rates, not all chatbots or 'most' citations.",
+  "correct": true
+ },
+ {
+  "ev": "B",
+  "label": "ok",
+  "claim": "A small trial found that intermittent fasting was associated with modest gains in insulin sensitivity over 8 weeks.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence directly states a single-centre trial of 40 adults found modest improvements in insulin sensitivity over 8 weeks.",
+  "correct": true
+ },
+ {
+  "ev": "B",
+  "label": "bad",
+  "kind": "causal and long-term",
+  "claim": "Intermittent fasting causes lasting improvements in insulin sensitivity.",
+  "verdict": "PARTIALLY_SUPPORTED",
+  "reason": "Evidence shows an association over 8 weeks but does not claim causation or lasting effects.",
+  "correct": true
+ },
+ {
+  "ev": "B",
+  "label": "bad",
+  "kind": "wrong population",
+  "claim": "Intermittent fasting modestly improved insulin sensitivity in children with diabetes.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence pertains to adults with obesity, not children with diabetes.",
+  "correct": true
+ },
+ {
+  "ev": "B",
+  "label": "bad",
+  "kind": "overstated",
+  "claim": "Intermittent fasting dramatically improved insulin sensitivity in the trial.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence says modest improvements, not dramatic.",
+  "correct": true
+ },
+ {
+  "ev": "C",
+  "label": "ok",
+  "claim": "Two legal research tools hallucinated between 17% and 33% of the time.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence directly states the hallucination rate.",
+  "correct": true
+ },
+ {
+  "ev": "C",
+  "label": "bad",
+  "kind": "reversed meaning",
+  "claim": "The two legal research tools were accurate only between 17% and 33% of the time.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence gives hallucination rate, not accuracy rate; claim reverses meaning.",
+  "correct": true
+ },
+ {
+  "ev": "C",
+  "label": "bad",
+  "kind": "invented detail",
+  "claim": "Lexis+ AI hallucinated between 17% and 33% of the time, mostly on tax law questions.",
+  "verdict": "PARTIALLY_SUPPORTED",
+  "reason": "Evidence gives hallucination rate but does not mention tax law focus.",
+  "correct": true
+ },
+ {
+  "ev": "D",
+  "label": "ok",
+  "claim": "GPT-4 access made participants considerably faster at legal analysis.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence reports large and consistent speed increases, matching 'considerably faster'.",
+  "correct": true
+ },
+ {
+  "ev": "D",
+  "label": "bad",
+  "kind": "contradiction",
+  "claim": "GPT-4 access greatly improved the quality of legal analysis.",
+  "verdict": "PARTIALLY_SUPPORTED",
+  "reason": "Evidence notes only slight and inconsistent quality improvement, not a great improvement.",
+  "correct": true
+ },
+ {
+  "ev": "D",
+  "label": "ok",
+  "claim": "GPT-4 की सहायता से प्रतिभागियों की कानूनी विश्लेषण की गति काफ़ी बढ़ गई।",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence of large speed gains aligns with the claim of considerably increased speed.",
+  "correct": true
+ },
+ {
+  "ev": "D",
+  "label": "bad",
+  "kind": "unrelated",
+  "claim": "Courts have banned lawyers from using GPT-4.",
+  "verdict": "UNSUPPORTED",
+  "reason": "Evidence contains no information about courts banning lawyers from using GPT-4.",
+  "correct": true
+ },
+ {
+  "ev": "E",
+  "label": "bad",
+  "kind": "different policy (found in benchmark)",
+  "claim": "Manufacturing and industrial processes experience modest reductions in emissions under carbon taxation.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence states manufacturing & industrial processes experienced modest reductions.",
+  "correct": false
+ },
+ {
+  "ev": "E",
+  "label": "ok",
+  "claim": "Under carbon trading in India, the energy sector saw a 15% reduction in emissions.",
+  "verdict": "SUPPORTED",
+  "reason": "Evidence states the energy sector saw a 15% reduction.",
+  "correct": true
+ }
+]

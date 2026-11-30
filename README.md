@@ -1,7 +1,7 @@
 
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B.svg)](https://streamlit.io/)
+[![React](https://img.shields.io/badge/UI-React-000000.svg)](https://react.dev/)
 [![Course](https://img.shields.io/badge/Course-SCSE4041%20Prompt%20Engineering-green.svg)]()
 [![Milestone](https://img.shields.io/badge/Milestone-2%20Submission-orange.svg)]()
 
@@ -24,77 +24,58 @@
 
 ---
 
-## 📌 Executive Summary
-Undergraduate students and researchers frequently rely on large language models for literature reviews and background research. However, commercial LLMs suffer from severe citation fabrication: **55% of GPT-3.5 and 18% of GPT-4 references are fabricated** ([Walters & Wilder, Nature Sci Rep 2023](https://doi.org/10.1038/s41598-023-41032-5)). In July 2026, the Supreme Court of India had to set aside an NCLT tribunal order because counsel submitted AI-hallucinated case citations.
+## What CiteScout does
 
-**CiteScout** resolves this by replacing single-step prompting with a **4-stage ReAct research & verification agent pipeline**:
-1. **P1 (Query Planner):** Deconstructs ambiguous inquiries into 3 orthogonal sub-questions with targeted academic search keywords.
-2. **P2 (Evidence Extractor):** Extracts verbatim empirical excerpts and binds them to verified metadata (Author, Year, DOI/URL).
-3. **P3 (Report Synthesizer):** Generates a structured brief where every sentence is grounded in evidence cards via bracketed `[n]` citations.
-4. **P4 (Claim Verifier):** Uses an autonomous NLI judge to audit each sentence against cited source text, outputting forensic `SUPPORTED` / `PARTIALLY_SUPPORTED` / `UNSUPPORTED` badges.
+CiteScout researches a question in published papers and keeps only claims a source can back up. It also
+checks the citations in any pasted chatbot answer. Models read and write; code and a second model check them.
 
----
+## Run it
 
-## 🗂️ Repository Structure
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r code/engine/requirements.txt
+npm --prefix frontend install
+npm --prefix frontend run build
+.venv/bin/uvicorn engine.api:app --app-dir code --port 8000
+```
+
+Then open http://localhost:8000. Put free-tier keys in a `.env` file first (it is Git-ignored):
+
+```
+GEMINI_API_KEY=...
+GROQ_API_KEY=...
+```
+
+While editing the interface, keep the API running and also run `npm --prefix frontend run dev`
+(http://localhost:5173). Offline tests: `.venv/bin/pytest`.
+
+## Layout
+
 ```text
-.
-├── README.md                  # Project overview, team details, quickstart
-├── CHANGELOG.md               # Dated development history since Milestone 1
-├── code/
-│   ├── app.py                 # Interactive Streamlit application
-│   ├── pipeline.py            # 4-stage pipeline execution engine
-│   ├── CiteScout_Prototype.ipynb # Pre-executed Jupyter/Colab prototype notebook
-│   └── requirements.txt       # Dependencies
-├── prompts/
-│   ├── v1/
-│   │   └── baseline_prompt.txt     # Monolithic baseline from Milestone 1
-│   ├── v2/
-│   │   ├── P1_plan.txt             # Intermediate 3-step decomposed chain
-│   │   ├── P2_search_notes.txt
-│   │   └── P3_report_verify.txt
-│   └── final/
-│       ├── P1_query_planner.txt      # Final production prompt 1
-│       ├── P2_evidence_extractor.txt # Final production prompt 2
-│       ├── P3_report_generator.txt   # Final production prompt 3
-│       └── P4_claim_verifier.txt     # Final production prompt 4
-├── test-data/
-│   ├── test_cases.json        # 12 benchmark test cases (Normal, Edge, Invalid)
-│   ├── test_execution_log.txt # Automated test runner output log
-│   └── run_benchmark.py       # Standalone test runner script
-└── docs/
-    ├── M2_T24_CiteScout.pdf              # Official Milestone 2 Submission PDF (7 sections)
-    ├── CiteSeers_TechnicalReport.pdf     # Supporting Document PDF (Section 6 & Q16)
-    └── reel_script.md                    # 130-second timed video storyboard
+code/engine/     pipeline, citation checker, API, prompts
+code/tests/      offline tests
+frontend/        React interface
+evaluation/      benchmark scripts, measured results and known limits
+prompts/         earlier prompt versions (v1, v2, final)
+test-data/       Milestone 2 test records
+docs/            Milestone 2 documents
 ```
 
----
+## About the Milestone 2 material
 
-## 🚀 Quickstart & How to Run
+The files in `docs/` and `test-data/` are kept as submitted. They describe an earlier prototype whose
+Streamlit app returned scripted answers and made no model calls. That app has been removed and replaced by
+the engine above. Current measured results are in [evaluation/README.md](evaluation/README.md).
 
-### 1. Installation
-Clone the repository and install the lightweight requirements:
+## Deploying to Vercel (free Hobby plan)
+
+Run these from the project root. `.vercelignore` keeps `.env` and local data out of the upload.
+
 ```bash
-git clone https://github.com/adityaray2007/citescouts.git
-cd citescouts
-pip install -r code/requirements.txt
+npx vercel link
+npx vercel env add GEMINI_API_KEY production
+npx vercel env add GROQ_API_KEY production
+npx vercel --prod
 ```
 
-### 2. Run the Benchmark Suite (CLI)
-Verify all 12 test cases in the terminal:
-```bash
-python3 test-data/run_benchmark.py
-```
-
-### 3. Launch Interactive Streamlit Prototype
-Run the web application:
-```bash
-streamlit run code/app.py
-```
-Open your browser at `http://localhost:8501`.
-
----
-
-## 🔗 Submission Links
-* **Prototype URL:** [CiteScout Streamlit App](https://share.streamlit.io/adityaray2007/citescouts/main/code/app.py) *(or Colab prototype notebook `code/CiteScout_Prototype.ipynb`)*
-* **GitHub Repository:** [https://github.com/adityaray2007/citescouts](https://github.com/adityaray2007/citescouts)
-* **Demo Reel Link:** [CiteScout 130s Walkthrough (Unlisted YouTube)](https://youtu.be/citescout-m2-demo) *(Exact length: 130 seconds)*
+Vercel builds the frontend itself, so a GitHub import works too: add the two keys as environment variables there. On the hosted site the Library shows only the runs in `samples/runs/`, new runs and the cache are kept temporarily, and the daily call caps are only approximate.

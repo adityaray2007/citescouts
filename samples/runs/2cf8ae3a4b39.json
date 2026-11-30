@@ -1,0 +1,665 @@
+{
+ "id": "2cf8ae3a4b39",
+ "question": "Does smoking cause lung cancer?",
+ "created": "2026-11-29T14:32:17.055512+00:00",
+ "models": {
+  "writer": "gemini-3.5-flash-lite",
+  "judge": "openai/gpt-oss-120b"
+ },
+ "plan": {
+  "is_research_question": true,
+  "reason": "The question investigates a well-established causal relationship between smoking and lung cancer, which is extensively documented in medical and epidemiological literature.",
+  "language": "English",
+  "question_en": "Does smoking cause lung cancer?",
+  "sub_questions": [
+   {
+    "id": 1,
+    "facet": "Epidemiology and Risk Assessment",
+    "question": "What is the statistical correlation and risk increase of lung cancer among cigarette smokers compared to non-smokers?",
+    "query": "smoking epidemiology relative risk lung cancer"
+   },
+   {
+    "id": 2,
+    "facet": "Mechanisms of Carcinogenesis",
+    "question": "What are the specific biological and cellular mechanisms by which tobacco smoke induces carcinogenesis in lung tissue?",
+    "query": "tobacco smoke carcinogens cellular DNA damage lung"
+   },
+   {
+    "id": 3,
+    "facet": "Causality and Clinical Studies",
+    "question": "What clinical and pathological evidence confirms the causal link between tobacco use and the development of malignant lung tumors?",
+    "query": "pathology causal relationship tobacco lung tumors"
+   }
+  ]
+ },
+ "trace": [
+  {
+   "sub_question": 1,
+   "query": "smoking epidemiology relative risk lung cancer",
+   "sources": 5,
+   "quotes": 2
+  },
+  {
+   "sub_question": 2,
+   "query": "tobacco smoke carcinogens cellular DNA damage lung",
+   "sources": 5,
+   "quotes": 3
+  },
+  {
+   "sub_question": 3,
+   "query": "pathology causal relationship tobacco lung tumors",
+   "sources": 5,
+   "quotes": 0
+  },
+  {
+   "sub_question": 3,
+   "thought": "The previous specific search yielded unrelated papers, so I will broaden the query to focus on the established epidemiological and pathological evidence linking smoking to lung cancer.",
+   "action": "search"
+  },
+  {
+   "sub_question": 3,
+   "query": "tobacco smoking lung cancer causal evidence pathology",
+   "sources": 5,
+   "quotes": 1
+  }
+ ],
+ "warnings": [],
+ "sources": {
+  "S1": {
+   "title": "Background: cigarette smoking is the greatest known risk factor for lung cancer, and people with different smoking status may process risk information differently. While psychological distress has been linked with smoking status, little is known about the",
+   "authors": [
+    "Sunil Mathur",
+    "Marian Levy"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.2427/8839",
+   "abstract": "Background: cigarette smoking is the greatest known risk factor for lung cancer, and people with different smoking status may process risk information differently. While psychological distress has been linked with smoking status, little is known about the impact of distress on lung cancer perception or the moderating role of physical activity and race. This study explores the association of lung cancer perception and distress and investigates the effects of physical activity and race on that association. Methods: the study uses a national, biennial survey (the Health Information National Trends Survey) that was designed to collect nationally representative data on the American public’s need for, access to, and use of cancer-related information using a cross-sectional, complex sample survey design. Out of 5 586 participants, 1 015 were current smokers, 1 599 were former smokers, 2 877 were never smokers. Of the sample, 1 765 participants answered the lung cancer risk perception question and had no personal history of lung cancer. Statistical analysis contrasts smokers, former smokers, and never smokers to examine the association of lung cancer perception and distress and the moderating role of physical activity and race. Results: distress and lung cancer risk perception were significantly positively associated (p value < 0.001). Respondents who were current smokers and were distressed had very high odds of agreeing that they have a somewhat high chance (odds ratio=900.8, CI: 94.23, 8 611.75; p value < 0.001) or a very high chance (odds ratio=500.44 CI: 56.53, 4 430.02, p value < 0.001) of developing lung cancer in the future as compared to not distressed never smokers. However, race and physical activity status did not significantly affect perception of risk. Perceptions of risk are important precursors of health change. Conclusions: elevated distress level and higher perceived risk, in addition to physical activity status and race, could potentially be used to develop targeted interventions, such as tailoring quitting support for smokers at elevated distress levels, which may enhance success rate of quitting smoking and staying quit.",
+   "doi": "10.2427/8839",
+   "provider": "Crossref",
+   "score": 0.8714,
+   "sid": "S1"
+  },
+  "S2": {
+   "title": "Epidemiology of lung cancer",
+   "authors": [
+    "Krishna Chaitanya Thandra",
+    "Adam A. Barsouk",
+    "Kalyan Saginala",
+    "John Sukumar Aluru",
+    "Alexander Barsouk"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.5114/wo.2021.103829",
+   "abstract": "Lung cancer is the leading cause of global cancer incidence and mortality, accounting for an estimated 2 million diagnoses and 1.8 million deaths. Neoplasms of the lungs are the second most common cancer diagnosis in men and women (after prostate and breast cancer, respectively). With increasing access to tobacco and industrialization in developing nations, lung cancer incidence is rising globally. The average age of diagnosis is 70 years old. Men are twice as likely to be diagnosed with lung cancer, which largely reflects differences in tobacco consumption, although women may be more susceptible due to higher proportions of epidermal growth factor receptor mutations and the effects of oestrogen. African American men in the US are at the highest risk of lung cancer. Family history increases risk by 1.7-fold, with a greater risk among first-degree relatives. Tobacco smoking is the greatest preventable cause of death worldwide, accounting for up to 90% of lung cancer cases, and continued consumption is projected to increase global cancer incidence, particularly in developing nations such as China, Russia, and India. Second-hand smoke among children and spouses has likewise been implicated. Radon from natural underground uranium decay is the second leading cause of lung cancer in the developed world. Occupational hazards such as asbestos and environmental exposures such as air pollution, arsenic, and HIV and Tb infection have all been implicated in lung carcinogenesis, while cannabis smoking, electronic cigarettes, heated tobacco products, and COVID-19 have been hypothesized to increase risk.",
+   "doi": "10.5114/wo.2021.103829",
+   "provider": "OpenAlex",
+   "score": 0.8,
+   "sid": "S2"
+  },
+  "S3": {
+   "title": "Commentary: 'Smoking and lung cancer'--the embryogenesis of modern epidemiology",
+   "authors": [
+    "Jan Paul Vandenbroucke"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1093/ije/dyp292",
+   "abstract": "The reading of paper by Cornfield et al.1 on ‘Smoking and Lung Cancer’ is a real treat to anyone who is interested in the roots of causal reasoning in today's epidemiology. It is surprising how much was already known: basic notions about confounding, selection and other biases, genetic influences, misclassification, the nature of observational evidence and the threshold for action when evidence is not perfect. All these ideas are present in the paper—not with their present-day names, but with a clear exposé about the concepts in crisp language, as they pertained to the 1950s debate on smoking and lung cancer. These ideas still figure as essential topics for discussion in today's textbooks. A reading of the paper makes clear how much modern epidemiology was formed by the discussions about smoking and lung cancer. In this commentary, I have tried to elucidate key aspects of the paper, to indicate how they still lead to debate in the 21st century—50 years after the original publication. The magnitude of the excess lung-cancer risk among cigarette smokers is so great that the results cannot be interpreted as arising from an indirect association of cigarette smoking with some other agent or characteristic, since this hypothetical agent would have to be at least as strongly associated with lung cancer as cigarette use; no such agent has been found or suggested.1 The original argument went beyond the sensitivity analysis for unknown confounder(s). Two corollaries followed in the paper. The first was: ‘If two uncorrelated agents, A and B, each increase the risk of a disease, and if the risk of the disease in the absence of either agent is small (in a sense to be defined), then the apparent relative risk for A, r, is less than the risk for A in the absence of B’. In plain language, by the authors themselves: ‘The presence of other real causes thus reduces the apparent relative risk’. As the authors explain, smoking has a lower relative risk for coronary heart disease than for lung cancer, which means that for coronary heart disease ‘other causes of great importance must be present, as is manifested by the high mortality from this disease among nonsmokers.’ These ideas have been refined in the sufficient cause model that has influenced epidemiology since the 1980s: a strong cause, in terms of a large relative risk, is one that plays a role in a large fraction of cases, whereas a weak cause only in a smaller fraction.7,8 The second corollary was ‘If a causal agent A ",
+   "doi": "10.1093/ije/dyp292",
+   "provider": "OpenAlex",
+   "score": 0.7893,
+   "sid": "S3"
+  },
+  "S4": {
+   "title": "The Changing Epidemiology of Smoking and Lung Cancer Histology",
+   "authors": [
+    "Ernst L. Wynder",
+    "Joshua E. Muscat"
+   ],
+   "year": 1995,
+   "url": "https://doi.org/10.1289/ehp.95103s8143",
+   "abstract": "In 1950, the first large-scale epidemiological studies demonstrated that lung cancer is causatively associated with cigarette smoking, a finding subsequently confirmed by the Royal College of Physicians in London, the U.S. Surgeon General, and the World Health Organization. Although cigarette consumption has gradually decreased in the United States from a high of about 3800 cigarettes per adult per year in 1965 to about 2800 cigarettes in 1993, death from lung cancer has reached a high among males at the rate of 74.9/100,000/year and among females at the rate of 28.5. However, in the younger cohorts, the lung cancer death rate is decreasing in both men and women. In this overview we discuss the steeper increase during recent decades of lung adenocarcinoma incidence compared with squamous cell carcinoma of the lung. In 1950, the ratio of these two major types of lung cancer in males was about 1:18; today it is about 1:1.2-1.4. This overview discusses two concepts that are regarded as contributors to this change in the histological types of lung cancer. One factor is the decrease in average nicotine and tar delivery of cigarettes from about 2.7 and 38 mg in 1955 to 1.0 and 13.5 mg in 1993, respectively. Other major factors for the reduced emission of smoke relate to changes in the composition of the cigarette tobacco blend and general acceptance of cigarettes with filter tips; the latter constitute 97% of all cigarettes currently sold. However, smokers of low-yield cigarettes compensate for the low delivery of nicotine by inhaling the smoke more deeply and by smoking more intensely; such smokers may be taking up to 5 puffs/min with puff volumes up to 55 ml. Under these conditions, the peripheral lung is exposed to increased amounts of smoke carcinogens that are suspected to lead to lung adenocarcinoma. Among the important changes in the composition of the tobacco blend of the U.S. cigarette is a significant increase in nitrate content (0.5% to 1.2-1.5%), which raises the yields of nitrogen oxides and N-nitrosamines in the smoke. Furthermore, the more intense smoking by the consumers of low-yield cigarettes increases N-nitrosamines in the smoke 2- to 3-fold. Among the N-nitrosamines is 4-(methylnitrosamino)-1-(3-pyridyl)-1-butanone (NNK), a powerful lung carcinogen in animals that is exclusively formed from nicotine. This organ-specific tobacco-specific nitrosamine (TSNA) induces adenocarcinoma of the lung. All of these factors, the more intense smoking, the ",
+   "doi": "10.1289/ehp.95103s8143",
+   "provider": "OpenAlex",
+   "score": 0.7429,
+   "sid": "S4"
+  },
+  "S5": {
+   "title": "Cigarette Smoking and Risk of Lung Metastasis from Esophageal Cancer",
+   "authors": [
+    "Julian A. Abrams",
+    "Paul C. Lee",
+    "Jeffrey L. Port",
+    "Nasser K. Altorki",
+    "Alfred I. Neugut"
+   ],
+   "year": 2008,
+   "url": "https://doi.org/10.1158/1055-9965.epi-08-0232",
+   "abstract": "Abstract Background: Whereas extensive research has explored the effect of environmental factors on the etiology of specific cancers, the influence of exposures such as smoking on risk of site-specific metastasis is unknown. We investigated the association of cigarette smoking with lung metastasis in esophageal cancer. Methods: We conducted a case-control study of esophageal cancer patients from two centers, comparing cases with lung metastases to controls without lung metastases. Information was gathered from medical records on smoking history, imaging results, site(s) of metastasis, and other patient and tumor characteristics. We used logistic regression to assess association. Results: We identified 354 esophageal cancer cases; smoking status was known in 289 (82%). Among patients with lung metastases, 73.6% (39 of 53) were ever smokers, versus 47.8% (144 of 301) of patients without lung metastases [P = 0.001; summary odds ratio (OR), 2.52; 95% confidence interval (95% CI), 1.17-5.45; stratified by histology]. Smoking was associated with a nonsignificant increased adjusted odds of lung metastasis (OR, 1.89; 95% CI, 0.80-4.46). Upper esophageal subsite (OR, 4.71; 95% CI, 1.20-18.5), but not histology (squamous OR 0.65,95% CI 0.27-1.60), was associated with lung metastasis. Compared with the combined never/unknown smoking status group, smoking was associated with a significantly increased odds of lung metastasis (OR, 2.35; 95% CI, 1.11-4.97). There was no association between liver metastasis and smoking (OR, 0.88; 95% CI, 0.42-1.83). Conclusions: Smoking is associated with increased odds of lung metastasis from esophageal cancer, and this relationship seems to be site specific. Future studies are needed to determine whether smoking affects the tumor cell or the site of metastasis, and whether this changes the survival outcome. (Cancer Epidemiol Biomarkers Prev 2008;17(10):2707–13)",
+   "doi": "10.1158/1055-9965.epi-08-0232",
+   "provider": "Crossref",
+   "score": 0.6714,
+   "sid": "S5"
+  },
+  "S6": {
+   "title": "Tobacco Smoke Carcinogens and Lung Cancer",
+   "authors": [
+    "Stephen S. Hecht"
+   ],
+   "year": 1999,
+   "url": "https://doi.org/10.1093/jnci/91.14.1194",
+   "abstract": "The complexity of tobacco smoke leads to some confusion about the mechanisms by which it causes lung cancer. Among the multiple components of tobacco smoke, 20 carcinogens convincingly cause lung tumors in laboratory animals or humans and are, therefore, likely to be involved in lung cancer induction. Of these, polycyclic aromatic hydrocarbons and the tobacco-specific nitrosamine 4-(methylnitrosamino)-1-(3-pyridyl)-1-butanone are likely to play major roles. This review focuses on carcinogens in tobacco smoke as a means of simplifying and clarifying the relevant information that provides a mechanistic framework linking nicotine addiction with lung cancer through exposure to such compounds. Included is a discussion of the mechanisms by which tobacco smoke carcinogens interact with DNA and cause genetic changes--mechanisms that are reasonably well understood--and the less well defined relationship between exposure to specific tobacco smoke carcinogens and mutations in oncogenes and tumor suppressor genes. Molecular epidemiologic studies of gene-carcinogen interactions and lung cancer--an approach that has not yet reached its full potential--are also discussed, as are inhalation studies of tobacco smoke in laboratory animals and the potential role of free radicals and oxidative damage in tobacco-associated carcinogenesis. By focusing in this review on several important carcinogens in tobacco smoke, the complexities in understanding tobacco-induced cancer can be reduced, and new approaches for lung cancer prevention can be envisioned.",
+   "doi": "10.1093/jnci/91.14.1194",
+   "provider": "OpenAlex",
+   "score": 1.0143,
+   "sid": "S6"
+  },
+  "S7": {
+   "title": "Tobacco smoke carcinogens: Human uptake and DNA interactions",
+   "authors": [
+    "Stephen S Hecht"
+   ],
+   "year": 2004,
+   "url": "https://doi.org/10.1093/oso/9780198526872.003.0005",
+   "abstract": "Abstract Tobacco products cause approximately 30 per cent of all cancer death in developed countries (Peto et al. 1996; World Health Organization 1997). In spite of this, there are over 1 billion smokers in the world (World Health Organization 1997). Exposure to environmental tobacco smoke (ETS) is also a recognized cause of cancer (National Cancer Institute 1999). Mortality from cancers caused by tobacco products-lung, larynx, oral cavity, esophagus, pancreas, kidney, liver, bladder, stomach, and colon­ will continue to be significant in the foreseeable future (International Agency for Research on Cancer 1986b; Doll 1996; Chao et al. 2000). We need to achieve a better understanding of mechanisms of tobacco-induced cancer in humans in order to develop new cancer prevention strategies.",
+   "doi": "10.1093/oso/9780198526872.003.0005",
+   "provider": "Crossref",
+   "score": 0.7286,
+   "sid": "S7"
+  },
+  "S8": {
+   "title": "Understanding tobacco smoke carcinogen NNK and lung tumorigenesis (Review)",
+   "authors": [
+    "Gohar G. Akopyan",
+    "Benjamin Bonavida"
+   ],
+   "year": 2006,
+   "url": "https://doi.org/10.3892/ijo.29.4.745",
+   "abstract": "The deleterious effects of tumor-promoting tobacco carcinogen, nitrosamine 4-(methylnitrosamino)-1-(3-pyridyl)-1-butanone (NNK, nicotine-derived nitrosamine ketone) have undoubtedly been stipulated. Though many tobacco agents play a part in the development of lung tumors, the potent effects of NNK remain unmatched. It is therefore critical to distinguish the variety of cofactors involved in NNK-mediated pathogenesis, and the unique pathways necessary for successful cellular biotransformation. Current reviews have consistently identified the strengths of NNK and prospective tumor capabilities. Others have delineated specific cellular factors mediating NNK and lung tumors, and have identified metabolic and signaling pathways largely responsible for NNK activation and tumorigenic initiation. Unique to this review is that it summarizes the extensive network of cofactors and cellular mechanisms that promote NNK-specific lung tumorigenesis. As such, it displays a fuller, more comprehensive overview, bringing us one step closer to understanding the fatal consequences of NNK, thus, discovering new avenues that successfully break the cycle of NNK-mediated lung carcinogenesis.",
+   "doi": "10.3892/ijo.29.4.745",
+   "provider": "OpenAlex",
+   "score": 0.65,
+   "sid": "S8"
+  },
+  "S9": {
+   "title": "Beyond DNA Damage: The Impact of Tobacco Smoke and Its Derivatives on MicroRNAs in Lung Cancer Pathogenesis",
+   "authors": [
+    "Alina M. Perevalova",
+    "Lyudmila F. Gulyaeva",
+    "Vladimir O. Pustylnyak"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.3390/cancers18213516",
+   "abstract": "Tobacco smoking continues to represent the leading risk factor for multiple malignancies, most notably lung cancer (LC), which exhibits a complex molecular pathogenesis. While classical models prioritize direct DNA damage and mutagenesis, growing evidence points to the role of mechanisms not directly dependent on structural DNA lesions. In particular, dysregulation of oncogenic and tumor-suppressive microRNAs (miRNAs) has emerged as a promising area of research. Although numerous miRNAs potentially involved in LC pathogenesis have been reported to be altered by tobacco exposure, the available evidence is fragmented. This heterogeneity, compounded by the chemical complexity of tobacco smoke, prevents the formation of a comprehensive landscape of its pathogenetic mechanisms. This review aims to systematize existing data on tobacco smoke–induced changes in miRNA expression profiles in LC, with reference to individual tobacco smoke constituents, and to identify key biological processes likely modulated by these changes.",
+   "doi": "10.3390/cancers18213516",
+   "provider": "Crossref",
+   "score": 0.6214,
+   "sid": "S9"
+  },
+  "S10": {
+   "title": "Aldehydes are the predominant forces inducing DNA damage and inhibiting DNA repair in tobacco smoke carcinogenesis",
+   "authors": [
+    "Mao-wen Weng",
+    "Hyun‐Wook Lee",
+    "Sung‐Hyun Park",
+    "Yu Hu",
+    "Hsing-Tsui Wang",
+    "Lung‐Chi Chen"
+   ],
+   "year": 2018,
+   "url": "https://doi.org/10.1073/pnas.1804869115",
+   "abstract": "Tobacco smoke (TS) contains numerous cancer-causing agents, with polycyclic aromatic hydrocarbons (PAHs) and nitrosamines being most frequently cited as the major TS human cancer agents. Many lines of evidence seriously question this conclusion. To resolve this issue, we determined DNA adducts induced by the three major TS carcinogens: benzo(a)pyrene (BP), 4-(methylnitrosamine)-1-(3-pyridyl)-1-butanoe (NNK), and aldehydes in humans and mice. In mice, TS induces abundant aldehyde-induced γ-hydroxy-propano-deoxyguanosine (γ-OH-PdG) and α-methyl-γ-OH-PdG adducts in the lung and bladder, but not in the heart and liver. TS does not induce the BP- and NNK-DNA adducts in lung, heart, liver, and bladder. TS also reduces DNA repair activity and the abundance of repair proteins, XPC and OGG1/2, in lung tissues. These TS effects were greatly reduced by diet with polyphenols. We found that γ-OH-PdG and α-methyl-γ-OH-PdG are the major adducts formed in tobacco smokers' buccal cells as well as the normal lung tissues of tobacco-smoking lung cancer patients, but not in lung tissues of nonsmokers. However, the levels of BP- and NNK-DNA adducts are the same in lung tissues of smokers and nonsmokers. We found that while BP and NNK can induce BPDE-dG and O6-methyl-dG adducts in human lung and bladder epithelial cells, these inductions can be inhibited by acrolein. Acrolein also can reduce DNA repair activity and repair proteins. We propose a TS carcinogenesis paradigm. Aldehydes are major TS carcinogens exerting dominant effect: Aldehydes induce mutagenic PdG adducts, impair DNA repair functions, and inhibit many procarcinogens in TS from becoming DNA-damaging agents.",
+   "doi": "10.1073/pnas.1804869115",
+   "provider": "OpenAlex",
+   "score": 0.6143,
+   "sid": "S10"
+  },
+  "S11": {
+   "title": "A causal relationship between the lipidome and central nervous system tumors",
+   "authors": [
+    "yongxue Li",
+    "Lihao Lin",
+    "Wenhui Zhang",
+    "Yan Wang",
+    "YI GUAN"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.21203/rs.3.rs-4397285/v1",
+   "abstract": "Abstract Background The incidence of central nervous system (CNS) tumors is increasing. However, despite advances in treatment, the etiological factors and mechanisms remain poorly understood. Recent studies have increasingly linked the lipidome to the development of CNS tumors. However, the actual association between liposomes and nervous system tumors remains speculative and lacks definitive conclusions. Methods To address this gap, we used a Mendelian randomization approach to systematically evaluate the association between the lipidome and five common types of CNS tumors. Results Our findings revealed a causal association between 16 lipids and glioblastoma, six lipids and benign meningiomas, two lipids and pituitary tumors and craniopharyngiomas, three lipids and benign cranial nerve tumors, and two lipids and benign spinal cord tumors. Conclusions This study represents the first comprehensive examination of the association between lipid groups and common CNS tumors, offering crucial insights for further fundamental research into the etiology and clinical management of these conditions.",
+   "doi": "10.21203/rs.3.rs-4397285/v1",
+   "provider": "Crossref",
+   "score": 0.6571,
+   "sid": "S11"
+  },
+  "S12": {
+   "title": "Pathology of carcinoma of the lung associated with asbestos exposure",
+   "authors": [
+    "M Kannerstein",
+    "Jacob Churg"
+   ],
+   "year": 1972,
+   "url": "https://doi.org/10.1002/1097-0142(197207)30:1<14::aid-cncr2820300104>3.0.co;2-9",
+   "abstract": "Fifty cases of carcinoma of the lung in patients occupationally exposed to asbestos were compared with 50 matched control cases of carcinoma of the lung. The two series differed significantly only in the distribution of the tumors in relation to upper and lower lobes. Another statistically less striking difference was a somewhat more frequent severe pleural involvement in the exposed group. Position within a lobe, cell types, and metastatic incidence and pattern showed no significant difference between the two series. This essential similarity would appear to be in agreement with epidemiologic and experimental investigations indicating that asbestos is a co-carcinogen. It is weak in itself, but markedly augments the effect of another potent carcinogen which in the human population is probably cigarette smoke.",
+   "doi": "10.1002/1097-0142(197207)30:1<14::aid-cncr2820300104>3.0.co;2-9",
+   "provider": "OpenAlex",
+   "score": 0.5143,
+   "sid": "S12"
+  },
+  "S13": {
+   "title": "Bridging the Gap: Exploring the Causal Relationship between Metformin and Tumors",
+   "authors": [
+    "zexin zhang",
+    "wenfeng wu",
+    "zexia wu",
+    "yihan he",
+    "xuesong chang",
+    "shenyuan deng"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.21203/rs.3.rs-3910448/v1",
+   "abstract": "Abstract Objective Many studies have reported that metformin can reduce the risk of tumor. However, the level of evidence is low, and the results of the studies are conflicting. Methods We conducted a tumor associated Phenome-wide Mendelian randomization (MR-PheWAS) analysis to explore the causal relationship between metformin and tumors. Two cohorts of metformin came from UK Biobank. The full phenotype data of tumors came from FinnGen_R10. We elucidated the causal association through two-sample MR analysis (TSMR). More importantly, we conducted a meta-analysis to ensure the unbiased results. In MR analysis, we used Inverse-Variance Weighted (IVW) method as the main outcome indicator. Subsequently, we integrated 2 cohorts for the meta-analysis. Finally, we attempted to explore this mechanisms through a mediational MR analysis. Results MR results showed that metformin may have a causal relationship with a total of 13 tumor associated phenotypes in training cohort. 4 phenotypes were validated in the testing cohort. In training and testing cohort, metformin have a protective effect on Malignant neoplasm of breast, HER-positive, Brain meningioma, Malignant neoplasm of oral cavity and Malignant cancer of tonsil and base of tongue. Intriguingly, after integrating the results of two cohorts for meta-analysis, a total of 12 results were significant. A mediational MR analysis showed that the effects of metformin against Brain meningioma may be weaken by family Oxalobacteraceae. Conclusions Metformin may have potential preventive and therapeutic effects on a variety of tumors, we don’t recommend routine use of metformin alone because there was no clear cause-and-effect relationship between them.",
+   "doi": "10.21203/rs.3.rs-3910448/v1",
+   "provider": "Crossref",
+   "score": 0.4886,
+   "sid": "S13"
+  },
+  "S14": {
+   "title": "Facts and fiction of the relationship between preexisting tuberculosis and lung cancer risk: A systematic review",
+   "authors": [
+    "Huiying Liang",
+    "Xuelian Li",
+    "Xiaosong Yu",
+    "Peng Guan",
+    "Zhihua Yin",
+    "Qincheng He"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1002/ijc.24636",
+   "abstract": "There has been conflicting evidence concerning the possible association between tuberculosis (TB) and subsequent risk of lung cancer. To investigate whether currently published epidemiological studies can clarify this association, we performed a systematic review of 37 case-control and 4 cohort studies (published between January 1966 and January 2009) and a meta-analysis of risk estimates, with particular attention to the role of smoking, passive smoking and the timing of diagnosis of TB on this relationship. Data for the review show a significantly increased lung cancer risk associated with preexisting TB. Importantly, the association was not due to confounding by the effects of tobacco use (RR=1.8, 95% confidence interval (CI)=1.4-2.2, among never smoking individuals), lifetime environmental tobacco smoke exposure (RR=2.9, 95%CI=1.6-5.3, after controlling) or the timing of diagnosis of TB (the increased lung cancer risk remained 2-fold elevated for more than 20 years after TB diagnosis). Interestingly, the association was significant with adenocarcinoma (RR=1.6, 95%CI=1.2-2.1), but no significant associations with squamous and small cell type of lung cancer were observed. Although no causal mechanism has been demonstrated for such an association, present study supports a direct relation between TB and lung cancer, especially adenocarcinomas.",
+   "doi": "10.1002/ijc.24636",
+   "provider": "OpenAlex",
+   "score": 0.4714,
+   "sid": "S14"
+  },
+  "S15": {
+   "title": "Pituitary tumors and the risk of other malignancies: is the relationship coincidental or causal?",
+   "authors": [
+    "Sandra Pekic",
+    "Marko Stojanovic",
+    "Vera Popovic"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.1530/eo-21-0033",
+   "abstract": "Pituitary adenomas are benign neoplasms of the pituitary. The most prevalent are prolactinomas and non-functioning pituitary adenomas, followed by growth hormone- and ACTH-secreting adenomas. Most pituitary adenomas seem to be sporadic and their persistent growth is very atypical. No molecular markers predict their behavior. The occurrence of pituitary adenomas and malignancies in the same patient can be either pure coincidence or caused by shared underlying genetic susceptibility involved in tumorigenesis. Detailed family history on cancers/tumors in the first, second and third generation of family members on each side of the family has been reported in a few studies. They found an association of pituitary tumors with positive family history for breast, lung and colorectal cancer. We have reported that in about 50% of patients with pituitary adenomas, an association with positive family history for cancer has been found independent of secretory phenotype (acromegaly, prolactinoma, Cushingʼs disease or non-functioning pituitary adenomas). We also found earlier onset of pituitary tumors (younger age at diagnosis of pituitary tumors) in patients with a strong family history of cancer. In our recent unpublished series of 1300 patients with pituitary adenomas, 6.8% of patients were diagnosed with malignancy. The latency period between the diagnosis of pituitary adenoma and cancer was variable, and in 33% of patients, it was longer than 5 years. Besides the inherited trophic mechanisms (shared underlying genetic variants), the potential influence of shared complex epigenetic influences (environmental and behavioral factors – obesity, smoking, alcohol intake and insulin resistance) is discussed. Further studies are needed to better understand if patients with pituitary adenomas are at increased risk for cancer.",
+   "doi": "10.1530/eo-21-0033",
+   "provider": "Crossref",
+   "score": 0.3857,
+   "sid": "S15"
+  },
+  "S16": {
+   "title": "Smoking and lung cancer",
+   "authors": [
+    "Graham G. Giles",
+    "Peter Boyle"
+   ],
+   "year": 2010,
+   "url": "https://doi.org/10.1093/acprof:oso/9780199566655.003.0027",
+   "abstract": "The establishment of the causal link between smoking and lung cancer was an epidemiological triumph won against considerable resistance marshalled by the tobacco industry. This chapter reviews how the evidence that smoking causes lung cancer was accumulated and weighed against criteria adopted to establish the causal significance of epidemiological associations between an exposure and disease. The history of elucidating the association between lung cancer and smoking is now fundamental to modern epidemiological thinking and practice but in the early to mid-20th century the science of epidemiology was new and in the making, and the research on smoking and lung cancer contributed to the development of epidemiology as a discipline. In addition to the evaluation of epidemiological evidence, the case for causality was strengthened by evidence from human pathology and by evidence from experimental studies using animal models.",
+   "doi": "10.1093/acprof:oso/9780199566655.003.0027",
+   "provider": "OpenAlex",
+   "score": 0.9,
+   "sid": "S16"
+  },
+  "S17": {
+   "title": "Tobacco Aerosols, Lung Injury, and Cancer: Pathology, Precision Therapy, and AI Diagnostics",
+   "authors": [
+    "Wael Abdo Hassan",
+    "Aya Hamada Abdel Hamid",
+    "Manar Ekramy Abdelhaleem",
+    "Menna Tarek Ahmed",
+    "Yousef Hany Mohamed",
+    "Yousef Sayed Mohamed"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.2174/0115733947523736260921081141",
+   "abstract": "Introduction/Objective: Tobacco aerosols causes overlapping but unequal pulmonary injury. This review compares combustible cigarettes, electronic nicotine delivery systems (ENDS), and heated tobacco products (HTPs), while examining t inflammatory susceptibility of the host, ferroptosis-immune crosstalk, precision oncology, and artificial intelligence (AI). Methods: A structured narrative search of PubMed/MEDLINE, ClinicalTrials.gov, major guidelines, and authoritative regulatory sources prioritised 2015–2026 evidence and pivotal earlier studies. Evidence was graded by design, independence, clinical relevance, and traceability. Results: Combustible smoking has definitive causal links to chronic obstructive pulmonary disease and lung cancer. ENDS are established causes of e-cigarette or vaping product use-associated lung injury, whereas long-term cancer risk remains unquantified. HTPs reduce selected emissions but retain toxicants, with no demonstrated reduction in cancer incidence. Candidate IL-10, IL-18, and related variants suggest inherited modulation of inflammatory susceptibility, but current associations are population-specific and not ready for clinical risk prediction. Ferroptosis interacts bidirectionally with CD8+ T cells and myeloid populations, making cell type and disease stage critical. AI may support screening and pathology triage, but heterogeneity, bias, limited external validation, explainability, workflow integration, and model drift constrain implementation. Discussion: These findings support an exposure hierarchy rather than equivalence: shared injury pathways do not imply equal risk, and host-genetic, ferroptosis, and AI findings remain insufficiently validated for routine clinical use. Conclusion: Clinical translation should prioritise complete cessation, structured exposure assessment, guideline-concordant molecular testing, human-supervised AI, and prospective exposure-resolved multi-omics studies.",
+   "doi": "10.2174/0115733947523736260921081141",
+   "provider": "OpenAlex",
+   "score": 0.66,
+   "sid": "S17"
+  },
+  "S18": {
+   "title": "Relationships between the phenotypes of lung cancer, occupational exposure to inhaled particles, and tobacco smoking",
+   "authors": [
+    "Mohamad El Zoghbi"
+   ],
+   "year": null,
+   "url": "https://doi.org/10.70675/36569deez9a94z4f09z9cb7za9e977396e63",
+   "abstract": "Relations entre Phénotypes des cancers broncho-pulmonaires, expositions professionnelles aux particules inhalées et consommation tabagique Contexte : L’objectif de cette thèse est d’étudier l’association entre l’exposition professionnelle à l'amiante et à la silice cristalline avec les phénotypes du cancer broncho-pulmonaire. Un autre objectif est d'évaluer la modification de l'effet de l'association entre le tabagisme et le type histologique, la localisation de la tumeur, et l’âge au diagnostic par l’exposition professionnelle à l'amiante ou à la silice cristalline.Méthodes : L’étude CaProMat est une étude « case-only » rétrospective qui inclut9623 cas de cancer broncho-pulmonaire Français et Canadiens. Tous les cas de cancer broncho-pulmonaire ont été identifiés d’une façon histologique. Les données ont été collectées par des fichiers médicaux et par des questionnaires standardisés.Deux Matrices Emplois-Expositions (MEEs) ont été utilisées pour évaluer rétrospectivement l'exposition professionnelle à l'amiante et à la silice cristalline.Résultats : Il n’y a pas de différence de prévalence de l'exposition professionnelle à l'amiante pour les types histologiques. Pour la silice cristalline, un excès limite de la prévalence de l'exposition a été observé pour le carcinome épidermoïde. La prévalence a été maximisée chez les cas diagnostiqués entre 50 et 59 ans pour l'amiante et moins de 50 ans pour la silice cristalline. Une exposition supplémentaire à l'amiante ou à la silice cristalline n'a pas modifié l'effet du tabagisme pour les types histologiques, la localisation de la tumeur ou l'âge au diagnostic.Conclusion : Le type histologique, la localisation de la tumeur, et l'âge au diagnostic ne peuvent pas être utilisés comme indicateurs de l'exposition professionnelle à l'amiante ou à la silice cristalline.",
+   "doi": "10.70675/36569deez9a94z4f09z9cb7za9e977396e63",
+   "provider": "Crossref",
+   "score": 0.5667,
+   "sid": "S18"
+  },
+  "S19": {
+   "title": "A Short History of Lung Cancer",
+   "authors": [
+    "Hanspeter R. Witschi"
+   ],
+   "year": 2001,
+   "url": "https://doi.org/10.1093/toxsci/64.1.4",
+   "abstract": "“Lung cancer continues to be the leading cause of death in both men and women in the US, with over 158,900 deaths in 1999. Worldwide, lung cancer kills over 1 million people a year. Extensive prospective epidemiologic data clearly establish cigarette smoking as the major cause of lung cancer. It is estimated that about 90% of male lung cancer deaths and 75–80% of lung cancer deaths in the US are caused by smoking each year” (Hecht, 1999). Clearly, lung cancer is an important and widespread disease that constitutes a major public health problem. This was not always so. Some 150 years ago, it was an extremely rare disease. In 1878, malignant lung tumors represented only 1% of all cancers seen at autopsy in the Institute of Pathology of the University of Dresden in Germany. By 1918, the percentage had risen to almost 10% and by 1927 to more than 14%. In the 1930 edition of the authoritative Springer Handbook of Special Pathology it was duly noted that malignant lung tumors had begun to increase at the turn of the century and perhaps even more so after World War I and that, possibly, they still were on the increase. It was also noted that while most lung tumors occurred in men, there seemed to be a steady increase in women. Duration of the disease, from being recognized until death, was usually from half a year to 2 years and in practically all cases there had been a long history of chronic bronchitis. What caused such a dramatic increase in an obscure disease? The handbook discusses at some length possible etiologic factors: increased air pollution by gases and dusts, caused by industry; the asphalting of roads; the increase in automobile traffic; exposure to gas in World War I; the influenza pandemic of 1918; and working with benzene or gasoline. However, lung cancer rose at the same rate in countries with fewer automobiles, less industry, fewer paved roads, and in workers not exposed to benzene or gasoline—and had not risen in the 19th century after earlier flu pandemics. In 1 or 2 sentences, smoking was briefly mentioned as another possibility, but it was pointed out that as many investigations failed to show an association between smoking and lung cancer as there were positive findings. In summary, there was some suspicion, but by no means certainty that lung cancer would be caused by extraneous agents and no particular importance was given to the smoking of cigarettes. It is interesting to note, however, that in 1929 (presumably too late to be included i",
+   "doi": "10.1093/toxsci/64.1.4",
+   "provider": "OpenAlex",
+   "score": 0.475,
+   "sid": "S19"
+  },
+  "S20": {
+   "title": "Implementation of an Evidence-Based Tobacco Use Treatment Intervention in the Context of Lung Cancer Screening",
+   "authors": [
+    "Jamie S. Ostroff",
+    "Donna Shelley"
+   ],
+   "year": 2018,
+   "url": "https://doi.org/10.1093/med/9780190647421.003.0015",
+   "abstract": "Lung cancer screening using low-dose helical computed tomography is now recommended for early detection of lung cancer. This case study provides an overview of a study that is testing the effectiveness of tobacco treatment interventions for high-risk smokers seeking lung cancer screening and examining factors that may influence implementation process and sustainability for delivering effective models of smoking cessation treatment in lung cancer screening settings. The focus of the case study is a description of how and why two implementation frameworks were applied to evaluate the implementation outcomes and additional multilevel factors (i.e., organization and intervention characteristics) that may influence effective implementation of evidence-based tobacco use treatment interventions in the context of lung cancer screening. Ultimately, implementation of high-quality tobacco treatment in lung cancer screening settings is likely to further reduce tobacco-related cancer morbidity and mortality.",
+   "doi": "10.1093/med/9780190647421.003.0015",
+   "provider": "Crossref",
+   "score": 0.45,
+   "sid": "S20"
+  }
+ },
+ "evidence": {
+  "E1": {
+   "sub_question": 1,
+   "source_id": "S2",
+   "quote": "Tobacco smoking is the greatest preventable cause of death worldwide, accounting for up to 90% of lung cancer cases, and continued consumption is projected to increase global cancer incidence, particularly in developing nations such as China, Russia, and India.",
+   "statement": "Tobacco smoking accounts for up to 90% of lung cancer cases.",
+   "eid": "E1"
+  },
+  "E2": {
+   "sub_question": 1,
+   "source_id": "S3",
+   "quote": "The magnitude of the excess lung-cancer risk among cigarette smokers is so great that the results cannot be interpreted as arising from an indirect association of cigarette smoking with some other agent or characteristic, since this hypothetical agent would have to be at least as strongly associated with lung cancer as cigarette use; no such agent has been found or suggested.",
+   "statement": "The excess lung-cancer risk among cigarette smokers is substantial and cannot be attributed to an indirect association with another agent.",
+   "eid": "E2"
+  },
+  "E3": {
+   "sub_question": 2,
+   "source_id": "S6",
+   "quote": "Included is a discussion of the mechanisms by which tobacco smoke carcinogens interact with DNA and cause genetic changes--mechanisms that are reasonably well understood--and the less well defined relationship between exposure to specific tobacco smoke carcinogens and mutations in oncogenes and tumor suppressor genes.",
+   "statement": "Tobacco smoke carcinogens interact with DNA to cause genetic changes and mutations in oncogenes and tumor suppressor genes.",
+   "eid": "E3"
+  },
+  "E4": {
+   "sub_question": 2,
+   "source_id": "S10",
+   "quote": "TS also reduces DNA repair activity and the abundance of repair proteins, XPC and OGG1/2, in lung tissues.",
+   "statement": "Tobacco smoke reduces DNA repair activity and the levels of repair proteins XPC and OGG1/2 in lung tissues.",
+   "eid": "E4"
+  },
+  "E5": {
+   "sub_question": 2,
+   "source_id": "S10",
+   "quote": "In mice, TS induces abundant aldehyde-induced γ-hydroxy-propano-deoxyguanosine (γ-OH-PdG) and α-methyl-γ-OH-PdG adducts in the lung and bladder, but not in the heart and liver.",
+   "statement": "Tobacco smoke induces aldehyde-induced DNA adducts such as γ-OH-PdG and α-methyl-γ-OH-PdG in lung tissue.",
+   "eid": "E5"
+  },
+  "E6": {
+   "sub_question": 3,
+   "source_id": "S16",
+   "quote": "In addition to the evaluation of epidemiological evidence, the case for causality was strengthened by evidence from human pathology and by evidence from experimental studies using animal models.",
+   "statement": "Evidence from human pathology and animal experiments strengthened the causal link between smoking and lung cancer alongside epidemiological data.",
+   "eid": "E6"
+  }
+ },
+ "rejected_quotes": [],
+ "sections": [
+  {
+   "heading": "Key findings",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ]
+  },
+  {
+   "heading": "Analysis",
+   "claim_ids": [
+    "C6",
+    "C7"
+   ]
+  },
+  {
+   "heading": "Implications",
+   "claim_ids": [
+    "C8"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Tobacco smoking is the greatest preventable cause of death worldwide and accounts for up to 90% of lung cancer cases.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states smoking is the greatest preventable cause of death worldwide and accounts for up to 90% of lung cancer cases.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The excess lung-cancer risk among cigarette smokers is so great that results cannot be interpreted as an indirect association with another agent.",
+   "type": "fact",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence says the excess risk is so great it cannot be explained by an indirect association with another agent.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Tobacco smoke carcinogens interact with DNA and cause genetic changes through mechanisms that are reasonably well understood.",
+   "type": "fact",
+   "evidence_ids": [
+    "E3"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence mentions mechanisms of DNA interaction by tobacco carcinogens are reasonably well understood.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Tobacco smoke reduces DNA repair activity and the abundance of repair proteins in lung tissues.",
+   "type": "fact",
+   "evidence_ids": [
+    "E4"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence reports tobacco smoke reduces DNA repair activity and repair protein abundance in lung tissue.",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Tobacco smoke induces abundant aldehyde-induced DNA adducts in the lung and bladder of mice.",
+   "type": "fact",
+   "evidence_ids": [
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states tobacco smoke induces abundant aldehyde-induced DNA adducts in mouse lung and bladder.",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The case for causality was strengthened by evaluating epidemiological evidence alongside data from human pathology and experimental animal models.",
+   "type": "fact",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence confirms that evaluating epidemiological evidence alongside human pathology and animal studies strengthened the case for causality.",
+   "missing_numbers": [],
+   "citations": [
+    3
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The strength of the risk association suggests that no hypothetical confounding agent can explain the link between cigarette smoking and lung cancer.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence indicates the risk magnitude is so large that no hypothetical confounding agent can explain the smoking–lung cancer link.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Continued tobacco consumption is projected to increase global cancer incidence, particularly in developing nations like China, Russia, and India.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence projects that continued tobacco use will increase global cancer incidence, especially in China, Russia, and India.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  }
+ ],
+ "removed_claims": [],
+ "gaps": [
+  "Specific details on how every individual tobacco smoke carcinogen links to mutations in oncogenes and tumor suppressor genes remain less well defined."
+ ],
+ "references": [
+  {
+   "n": 1,
+   "sid": "S2",
+   "title": "Epidemiology of lung cancer",
+   "authors": [
+    "Krishna Chaitanya Thandra",
+    "Adam A. Barsouk",
+    "Kalyan Saginala",
+    "John Sukumar Aluru",
+    "Alexander Barsouk"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.5114/wo.2021.103829",
+   "doi": "10.5114/wo.2021.103829",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 2,
+   "sid": "S3",
+   "title": "Commentary: 'Smoking and lung cancer'--the embryogenesis of modern epidemiology",
+   "authors": [
+    "Jan Paul Vandenbroucke"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1093/ije/dyp292",
+   "doi": "10.1093/ije/dyp292",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 3,
+   "sid": "S16",
+   "title": "Smoking and lung cancer",
+   "authors": [
+    "Graham G. Giles",
+    "Peter Boyle"
+   ],
+   "year": 2010,
+   "url": "https://doi.org/10.1093/acprof:oso/9780199566655.003.0027",
+   "doi": "10.1093/acprof:oso/9780199566655.003.0027",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 4,
+   "sid": "S6",
+   "title": "Tobacco Smoke Carcinogens and Lung Cancer",
+   "authors": [
+    "Stephen S. Hecht"
+   ],
+   "year": 1999,
+   "url": "https://doi.org/10.1093/jnci/91.14.1194",
+   "doi": "10.1093/jnci/91.14.1194",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 5,
+   "sid": "S10",
+   "title": "Aldehydes are the predominant forces inducing DNA damage and inhibiting DNA repair in tobacco smoke carcinogenesis",
+   "authors": [
+    "Mao-wen Weng",
+    "Hyun‐Wook Lee",
+    "Sung‐Hyun Park",
+    "Yu Hu",
+    "Hsing-Tsui Wang",
+    "Lung‐Chi Chen"
+   ],
+   "year": 2018,
+   "url": "https://doi.org/10.1073/pnas.1804869115",
+   "doi": "10.1073/pnas.1804869115",
+   "provider": "OpenAlex"
+  }
+ ],
+ "answer": {
+  "id": "A",
+  "stance": "yes",
+  "text": "Tobacco smoking accounts for up to 90% of lung cancer cases and is established as a direct cause supported by epidemiological, human pathology, and experimental animal data.",
+  "type": "answer",
+  "evidence_ids": [
+   "E1",
+   "E2",
+   "E6"
+  ],
+  "citations": [
+   1,
+   2,
+   3
+  ],
+  "reason": "The evidence explicitly states smoking accounts for up to 90% of lung cancer cases and provides epidemiological, pathological, and animal study support, confirming the claim and answering the question affirmatively.",
+  "missing_numbers": [],
+  "verdict": "SUPPORTED"
+ },
+ "metrics": {
+  "sources_read": 20,
+  "quotes_confirmed": 6,
+  "quotes_rejected": 0,
+  "draft_claims": 8,
+  "draft_supported": 8,
+  "draft_partial": 0,
+  "draft_unsupported": 0,
+  "not_checked": 0,
+  "repaired": 0,
+  "removed": 0,
+  "final_claims": 8,
+  "seconds": 34.6
+ },
+ "markdown": "# Does smoking cause lung cancer?\n\n**Short answer (yes):** Tobacco smoking accounts for up to 90% of lung cancer cases and is established as a direct cause supported by epidemiological, human pathology, and experimental animal data. [1][2][3]\n\n## Key findings\n- Tobacco smoking is the greatest preventable cause of death worldwide and accounts for up to 90% of lung cancer cases. [1] *(fact, supported)*\n- The excess lung-cancer risk among cigarette smokers is so great that results cannot be interpreted as an indirect association with another agent. [2] *(fact, supported)*\n- Tobacco smoke carcinogens interact with DNA and cause genetic changes through mechanisms that are reasonably well understood. [4] *(fact, supported)*\n- Tobacco smoke reduces DNA repair activity and the abundance of repair proteins in lung tissues. [5] *(fact, supported)*\n- Tobacco smoke induces abundant aldehyde-induced DNA adducts in the lung and bladder of mice. [5] *(fact, supported)*\n\n## Analysis\n- The case for causality was strengthened by evaluating epidemiological evidence alongside data from human pathology and experimental animal models. [3] *(fact, supported)*\n- The strength of the risk association suggests that no hypothetical confounding agent can explain the link between cigarette smoking and lung cancer. [2] *(interpretation, supported)*\n\n## Implications\n- Continued tobacco consumption is projected to increase global cancer incidence, particularly in developing nations like China, Russia, and India. [1] *(fact, supported)*\n\n## Not covered by the evidence\n- Specific details on how every individual tobacco smoke carcinogen links to mutations in oncogenes and tumor suppressor genes remain less well defined.\n\n## References\n[1] Krishna Chaitanya Thandra, Adam A. Barsouk, Kalyan Saginala (2021). Epidemiology of lung cancer. https://doi.org/10.5114/wo.2021.103829\n[2] Jan Paul Vandenbroucke (2009). Commentary: 'Smoking and lung cancer'--the embryogenesis of modern epidemiology. https://doi.org/10.1093/ije/dyp292\n[3] Graham G. Giles, Peter Boyle (2010). Smoking and lung cancer. https://doi.org/10.1093/acprof:oso/9780199566655.003.0027\n[4] Stephen S. Hecht (1999). Tobacco Smoke Carcinogens and Lung Cancer. https://doi.org/10.1093/jnci/91.14.1194\n[5] Mao-wen Weng, Hyun‐Wook Lee, Sung‐Hyun Park (2018). Aldehydes are the predominant forces inducing DNA damage and inhibiting DNA repair in tobacco smoke carcinogenesis. https://doi.org/10.1073/pnas.1804869115\n\n_Based on abstracts only. Automated verdicts can be wrong; check the sources._"
+}

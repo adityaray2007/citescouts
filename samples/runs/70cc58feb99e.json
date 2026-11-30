@@ -1,0 +1,602 @@
+{
+ "id": "70cc58feb99e",
+ "question": "Does drinking coffee cure insomnia?",
+ "created": "2026-11-29T14:33:17.312129+00:00",
+ "models": {
+  "writer": "gemini-3.5-flash-lite",
+  "judge": "openai/gpt-oss-120b"
+ },
+ "plan": {
+  "is_research_question": true,
+  "reason": "The question investigates the medical and physiological relationship between coffee consumption and insomnia, which can be addressed through published scientific literature.",
+  "language": "English",
+  "question_en": "Does drinking coffee cure insomnia?",
+  "sub_questions": [
+   {
+    "id": 1,
+    "facet": "Effects of caffeine on sleep architecture",
+    "question": "How does caffeine consumption impact sleep stages and overall sleep quality?",
+    "query": "caffeine effects sleep architecture insomnia"
+   },
+   {
+    "id": 2,
+    "facet": "Caffeine tolerance and withdrawal",
+    "question": "Can regular coffee consumption lead to withdrawal symptoms or tolerance that mimics or worsens sleep disturbances?",
+    "query": "caffeine tolerance withdrawal sleep disturbance"
+   },
+   {
+    "id": 3,
+    "facet": "Therapeutic potential of coffee for sleep disorders",
+    "question": "Is there any clinical evidence suggesting that coffee or caffeine can be used to treat or cure insomnia?",
+    "query": "coffee treatment insomnia clinical study"
+   }
+  ]
+ },
+ "trace": [
+  {
+   "sub_question": 1,
+   "query": "caffeine effects sleep architecture insomnia",
+   "sources": 5,
+   "quotes": 3
+  },
+  {
+   "sub_question": 2,
+   "query": "caffeine tolerance withdrawal sleep disturbance",
+   "sources": 5,
+   "quotes": 3
+  },
+  {
+   "sub_question": 3,
+   "query": "coffee treatment insomnia clinical study",
+   "sources": 5,
+   "quotes": 0
+  },
+  {
+   "sub_question": 3,
+   "thought": "Since caffeine is a stimulant and a known cause or exacerbator of insomnia rather than a treatment, further searches will likely yield the same contradictory or irrelevant literature.",
+   "action": "stop"
+  }
+ ],
+ "warnings": [],
+ "sources": {
+  "S1": {
+   "title": "The Relationship Between Caffeine Intake and Cognitive Behavioral Therapy for Insomnia Efficacy in Patients With Chronic Insomnia",
+   "authors": [
+    "Yeonsoo Kim",
+    "Tae-Joon Kim",
+    "JaeWook Jeong",
+    "Jung-Won Shin"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.13078/jsm.260009",
+   "abstract": "Objectives: Cognitive behavioral therapy for insomnia (CBT-I) is the first-line treatment for chronic insomnia; however, individual responses vary. Although caffeine disrupts sleep, its effect on CBT-I outcomes remains unclear. This study investigated the relationship between caffeine consumption and efficacy of CBT-I.Methods: This retrospective study included 37 adults with chronic insomnia who completed a standardized 4-week CBT-I program. The participants were classified into the caffeine (n=19) and non-caffeine (n=18) groups. Insomnia severity and sleep quality were assessed before treatment and 2 weeks after completion using the Insomnia Severity Index (ISI) and Pittsburgh Sleep Quality Index (PSQI).Results: CBT-I significantly improved ISI and PSQI scores over time in both groups (p<0.001). No significant group differences or Group×Time interactions were observed for overall insomnia severity or sleep quality, indicating comparable treatment efficacy, regardless of caffeine intake. Treatment response rates, defined by clinically meaningful reductions in ISI (>7 points) or PSQI (≥3 points), did not differ between groups. However, the caffeine group consistently reported poorer subjective sleep quality and greater daytime dysfunction than the non-caffeine group at both time points.Conclusions: CBT-I effectively improved insomnia severity and sleep quality irrespective of daily caffeine consumption. While caffeine intake does not appear to reduce the overall CBT-I efficacy, persistent subjective sleep impairment and daytime dysfunction among caffeine consumers suggest that individualized caffeine education may help optimize perceived treatment outcomes.",
+   "doi": "10.13078/jsm.260009",
+   "provider": "Crossref",
+   "score": 0.9,
+   "sid": "S1"
+  },
+  "S2": {
+   "title": "Characterisation of the effects of caffeine on sleep in the rat: a potential model of sleep disruption",
+   "authors": [
+    "Louise M. Paterson",
+    "Sue J. Wilson",
+    "David John Nutt",
+    "Peter H. Hutson",
+    "M Ivarsson"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1177/0269881109104846",
+   "abstract": "Caffeine is known to disrupt sleep and its administration to human subjects has been used to model sleep disruption. We previously showed that its effects on sleep onset latency are comparable between rats and humans. This study evaluated the potential use of caffeine as a model of sleep disruption in the rat, by assessing its effects on sleep architecture and electroencephalogram (EEG) frequency spectrum, and using sleep-promoting drugs to reverse these effects. Rats were implanted with radiotelemetry devices for body temperature, EEG, electromyogram and locomotor activity. Following recovery, animals were dosed with caffeine (10 mg/kg) alone or in combination with zolpidem (10 mg/kg) or trazodone (20 mg/kg). Sleep was scored for the subsequent 12 h using automated analysis software. Caffeine dose-dependently disrupted sleep: it increased WAKE time, decreased NREM (non-REM) sleep time and NREM bout duration (but not bout number), and decreased delta activity in NREM sleep. It also dose-dependently increased locomotor activity and body temperature. When given alone, zolpidem suppressed REM whilst trazodone increased NREM sleep time at the expense of WAKE, increased NREM bout duration, increased delta activity in NREM sleep and reduced body temperature. In combination, zolpidem attenuated caffeine's effects on WAKE, whilst trazodone attenuated its effects on NREM sleep, NREM bout duration, delta activity, body temperature and locomotor activity. Caffeine administration produced many of the signs of insomnia that were improved by two of its most successful current treatments. This model may therefore be useful in the study of new drugs for the treatment of sleep disturbance.",
+   "doi": "10.1177/0269881109104846",
+   "provider": "OpenAlex",
+   "score": 0.8,
+   "sid": "S2"
+  },
+  "S3": {
+   "title": "Synergistic sleep-promoting effects of magnesium and apigenin in normal and insomnia mouse models",
+   "authors": [
+    "Wing Yan Wong",
+    "Brandon Chan",
+    "Hengshen Zhou",
+    "TW Leung",
+    "William Tai"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1039/d5fo04538j",
+   "abstract": "Insomnia is a prevalent condition affecting sleep quality and overall health. While apigenin and magnesium individually exhibit sleep-promoting properties, their combined potential remains unexplored. This study investigates the combinatory effects of apigenin and magnesium (A + M) on sleep. Results demonstrated that A + M significantly enhanced sleep duration in normal mice (44%, p < 0.005), caffeine-induced sleep disturbed mice (32%, p < 0.001), and p-chlorophenylalanine (PCPA)-induced insomnia mice (37%, p < 0.05), surpassing individual treatments of apigenin or magnesium. Mechanistically, A + M treatment suppressed systemic and hypothalamic TNFα levels in PCPA-induced mice. We further demonstrated A + M treatment could inhibit microglial activation, potentially via suppressing NFκB signaling. These findings demonstrate the combinatory efficacy of A + M in restoring sleep architecture and suggest its potential as a natural, effective intervention for insomnia management.",
+   "doi": "10.1039/d5fo04538j",
+   "provider": "OpenAlex",
+   "score": 0.775,
+   "sid": "S3"
+  },
+  "S4": {
+   "title": "Effects on sleep stages and microarchitecture of caffeine and its combination with zolpidem or trazodone in healthy volunteers",
+   "authors": [
+    "Louise M. Paterson",
+    "David John Nutt",
+    "M Ivarsson",
+    "Peter H. Hutson",
+    "Sue J. Wilson"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1177/0269881109104852",
+   "abstract": "Caffeine is the world's most popular stimulant and is known to disrupt sleep. Administration of caffeine can therefore be used in healthy volunteers to mimic the effects of insomnia and thus to test the hypnotic effects of medication. This study assessed the effects of caffeine on sleep architecture and electroencephalography (EEG) spectrum alone and in combination with two different sleep-promoting medications. Home polysomnography was performed in 12 healthy male volunteers in a double-blind study whereby subjects received placebo, caffeine (150 mg), caffeine plus zolpidem (10 mg) and caffeine plus trazodone (100 mg) at bedtime in a randomised crossover design. In addition to delaying sleep onset, caffeine decreased total sleep time (TST), sleep efficiency (SE) and stage 2 sleep without significantly altering wake after sleep onset or the number of awakenings. Zolpidem attenuated the caffeine-induced decrease in SE and increased spindle density in the caffeine plus zolpidem combination compared with placebo. Trazodone attenuated the decrease in SE and TST, and it also increased stage 3 sleep, decreased the number of awakenings and decreased the spindle density. No significant changes in rapid eye movement (REM) sleep were observed, neither was any significant alteration in slow wave activity nor other EEG spectral measures, although the direction of change was similar to that previously reported for caffeine and appeared to 'normalise' after trazodone. These data suggest that caffeine mimics some, but not all of the sleep disruption seen in insomnia and that its disruptive effects are differentially attenuated by the actions of sleep-promoting compounds with distinct mechanisms of action.",
+   "doi": "10.1177/0269881109104852",
+   "provider": "OpenAlex",
+   "score": 0.75,
+   "sid": "S4"
+  },
+  "S5": {
+   "title": "A Standardized Phlorotannin Supplement Attenuates Caffeine-Induced Sleep Disruption in Mice",
+   "authors": [
+    "Sang‐Oh Kwon",
+    "Minseok Yoon",
+    "Jaekwang Lee",
+    "Kwang‐Deog Moon",
+    "Duhyeon Kim",
+    "Seon‐Bong Kim"
+   ],
+   "year": 2019,
+   "url": "https://doi.org/10.3390/nu11030556",
+   "abstract": "In our previous studies, a standardized phlorotannin (brown seaweed polyphenol) supplement (PS) exhibited sleep-promoting effects via type A γ-aminobutyric acid-benzodiazepine receptors in mice. In addition, in human clinical trials, it decreased wake after sleep onset in adults with sleep disturbance. In this follow-up study, we investigated whether PS attenuates caffeine-induced sleep disruption in mice. The effects of PS were evaluated in a caffeine model by analyzing sleep architecture based on electroencephalogram and electromyogram findings, and were compared with the effects of a well-known sedative-hypnotic drug zolpidem (ZPD). As expected, oral administration of caffeine (25 mg/kg) significantly increased sleep latency and decreased the amount of non-rapid eye movement sleep (NREMS). In the caffeine + PS and caffeine + ZPD groups, PS (500 mg/kg) attenuated caffeine-induced sleep disruption, and its effects were comparable with those of ZPD (10 mg/kg). In particular, PS inhibited the arousal effects of caffeine without change in delta activity during NREMS, whereas ZPD produced a decrease in the delta activity. Considering global trends in coffee and energy drink consumption, our finding suggest that PS may be useful to relieve transitory insomnia symptoms caused by caffeine consumption, unlike the prescription drug ZPD.",
+   "doi": "10.3390/nu11030556",
+   "provider": "OpenAlex",
+   "score": 0.7,
+   "sid": "S5"
+  },
+  "S6": {
+   "title": "Caffeine, Sleep, and Quality of Life",
+   "authors": [
+    "Monicque M. Lorist",
+    "Jan Snel"
+   ],
+   "year": 2008,
+   "url": "https://doi.org/10.1007/978-1-60327-343-5_33",
+   "abstract": "Caffeine is regarded as a mild stimulant acting on the central nervous system that is responsible for a significant portion of the behavioural and physiological effects of coffee and tea. Motives why people take caffeine are reflected in consumption patterns. Early in the morning caffeine might help to wake up, whereas during the day it is an aid to stay awake or counteract fatigue. The intake of caffeine shortly before sleep might affect sleep characteristics, especially if high doses of caffeine are used. Moreover, these disturbances of sleep might result in tiredness in the morning. Caffeine is frequently used as a countermeasure for fatigue and sleepiness. During sub-optimal circumstances such as working night shifts and sleep deprivation it maintains performance and wakefulness at satisfying levels. These effects of caffeine depend largely on its antagonistic actions on the A_2A adenosine receptor. Simple task performance seems in particular sensitive to caffeine. Part of the caffeine effects might be due to withdrawal reversal, although caffeine is stimulating in non-withdrawn subjects, as well. In addition, in habitual users, there is no complete tolerance to the effects of caffeine.",
+   "doi": "10.1007/978-1-60327-343-5_33",
+   "provider": "OpenAlex",
+   "score": 0.8385,
+   "sid": "S6"
+  },
+  "S7": {
+   "title": "From caffeine use motives to sleep disturbance: network and structural equation modeling of caffeine use disorder and depression among caffeine consumers",
+   "authors": [
+    "Shekh Tanjina Islam Dola",
+    "Farhana Najnin",
+    "Md. Bony Amin",
+    "Md. Shamim Sikder",
+    "Md. Joy Vangi",
+    "Jannatun Naeem"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.abrep.2026.100729",
+   "abstract": "Background: Caffeine consumption is universal among university students and may be linked with mental health and sleep problems. Yet evidence on the patterns of use, underlying motives, and their links with depression and sleep disturbance among Bangladeshi students is limited. Objective: This study aimed to investigate the prevalence of caffeine consumption, identify associates, and explore the relationship among caffeine use disorder (CUD), motives, depressive symptoms, and sleep problems. Method: A cross-sectional study using random sampling was conducted among 530 university students [ M Age :21.76 (SD:1.79), 56.8% male]. Participants reported caffeine consumption, motives, depressive and sleep problems symptoms. Network analysis was used to assess item-level connections, and structural equation modeling (SEM) tested direct and indirect pathways. Results: Nearly 72% of students reported consuming caffeine. Consumption was significantly associated with monthly family expenditure, academic year, smoking habit, and having a loan or debt. Network analysis revealed strong connections among CUD symptoms, particularly impaired control, tolerance, withdrawal, and continued use despite harm. Craving and self-reward motives acted as key bridge nodes. Depressive symptoms and sleep problems were closely linked, with clinically relevant bridges involving suicidal ideation and concentration difficulties. SEM showed that CUD had a significant direct effect on sleep problems and an indirect effect through depressive symptoms, while motives did not directly affect sleep disturbance. Conclusion: Visible clusters among symptoms and CUD's direct and indirect effects through depression on sleep problems highlight the need for psychoeducation on healthy caffeine consumption and screening for mental health problems for better sleep quality.",
+   "doi": "10.1016/j.abrep.2026.100729",
+   "provider": "OpenAlex",
+   "score": 0.6885,
+   "sid": "S7"
+  },
+  "S8": {
+   "title": "The impact of daily caffeine intake on nighttime sleep: signs of overnight withdrawal?",
+   "authors": [
+    "Janine Weibel",
+    "Yu-Shiuan Lin",
+    "Hans-Peter Landolt",
+    "Joshua Kistler",
+    "Sophia Rehm",
+    "Katharina M. Rentsch"
+   ],
+   "year": 2020,
+   "url": "https://doi.org/10.1101/2020.05.26.114769",
+   "abstract": "Abstract Acute caffeine intake can delay sleep initiation and reduce sleep intensity, particularly when consumed in the evening. However, it is not clear whether these sleep disturbances disappear when caffeine is continuously consumed during daytime, which is common for most coffee drinkers. To address this question, we investigated the sleep of twenty male young habitual caffeine consumers during a double-blind, randomized, crossover study including three 10-day conditions: caffeine (3 x 150 mg caffeine daily), withdrawal (3 x 150 mg caffeine for eight days, then switch to placebo), and placebo (3 x placebo daily). After nine days of continuous treatment, electroencephalographically (EEG)-derived sleep structure and intensity were recorded during a scheduled 8-h nighttime sleep episode starting 8 (caffeine condition) and 15 h (withdrawal condition) after the last caffeine intake. Upon scheduled wake up time, subjective sleep quality and caffeine withdrawal symptoms were assessed. Unexpectedly, neither polysomnography-derived total sleep time, sleep latency, sleep architecture, nor subjective sleep quality differed among placebo, caffeine, and withdrawal conditions. Nevertheless, EEG power density in the sigma frequencies (12-16 Hz) during non-rapid eye movement (NREM) sleep was reduced in both caffeine and withdrawal conditions when compared to placebo. These results indicate that daily caffeine intake in the morning and afternoon hours does not strongly impair nighttime sleep structure or subjective sleep quality in healthy good sleepers who regularly consume caffeine. The reduced EEG power density in the sigma range might represent early signs of overnight withdrawal from the continuous presence of the stimulant during the day. Statement of Significance Caffeine consumption is highly prevalent worldwide and has been repeatedly shown to acutely disrupt sleep, particularly when consumed after several days of abstinence or close to bedtime. However, commonly, caffeine is consumed daily and during daytime. Our well-controlled laboratory study revealed that this common pattern of intake affects nighttime sleep differently: While slow-wave sleep duration or slow-wave activity were rather similar compared to placebo, caffeine intake surprisingly reduced EEG power density in the sigma frequencies. In the light of earlier studies, this might present early signs of caffeine withdrawal which occurs due to overnight caffeine abstinence. The present findings provid",
+   "doi": "10.1101/2020.05.26.114769",
+   "provider": "Crossref",
+   "score": 0.6135,
+   "sid": "S8"
+  },
+  "S9": {
+   "title": "Hypnotics and caffeine as countermeasures for shiftwork‐related sleepiness and sleep disturbance",
+   "authors": [
+    "JAMES K. WALSH",
+    "MARK J. MUEHLBACH",
+    "PAULA K. SCHWEITZER"
+   ],
+   "year": 1995,
+   "url": "https://doi.org/10.1111/j.1365-2869.1995.tb00233.x",
+   "abstract": "SUMMARY Hypnotic medication reliably improves sleep during the day, in terms of increasing total sleep time (TST) and reducing awakenings and light sleep. Middle‐aged individuals may benefit more than young adults. In addition, the time of day during which sleep is attempted may influence the efficacious dose of short‐acting drugs. Available data suggest that improving sleep during the day may improve alertness/performance at night to a mild degree, but significant circadian‐related sleepiness remains. Hypnotic medication may help minimize the cumulative effects of sleep loss associated with daytime sleep. Use for more than one week has not been adequately studied; however, as most night and rotating workers' schedules allow for night‐time sleep for two or more nights per week, available evidence indicates that hypnotics can be used effectively on an intermittent basis, e.g. for the first 2–4 day‐sleep periods of night shifts. Caffeine has been shown to increase alertness and improve psychomotor performance during usual night‐shift hours when taken between 22.30 and 01.20 hours. Available data indicate that at approximate dosages of 250–400 mg, the beneficial effects persist until at least 05.30 hours. For most subjects, caffeine taken at the start of the night‐shift does not interfere significantly with daytime sleep beginning at 09.00 hours. There is also some evidence that single doses of caffeine at the beginning of a night shift may be more alerting than divided doses. If caffeine is to be used therapeutically, avoidance of social use may be required to avoid tolerance to CNS stimulant effects. Despite the positive results of laboratory research examining hypnotics or caffeine as shiftwork countermeasures, field trials have not been conducted.",
+   "doi": "10.1111/j.1365-2869.1995.tb00233.x",
+   "provider": "Crossref",
+   "score": 0.6077,
+   "sid": "S9"
+  },
+  "S10": {
+   "title": "Caffeine Expectancy Questionnaire (CaffEQ): Construction, psychometric properties, and associations with caffeine use, caffeine dependence, and other related variables.",
+   "authors": [
+    "Edward D. Huntley",
+    "Laura M. Juliano"
+   ],
+   "year": 2012,
+   "url": "https://doi.org/10.1037/a0026417",
+   "abstract": "Expectancies for drug effects predict drug initiation, use, cessation, and relapse, and may play a causal role in drug effects (i.e., placebo effects). Surprisingly little is known about expectancies for caffeine even though it is the most widely used psychoactive drug in the world. In a series of independent studies, the nature and scope of caffeine expectancies among caffeine consumers and nonconsumers were assessed, and a comprehensive and psychometrically sound Caffeine Expectancy Questionnaire (CaffEQ) was developed. After 2 preliminary studies, the CaffEQ was administered to 1,046 individuals from the general population along with other measures of interest (e.g., caffeine use history, anxiety). Exploratory factor analysis of the CaffEQ yielded a 7-factor solution. Subsequently, an independent sample of 665 individuals completed the CaffEQ and other measures, and a subset (n = 440) completed the CaffEQ again approximately 2 weeks later. Confirmatory factor analysis revealed good model fit, and test-retest reliability was very good. The frequency and quantity of caffeine use were associated with greater expectancies for withdrawal/dependence, energy/work enhancement, appetite suppression, social/mood enhancement, and physical performance enhancement and lower expectancies for anxiety/negative physical effects and sleep disturbance. Caffeine expectancies predicted various caffeine- associated features of substance dependence (e.g., use despite harm, withdrawal incidence and severity, perceived difficulty stopping use, tolerance). Expectancies for caffeine consumed via coffee were stronger than for caffeine consumed via soft drinks or tea. The CaffEQ should facilitate the advancement of our knowledge of caffeine and drug use in general.",
+   "doi": "10.1037/a0026417",
+   "provider": "OpenAlex",
+   "score": 0.5615,
+   "sid": "S10"
+  },
+  "S11": {
+   "title": "Insomnia in Young Men and Subsequent Depression: The Johns Hopkins Precursors Study",
+   "authors": [
+    "P. P. Chang",
+    "Daniel E. Ford",
+    "Lucy A. Mead",
+    "Lisa A. Cooper",
+    "M J Klag"
+   ],
+   "year": 1997,
+   "url": "https://doi.org/10.1093/oxfordjournals.aje.a009241",
+   "abstract": "The Johns Hopkins Precursors Study, a long-term prospective study, was used to study the relation between self-reported sleep disturbances and subsequent clinical depression and psychiatric distress. A total of 1,053 men provided information on sleep habits during medical school at The Johns Hopkins University (classes of 1948-1964) and have been followed since graduation. During a median follow-up period of 34 years (range 1-45), 101 men developed clinical depression (cumulative incidence at 40 years, 12.2%), including 13 suicides. In Cox proportional hazards analysis adjusted for age at graduation, class year, parental history of clinical depression, coffee drinking, and measures of temperament, the relative risk of clinical depression was greater in those who reported insomnia in medical school (relative risk (RR) 2.0, 95% confidence interval (CI) 1.2-3.3) compared with those who did not and greater in those with difficulty sleeping under stress in medical school (RR 1.8, 95% CI 1.2-2.7) compared with those who did not report difficulty. There were weaker associations for those who reported poor quality of sleep (RR 1.6, 95% CI 0.9-2.9) and sleep duration of 7 hours or less (RR 1.5, 95% CI 0.9-2.3) with development of clinical depression. Similar associations were observed between reports of sleep disturbances in medical school and psychiatric distress assessed in 1988 by the General Health Questionnaire. These findings suggest that insomnia in young men is indicative of a greater risk for subsequent clinical depression and psychiatric distress that persists for at least 30 years.",
+   "doi": "10.1093/oxfordjournals.aje.a009241",
+   "provider": "OpenAlex",
+   "score": 0.6115,
+   "sid": "S11"
+  },
+  "S12": {
+   "title": "Acupuncture treatment of hypertension with insomnia",
+   "authors": [
+    "Xun Zhu",
+    "Luda Yan",
+    "Xuejiao Dou",
+    "Yanping Zheng",
+    "Guanglin He",
+    "Meiyan Liao"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.1097/md.0000000000028455",
+   "abstract": "Abstract Introduction: Hypertension patients often suffered from insomnia problems which lowered the quality of life. Studies have shown that acupuncture is effective to treat perimenopausal and cancer-related insomnia. However, there is a lack of randomized controlled trials to support the effectiveness of acupuncture on insomnia of hypertension patients. Methods and analysis: This study is a randomized, double-blind (patients and evaluators), and placebo-controlled clinical trial to investigate the effect of acupuncture in hypertension patients’ insomnia management. We will recruit 158 hypertension patients suffering from insomnia in Bao’an People's Hospital, Shenzhen and randomly assign them into treatment group (antihypertensive drugs + acupuncture) and control group (antihypertensive drugs + sham acupuncture) in a 1:1 ratio. The patients will receive acupuncture 3 times a week for 12 weeks, and then a 6-months follow-up will be conducted after the treatment. The primary outcome is the Pittsburgh Sleep Quality Index. The secondary outcomes include sleep parameters, blood pressure dropping, sleeping pill dosage, Rating Depression Scale score, and Self-Rating Anxiety Scale score. The primary outcome will be evaluated at baseline, 4, 8, and 12 weeks, and 1, 3, and 6 months following the end of treatment. The secondary outcomes will be assessed at baseline and 12 weeks of the treatment period.",
+   "doi": "10.1097/md.0000000000028455",
+   "provider": "Crossref",
+   "score": 0.5615,
+   "sid": "S12"
+  },
+  "S13": {
+   "title": "COMPARATIVE EFFECT OF ESPRESSO COFFEE AND CAPPUCINO COFFEE ON INSOMNIA IN ADULTS: SYSTEMATIC REVIEW",
+   "authors": [
+    "Lena Maryam",
+    "Popi Sopiah",
+    "Ria Inriyana"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.24843/bulvet.2024.v16.i04.p23",
+   "abstract": "Insomnia is a disorder that occurs when a person is dissatisfied with the quantity or quality of their sleep. Insomnia can be caused by many things, including disease, environmental conditions, physical activity, mental stress, drugs, and chemicals, caffeine or coffee. Coffee is one of the most frequently consumed drinks throughout the world. Apart from having beneficial activities, caffeine also has detrimental activities, including insomnia and headaches. This study aims: To identify further research through systematic review research that compares the effect of espresso and cappuccino coffee on insomnia in adults. Method: The method used is a systematic review by identifying and evaluating literature with a quantitative research design in accordance with predetermined criteria and feasibility. The databases used include Google Scholar, Pubmed, and Systematic Scholar. Relevant articles underwent quality assessment using the JBI Critical assessment. The keywords entered are \"insomnia\", \"espreeso coffee\", \"cappuccino coffee\", and adults. Research shows that there are 7 articles that are relevant to the established criteria. 7 articles show that espresso coffee and cappuccino coffee have an influence or are significant on insomnia in adults. Conclusion: This study found differences in caffeine levels in espresso coffee and cappuccino. Researchers also found a significant difference between coffee and insomnia in adults. What affects insomnia the most is espresso coffee compared to cappuccino because it is mixed with milk. Suggestion: For insomnia sufferers, be aware that you can reduce coffee consumption. For families who suffer from insomnia, it is hoped that they will continue to pay attention to conditions to control or reduce drinking caffeine which will trigger insomnia. It is necessary to provide education about consuming coffee and the negative and positive effects on body health, then when is the right time to consume coffee.",
+   "doi": "10.24843/bulvet.2024.v16.i04.p23",
+   "provider": "Crossref",
+   "score": 0.5365,
+   "sid": "S13"
+  },
+  "S14": {
+   "title": "Modular Cognitive-Behavioral Treatment of Comorbid Insomnia and Posttraumatic Stress Disorder: A Clinical Transfer Case Study",
+   "authors": [
+    "Sondra S. Tiab",
+    "Mitch Earleywine",
+    "Drew A. Anderson",
+    "James F. Boswell"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1177/15346501261493579",
+   "abstract": "Cognitive-behavioral (CBT) interventions have empirical support for insomnia and posttraumatic stress disorder (PTSD), yet clinicians often underprioritize insomnia when psychiatric comorbidity complicates treatment. This clinical case study describes a flexible CBT approach for “Ava,” a bisexual woman in her twenties who transferred to a new therapist in a university-affiliated community training clinic. Although prior treatment had targeted trauma symptoms, Ava identified insomnia as her primary concern at transfer. Treatment began with modules from the Transdiagnostic Sleep and Circadian Intervention (TranS-C) and was followed by improvements in sleep quality and daytime functioning. Midway through treatment, menstruation-linked PTSD symptoms were disclosed, and the therapist implemented Written Exposure Therapy to target avoidance and maladaptive trauma-related beliefs. The TranS-C nightmare module, which incorporates Imagery Rehearsal Therapy principles, was later implemented to address nightmares. Self-report measures showed reductions in sleep disturbance and PTSD symptoms. This case illustrates how modular, evidence-based CBT can flexibly address shifting treatment targets in a complex transfer case.",
+   "doi": "10.1177/15346501261493579",
+   "provider": "Crossref",
+   "score": 0.5346,
+   "sid": "S14"
+  },
+  "S15": {
+   "title": "Reducing Suicidal Ideation Through Insomnia Treatment: A Randomized Clinical Trial",
+   "authors": [],
+   "year": 2020,
+   "url": "https://doi.org/10.64239/pi-qt1404",
+   "abstract": "Starting a hypnotic at the same time as an SRI in patients with insomnia and depression is not justified by thinking it might more quickly reduce suicidal ideation. The exception might be patients with severe insomnia.",
+   "doi": "10.64239/pi-qt1404",
+   "provider": "Crossref",
+   "score": 0.5308,
+   "sid": "S15"
+  }
+ },
+ "evidence": {
+  "E1": {
+   "sub_question": 1,
+   "source_id": "S4",
+   "quote": "In addition to delaying sleep onset, caffeine decreased total sleep time (TST), sleep efficiency (SE) and stage 2 sleep without significantly altering wake after sleep onset or the number of awakenings.",
+   "statement": "Caffeine delays sleep onset, decreases total sleep time, sleep efficiency, and stage 2 sleep, but does not significantly change wake after sleep onset or the number of awakenings.",
+   "eid": "E1"
+  },
+  "E2": {
+   "sub_question": 1,
+   "source_id": "S2",
+   "quote": "Caffeine dose-dependently disrupted sleep: it increased WAKE time, decreased NREM (non-REM) sleep time and NREM bout duration (but not bout number), and decreased delta activity in NREM sleep.",
+   "statement": "Caffeine disrupts sleep by increasing wake time, reducing NREM sleep time and its bout duration, and decreasing delta activity during NREM sleep.",
+   "eid": "E2"
+  },
+  "E3": {
+   "sub_question": 1,
+   "source_id": "S5",
+   "quote": "As expected, oral administration of caffeine (25 mg/kg) significantly increased sleep latency and decreased the amount of non-rapid eye movement sleep (NREMS).",
+   "statement": "Oral caffeine administration significantly increases sleep latency while reducing the amount of non-rapid eye movement sleep.",
+   "eid": "E3"
+  },
+  "E4": {
+   "sub_question": 2,
+   "source_id": "S7",
+   "quote": "Network analysis revealed strong connections among CUD symptoms, particularly impaired control, tolerance, withdrawal, and continued use despite harm.",
+   "statement": "Network analysis demonstrated strong connections among caffeine use disorder symptoms, specifically highlighting tolerance and withdrawal alongside impaired control and continued use despite harm.",
+   "eid": "E4"
+  },
+  "E5": {
+   "sub_question": 2,
+   "source_id": "S7",
+   "quote": "SEM showed that CUD had a significant direct effect on sleep problems and an indirect effect through depressive symptoms, while motives did not directly affect sleep disturbance.",
+   "statement": "Structural equation modeling demonstrated that caffeine use disorder had a direct effect on sleep problems.",
+   "eid": "E5"
+  },
+  "E6": {
+   "sub_question": 2,
+   "source_id": "S8",
+   "quote": "The reduced EEG power density in the sigma range might represent early signs of overnight withdrawal from the continuous presence of the stimulant during the day.",
+   "statement": "Reduced EEG power density in the sigma range during sleep might represent early signs of overnight withdrawal caused by continuous daytime stimulant consumption.",
+   "eid": "E6"
+  }
+ },
+ "rejected_quotes": [],
+ "sections": [
+  {
+   "heading": "Sleep Disruption Effects",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3"
+   ]
+  },
+  {
+   "heading": "Caffeine Use Disorder and Sleep",
+   "claim_ids": [
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "heading": "Implications",
+   "claim_ids": [
+    "C7"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Caffeine intake delays sleep onset and decreases total sleep time, sleep efficiency, and stage 2 sleep.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states caffeine delayed sleep onset and decreased total sleep time, sleep efficiency, and stage 2 sleep.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Caffeine dose-dependently disrupts sleep by increasing wake time, decreasing non-REM sleep time and bout duration, and reducing delta activity during non-REM sleep.",
+   "type": "fact",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence explicitly describes dose‑dependent disruption: increased wake time, decreased NREM sleep time and bout duration, and reduced delta activity.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Oral administration of caffeine significantly increases sleep latency and decreases the amount of non-rapid eye movement sleep.",
+   "type": "fact",
+   "evidence_ids": [
+    "E3"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence reports oral caffeine increased sleep latency and decreased NREM sleep.",
+   "missing_numbers": [],
+   "citations": [
+    3
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Caffeine use disorder has a significant direct effect on sleep problems as well as an indirect effect through depressive symptoms.",
+   "type": "fact",
+   "evidence_ids": [
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence indicates SEM found a significant direct effect of caffeine use disorder on sleep problems and an indirect effect via depressive symptoms.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Network analysis demonstrates strong connections among caffeine use disorder symptoms such as impaired control, tolerance, withdrawal, and continued use despite harm.",
+   "type": "fact",
+   "evidence_ids": [
+    "E4"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states network analysis found strong connections among the listed CUD symptoms.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Reduced EEG power density in the sigma range may represent early signs of overnight withdrawal from continuous daytime stimulant presence.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence explicitly says reduced sigma‑range EEG power may represent early signs of overnight withdrawal.",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "These findings suggest that consuming caffeine worsens rather than alleviates sleep disturbances.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E1",
+    "E2",
+    "E3",
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Multiple cited studies show caffeine delays sleep onset and reduces sleep quality, supporting the claim that caffeine worsens sleep disturbances.",
+   "missing_numbers": [],
+   "citations": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "removed_claims": [],
+ "gaps": [
+  "The provided evidence does not contain data on whether drinking coffee specifically cures clinical insomnia disorder or involves other behavioral interventions."
+ ],
+ "references": [
+  {
+   "n": 1,
+   "sid": "S4",
+   "title": "Effects on sleep stages and microarchitecture of caffeine and its combination with zolpidem or trazodone in healthy volunteers",
+   "authors": [
+    "Louise M. Paterson",
+    "David John Nutt",
+    "M Ivarsson",
+    "Peter H. Hutson",
+    "Sue J. Wilson"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1177/0269881109104852",
+   "doi": "10.1177/0269881109104852",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 2,
+   "sid": "S2",
+   "title": "Characterisation of the effects of caffeine on sleep in the rat: a potential model of sleep disruption",
+   "authors": [
+    "Louise M. Paterson",
+    "Sue J. Wilson",
+    "David John Nutt",
+    "Peter H. Hutson",
+    "M Ivarsson"
+   ],
+   "year": 2009,
+   "url": "https://doi.org/10.1177/0269881109104846",
+   "doi": "10.1177/0269881109104846",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 3,
+   "sid": "S5",
+   "title": "A Standardized Phlorotannin Supplement Attenuates Caffeine-Induced Sleep Disruption in Mice",
+   "authors": [
+    "Sang‐Oh Kwon",
+    "Minseok Yoon",
+    "Jaekwang Lee",
+    "Kwang‐Deog Moon",
+    "Duhyeon Kim",
+    "Seon‐Bong Kim"
+   ],
+   "year": 2019,
+   "url": "https://doi.org/10.3390/nu11030556",
+   "doi": "10.3390/nu11030556",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 4,
+   "sid": "S7",
+   "title": "From caffeine use motives to sleep disturbance: network and structural equation modeling of caffeine use disorder and depression among caffeine consumers",
+   "authors": [
+    "Shekh Tanjina Islam Dola",
+    "Farhana Najnin",
+    "Md. Bony Amin",
+    "Md. Shamim Sikder",
+    "Md. Joy Vangi",
+    "Jannatun Naeem"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.abrep.2026.100729",
+   "doi": "10.1016/j.abrep.2026.100729",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 5,
+   "sid": "S8",
+   "title": "The impact of daily caffeine intake on nighttime sleep: signs of overnight withdrawal?",
+   "authors": [
+    "Janine Weibel",
+    "Yu-Shiuan Lin",
+    "Hans-Peter Landolt",
+    "Joshua Kistler",
+    "Sophia Rehm",
+    "Katharina M. Rentsch"
+   ],
+   "year": 2020,
+   "url": "https://doi.org/10.1101/2020.05.26.114769",
+   "doi": "10.1101/2020.05.26.114769",
+   "provider": "Crossref"
+  }
+ ],
+ "answer": {
+  "id": "A",
+  "stance": "no",
+  "text": "No, the evidence indicates that caffeine delays sleep onset, decreases total sleep time, and disrupts sleep rather than curing insomnia.",
+  "type": "answer",
+  "evidence_ids": [
+   "E1",
+   "E2",
+   "E3"
+  ],
+  "citations": [
+   1,
+   2,
+   3
+  ],
+  "reason": "The evidence explicitly states caffeine delays sleep onset, reduces total sleep time, and disrupts sleep, directly contradicting the idea that it cures insomnia, thus supporting the 'no' stance.",
+  "missing_numbers": [],
+  "verdict": "SUPPORTED"
+ },
+ "metrics": {
+  "sources_read": 15,
+  "quotes_confirmed": 6,
+  "quotes_rejected": 0,
+  "draft_claims": 7,
+  "draft_supported": 7,
+  "draft_partial": 0,
+  "draft_unsupported": 0,
+  "not_checked": 0,
+  "repaired": 0,
+  "removed": 0,
+  "final_claims": 7,
+  "seconds": 30.6
+ },
+ "markdown": "# Does drinking coffee cure insomnia?\n\n**Short answer (no):** No, the evidence indicates that caffeine delays sleep onset, decreases total sleep time, and disrupts sleep rather than curing insomnia. [1][2][3]\n\n## Sleep Disruption Effects\n- Caffeine intake delays sleep onset and decreases total sleep time, sleep efficiency, and stage 2 sleep. [1] *(fact, supported)*\n- Caffeine dose-dependently disrupts sleep by increasing wake time, decreasing non-REM sleep time and bout duration, and reducing delta activity during non-REM sleep. [2] *(fact, supported)*\n- Oral administration of caffeine significantly increases sleep latency and decreases the amount of non-rapid eye movement sleep. [3] *(fact, supported)*\n\n## Caffeine Use Disorder and Sleep\n- Caffeine use disorder has a significant direct effect on sleep problems as well as an indirect effect through depressive symptoms. [4] *(fact, supported)*\n- Network analysis demonstrates strong connections among caffeine use disorder symptoms such as impaired control, tolerance, withdrawal, and continued use despite harm. [4] *(fact, supported)*\n- Reduced EEG power density in the sigma range may represent early signs of overnight withdrawal from continuous daytime stimulant presence. [5] *(interpretation, supported)*\n\n## Implications\n- These findings suggest that consuming caffeine worsens rather than alleviates sleep disturbances. [1][2][3][4] *(interpretation, supported)*\n\n## Not covered by the evidence\n- The provided evidence does not contain data on whether drinking coffee specifically cures clinical insomnia disorder or involves other behavioral interventions.\n\n## References\n[1] Louise M. Paterson, David John Nutt, M Ivarsson (2009). Effects on sleep stages and microarchitecture of caffeine and its combination with zolpidem or trazodone in healthy volunteers. https://doi.org/10.1177/0269881109104852\n[2] Louise M. Paterson, Sue J. Wilson, David John Nutt (2009). Characterisation of the effects of caffeine on sleep in the rat: a potential model of sleep disruption. https://doi.org/10.1177/0269881109104846\n[3] Sang‐Oh Kwon, Minseok Yoon, Jaekwang Lee (2019). A Standardized Phlorotannin Supplement Attenuates Caffeine-Induced Sleep Disruption in Mice. https://doi.org/10.3390/nu11030556\n[4] Shekh Tanjina Islam Dola, Farhana Najnin, Md. Bony Amin (2026). From caffeine use motives to sleep disturbance: network and structural equation modeling of caffeine use disorder and depression among caffeine consumers. https://doi.org/10.1016/j.abrep.2026.100729\n[5] Janine Weibel, Yu-Shiuan Lin, Hans-Peter Landolt (2020). The impact of daily caffeine intake on nighttime sleep: signs of overnight withdrawal?. https://doi.org/10.1101/2020.05.26.114769\n\n_Based on abstracts only. Automated verdicts can be wrong; check the sources._"
+}

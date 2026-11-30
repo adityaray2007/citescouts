@@ -1,0 +1,520 @@
+{
+ "id": "f5bc20749de5",
+ "question": "why is earth made of sun?",
+ "created": "2026-11-29T14:32:08.837372+00:00",
+ "models": {
+  "writer": "gemini-3.5-flash-lite",
+  "judge": "openai/gpt-oss-120b"
+ },
+ "plan": {
+  "is_research_question": true,
+  "reason": "The question pertains to the formation of the Earth and the Sun from the solar nebula, a topic addressed in planetary science and astrophysics.",
+  "language": "English",
+  "question_en": "why is earth made of sun?",
+  "sub_questions": [
+   {
+    "id": 1,
+    "facet": "Solar Nebula Formation",
+    "question": "How did the solar nebula collapse to form both the Sun and the protoplanetary disk?",
+    "query": "solar nebula collapse protoplanetary disk formation"
+   },
+   {
+    "id": 2,
+    "facet": "Accretion Processes",
+    "question": "What processes led to the accretion of planetesimals and the formation of terrestrial planets from nebular material?",
+    "query": "terrestrial planet accretion planetesimals solar nebula"
+   },
+   {
+    "id": 3,
+    "facet": "Chemical Composition",
+    "question": "How do the elemental abundances of the Earth compare to the composition of the Sun and the primitive solar nebula?",
+    "query": "solar elemental composition earth mantle meteorite comparison"
+   }
+  ]
+ },
+ "trace": [
+  {
+   "sub_question": 1,
+   "query": "solar nebula collapse protoplanetary disk formation",
+   "sources": 5,
+   "quotes": 1
+  },
+  {
+   "sub_question": 2,
+   "query": "terrestrial planet accretion planetesimals solar nebula",
+   "sources": 5,
+   "quotes": 4
+  },
+  {
+   "sub_question": 3,
+   "query": "solar elemental composition earth mantle meteorite comparison",
+   "sources": 5,
+   "quotes": 1
+  }
+ ],
+ "warnings": [],
+ "sources": {
+  "S1": {
+   "title": "Possible Rapid Gas Giant Planet Formation in the Solar Nebula and Other Protoplanetary Disks",
+   "authors": [
+    "Alan Paul Boss"
+   ],
+   "year": 2000,
+   "url": "https://doi.org/10.1086/312737",
+   "abstract": "Gas giant planets have been detected in orbit around an increasing number of nearby stars. Two theories have been advanced for the formation of such planets: core accretion and disk instability. Core accretion, the generally accepted mechanism, requires several million years or more to form a gas giant planet in a protoplanetary disk like the solar nebula. Disk instability, on the other hand, can form a gas giant protoplanet in a few hundred years. However, disk instability has previously been thought to be important only in relatively massive disks. New three-dimensional, \"locally isothermal,\" hydrodynamical models without velocity damping show that a disk instability can form Jupiter-mass clumps, even in a disk with a mass (0.091 M middle dot in circle within 20 AU) low enough to be in the range inferred for the solar nebula. The clumps form with initially eccentric orbits, and their survival will depend on their ability to contract to higher densities before they can be tidally disrupted at successive periastrons. Because the disk mass in these models is comparable to that apparently required for the core accretion mechanism to operate, the models imply that disk instability could obviate the core accretion mechanism in the solar nebula and elsewhere.",
+   "doi": "10.1086/312737",
+   "provider": "OpenAlex",
+   "score": 0.9667,
+   "sid": "S1"
+  },
+  "S2": {
+   "title": "Building protoplanetary disks from the molecular cloud: redefining the disk timeline",
+   "authors": [
+    "Kevin Baillié",
+    "Joao Marques",
+    "Laurent Piau"
+   ],
+   "year": 2019,
+   "url": "https://arxiv.org/abs/1903.03540v1",
+   "abstract": "We study the formation of the protoplanetary disk by the collapse of a primordial molecular cloud, and how its evolution leads to the selection of specific types of planets. We use a hydrodynamical code that accounts for the dynamics, thermodynamics, geometry, and composition of the disk to numerically model its evolution as it is fed by the infalling cloud material. As the mass accretion rate of the disk onto the star determines its growth, we can calculate the stellar characteristics by interpolating its radius, luminosity, and temperature over the stellar mass from pre-calculated stellar evolution models. The density and midplane temperature of the disk then allow us to model the interactions between the disk and potential planets and determine their migration. At the end of the collapse phase, when the disk reaches its maximum mass, it pursues its viscous spreading, similarly to the evolution from a minimum mass solar nebula (MMSN). In addition, we establish a timeline equivalence between the MMSN and a \"collapse-formed disk\" that would be older by about 2 Myr. We can save various types of planets from a fatal type-I inward migration: in particular, planetary embryos can avoid falling on the star by becoming trapped at the heat transition barriers and at most sublimation lines (except the silicates one). One of the novelties concerns the possible trapping of putative giant planets around a few astronomical units from the star around the end of the infall. Moreover, trapped planets may still follow the traps outward during the collapse phase and inward after it. Finally, this protoplanetary disk formation model shows the early possibilities of trapping planetary embryos at disk stages that are anterior by a few million years to the initial state of the MMSN approximation.",
+   "doi": "10.1051/0004-6361/201730677",
+   "provider": "arXiv",
+   "score": 0.9667,
+   "sid": "S2"
+  },
+  "S3": {
+   "title": "Constraining giant planet formation with synthetic ALMA images of the Solar System's natal protoplanetary disk",
+   "authors": [
+    "Camille Bergez-Casalou",
+    "Bertram Bitsch",
+    "Nicolas Kurtovic",
+    "Paola Pinilla"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.5194/epsc2022-85",
+   "abstract": "&lt;p&gt;New ALMA observations of protoplanetary disks allow us to probe planet formation in other planetary systems, giving us new constraints on planet formation processes. Meanwhile, studies of our own Solar System rely on constraints derived in a completely different way. However, it is still unclear what features the Solar System protoplanetary disk could have produced during its gas phase. By running 2D isothermal hydro-simulations used as inputs for a dust evolution model, we derive synthetic images at millimeter wavelengths using the radiative transfer code RADMC3D. We find that the embedded multiple giant planets strongly perturb the radial gas velocities of the disk. These velocity perturbations create traffic jams in the dust, producing over-densities different from the ones created by pressure traps and located away from the planets&amp;#8217; positions in the disk. By deriving the images at &amp;#955; = 1.3 mm from these dust distributions, we show that very high resolution observations are needed to distinguish the most important features expected in the inner part (&lt;15 AU) of the disk. The traffic jams, observable with a high resolution, further blur the link between the number of gaps and rings in disks and the number of embedded planets. We additionally show that a system capable of producing eccentric planets by scattering events that match the eccentricity distributions in observed exoplanets does not automatically produce bright outer rings at large radii in the disk. This means that high resolution observations of disks of various sizes are needed to distinguish between different giant planet formation scenarios during the disk phase, where the giants form either in the outer regions of the disks or in the inner regions. In the second scenario, the disks do not present planet-related features at large radii. Finally, we find that, even when the dust temperature is determined self-consistently, the dust masses derived observationally might be off by up to a factor of ten compared to the dust contained in our simulations due to the creation of optically thick regions. Our study clearly shows that in addition to the constraints from exoplanets and the Solar System, ALMA has the power to constrain different stages of planet formation already during the first few million years, which corresponds to the gas disk phase.&lt;/p&gt;",
+   "doi": "10.5194/epsc2022-85",
+   "provider": "Crossref",
+   "score": 0.8556,
+   "sid": "S3"
+  },
+  "S4": {
+   "title": "The effects of disk building on the distributions of refractory materials in the solar nebula",
+   "authors": [
+    "L. Yang",
+    "F. J. Ciesla"
+   ],
+   "year": 2012,
+   "url": "https://doi.org/10.1111/j.1945-5100.2011.01315.x",
+   "abstract": "Refractory materials, such as calcium‐aluminum‐rich inclusions (CAIs) and crystalline silicates, are widely found in chondritic meteorites as well as comets, taken as evidence for large‐scale mixing in the solar nebula. Most models for mixing in the solar nebula begin with a well‐formed protoplanetary disk. Here, we relax this assumption by modeling the formation and evolution of the solar nebula during and after the period when it accreted material from its parent molecular cloud. We consider how disk building impacts the long‐term evolution of the disk and the implications for grain transport and mixing within it. Our model shows that materials that formed before infall was complete could be preserved in primitive bodies, especially those that accreted in the outer disk. This potentially explains the discovery of refractory objects with low initial 26 Al/ 27 Al ratios in comets. Our model also shows that the highest fraction of refractory materials in meteorites formed around the time that infall stopped. Thus, we suggest that the calcium‐aluminum‐rich inclusions in chondrites would be dominated by the population that formed during the transition from class I to class II stage of young stellar objects. This helps us to understand the meaning of t = 0 in solar system chronology. Moreover, our model offers a possible explanation for the existence of isotopic variations observed among refractory materials—that the anomalous materials formed before the collapse of the parent molecular cloud was complete.",
+   "doi": "10.1111/j.1945-5100.2011.01315.x",
+   "provider": "OpenAlex",
+   "score": 0.8167,
+   "sid": "S4"
+  },
+  "S5": {
+   "title": "How efficient is the streaming instability in viscous protoplanetary disks?",
+   "authors": [
+    "Kan Chen",
+    "Min-Kai Lin"
+   ],
+   "year": 2020,
+   "url": "https://arxiv.org/abs/2002.07188v1",
+   "abstract": "The streaming instability is a popular candidate for planetesimal formation by concentrating dust particles to trigger gravitational collapse. However, its robustness against physical conditions expected in protoplanetary disks is unclear. In particular, particle stirring by turbulence may impede the instability. To quantify this effect, we develop the linear theory of the streaming instability with external turbulence modelled by gas viscosity and particle diffusion. We find the streaming instability is sensitive to turbulence, with growth rates becoming negligible for alpha-viscosity parameters $α\\gtrsim \\mathrm{St} ^{1.5}$, where $\\mathrm{St}$ is the particle Stokes number. We explore the effect of non-linear drag laws, which may be applicable to porous dust particles, and find growth rates are modestly reduced. We also find that gas compressibility increase growth rates by reducing the effect of diffusion. We then apply linear theory to global models of viscous protoplanetary disks. For minimum-mass Solar nebula disk models, we find the streaming instability only grows within disk lifetimes beyond $\\sim 10$s of AU, even for cm-sized particles and weak turbulence ($α\\sim 10^{-4}$). Our results suggest it is rather difficult to trigger the streaming instability in non-laminar protoplanetary disks, especially for small particles.",
+   "doi": "10.3847/1538-4357/ab76ca",
+   "provider": "arXiv",
+   "score": 0.8167,
+   "sid": "S5"
+  },
+  "S6": {
+   "title": "TERRESTRIAL PLANET FORMATION THROUGH ACCRETION OF SUBLIMATING ICY PLANETESIMALS IN A COLD NEBULA",
+   "authors": [
+    "Ryosuke Machida",
+    "Yutaka Abe"
+   ],
+   "year": 2010,
+   "url": "https://doi.org/10.1088/0004-637x/716/2/1252",
+   "abstract": "Most of the theories of the solar system formation stand on the assumption that the formation of planetesimals occurs in a transparent (i.e., optically thin) nebula, in which H 2 O ice is unstable at the formation region of the terrestrial planet due to direct stellar irradiation. However, in the astronomical context, it is confirmed by both observations and numerical models that protoplanetary disks are initially opaque (i.e., optically thick) owing to floating small dust particles, and the interior of the disk is colder than the transparent disk. If planetesimals are formed in the opaque cold nebula, they should be mainly composed of H 2 O ice, even at the formation region of terrestrial planets. Abundant icy material would help the formation of planetesimals through enhancement of the dust amount. Icy planetesimals start sublimation when the protoplanetary disk gets transparent through clearance of small dust particles. Here, we investigated the consequence of such icy planetesimal formation through numerical simulations of the competition between the sublimation and accretion of icy planetesimals. It was shown that various types of planets ranging from rocky planets to water-ball planets can be formed inside the location of the snow line of a transparent disk depending on the disk mass and the time evolution of disk transparency. We found size-dependent water content of icy planetesimals, which suggests potential difference in the redox state between meteorites and terrestrial planets at the same distance from the central star.",
+   "doi": "10.1088/0004-637x/716/2/1252",
+   "provider": "OpenAlex",
+   "score": 1.05,
+   "sid": "S6"
+  },
+  "S7": {
+   "title": "Origin of water in the inner Solar System: Planetesimals scattered inward during Jupiter and Saturn's rapid gas accretion",
+   "authors": [
+    "Sean N. Raymond",
+    "Andre Izidoro"
+   ],
+   "year": 2017,
+   "url": "https://arxiv.org/abs/1707.01234v2",
+   "abstract": "There is a long-standing debate regarding the origin of the terrestrial planets' water as well as the hydrated C-type asteroids. Here we show that the inner Solar System's water is a simple byproduct of the giant planets' formation. Giant planet cores accrete gas slowly until the conditions are met for a rapid phase of runaway growth. As a gas giant's mass rapidly increases, the orbits of nearby planetesimals are destabilized and gravitationally scattered in all directions. Under the action of aerodynamic gas drag, a fraction of scattered planetesimals are deposited onto stable orbits interior to Jupiter's. This process is effective in populating the outer main belt with C-type asteroids that originated from a broad (5-20 AU-wide) region of the disk. As the disk starts to dissipate, scattered planetesimals reach sufficiently eccentric orbits to cross the terrestrial planet region and deliver water to the growing Earth. This mechanism does not depend strongly on the giant planets' orbital migration history and is generic: whenever a giant planet forms it invariably pollutes its inner planetary system with water-rich bodies.",
+   "doi": "10.1016/j.icarus.2017.06.030",
+   "provider": "arXiv",
+   "score": 0.8833,
+   "sid": "S7"
+  },
+  "S8": {
+   "title": "New Evidence for Wet Accretion of Inner Solar System Planetesimals from Meteorites Chelyabinsk and Benenitra",
+   "authors": [
+    "Ziliang Jin",
+    "Maitrayee Bose",
+    "Tim Lichtenberg",
+    "Gijs D. Mulders"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.3847/psj/ac3d86",
+   "abstract": "Abstract We investigated the hydrogen isotopic compositions and water contents of pyroxenes in two recent ordinary chondrite falls, namely, Chelyabinsk (2013 fall) and Benenitra (2018 fall), and compared them to three ordinary chondrite Antarctic finds, namely, Graves Nunataks GRA 06179, Larkman Nunatak LAR 12241, and Dominion Range DOM 10035. The pyroxene minerals in Benenitra and Chelyabinsk are hydrated (∼0.018–0.087 wt.% H 2 O) and show D-poor isotopic signatures ( δ D SMOW from −444‰ to −49‰). On the contrary, the ordinary chondrite finds exhibit evidence of terrestrial contamination with elevated water contents (∼0.039–0.174 wt.%) and δ D SMOW values (from −199‰ to −14‰). We evaluated several small parent-body processes that are likely to alter the measured compositions in Benenitra and Chelyabinsk and inferred that water loss in S-type planetesimals is minimal during thermal metamorphism. Benenitra and Chelyabinsk hydrogen compositions reflect a mixed component of D-poor nebular hydrogen and water from the D-rich mesostases. A total of 45%–95% of water in the minerals characterized by low δ D SMOW values was contributed by nebular hydrogen. S-type asteroids dominantly composed of nominally anhydrous minerals can hold 254–518 ppm of water. Addition of a nebular water component to nominally dry inner solar system bodies during accretion suggests a reduced need of volatile delivery to the terrestrial planets during late accretion.",
+   "doi": "10.3847/psj/ac3d86",
+   "provider": "Crossref",
+   "score": 0.8833,
+   "sid": "S8"
+  },
+  "S9": {
+   "title": "Terrestrial planet formation from a ring of planetesimals (Invited)",
+   "authors": [
+    "Alessandro Morbidelli",
+    "Jason Woo",
+    "Max Goldberg",
+    "Katherine Dale",
+    "David Nesvorny"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.5194/epsc-dps2025-354",
+   "abstract": "The formation of terrestrial planets from a ring of planetesimals was initially proposed by Hansen (2009) as a solution to the planet’s mass distribution pattern, namely with two small planets at the edges of the semi major axis distribution and two major ones at the center, rather than a system of planets with uniform masses.An early attempt to explain why planetesimals should have been concentrated into a ring invoked a specific inward-then-outward migration pattern of Jupiter, dubbed the Grand Tack (Walsh et al., 2011). However, modern models of planetesimal formation predict that the first planetesimals naturally form in rings (Drazkowska et al., 2016; Morbidelli et al., 2022; Izidoro et al., 2022; Marchall and Morbidelli, 2024). These works support the fundaments of the ring formation model.Whereas early simulations of terrestrial planet formations assumed the existence of a narrow ring of planetesimals and planetary embryos after gas removal (Hansen et al., 2009; Nesvorny et al., 2021), more recent simulations start from a ring of sole planetesimals (super-particles) and simulate the growth of planetary embryos during the gas-disk stage (Woo et al. 2023, 2024). This phase leads to the spreading of the ring and the formation of numerous mini-planets, unless the radial profile of the gas surface density distribution peaks itself near 1 au (Broz et al., 2021). In these conditions, it is not necessary that the ring of planetesimals is located at 1 au.Although the terrestrial planets formed from almost exclusively non-carbonaceous material from the inner Solar system, the chemistry of the Earth’s mantle, in particular the moderately siderophile element depletion pattern and FeO and SiO2 abundances, reveal that our planet should have started its accretion by incorporating reduced material, akin (in terms of oxygen fugacity) to Aubrites and enstatite chondrites, and incorporated later more oxidized material, akin to the known non-carbonaceous iron meteorite parent bodies or of ordinary chondrites (Rubie et al., 2011). This cannot be explained if the terrestrial planets formed from a narrow ring of planetesimals (Dale et al., 2025 and at this conference).New, still unpublished models will be presented in this review, where the terrestrial planets form from two rings. The first ring, located near 0.5 au, is due to the silicate sublimation line and comprises reduced planetesimals, where the second one, located near 1.5 au, is made of more oxidized planetesimal",
+   "doi": "10.5194/epsc-dps2025-354",
+   "provider": "Crossref",
+   "score": 0.8167,
+   "sid": "S9"
+  },
+  "S10": {
+   "title": "Planetesimal Evolution and the Formation of Terrestrial Planets",
+   "authors": [
+    "Z. M. Leinhardt"
+   ],
+   "year": 2005,
+   "url": "https://openalex.org/W1535891267",
+   "abstract": "An accurate numerical model of solar system formation requires understanding how planetesimals grow into larger bodies. Traditionally, numerical simulations of planet formation have used extrapolations of impact experiments in the strength regime to model the effects of fragmentation in planetesimal collisions. However, planetesimals, which are large enough to decouple from the gaseous nebula, are dominated by self-gravity not material strength. As a result, such extrapolations may give misleading results since much more energy is needed to disperse than to disrupt a planetesimal in the gravity regime. In order to determine the effects of collision parameters, I have completed parameter-space studies of collisions between kilometer-sized planetesimals. The planetesimals are modeled as ``rubble piles\"---gravitational aggregates of particles bound together by gravity. I find that as the mass ratio departs from unity the impact angle has less effect on the collision outcome. At the same time, the probability of planetesimal growth increases. Conversely, for a fixed impact energy, collisions between impactors with mass ratio near unity are more dispersive than those with mass ratio far from unity. For an average mass ratio of 1:5, the accretion probability is ~ 60% over all impact parameters. Results are presented from a dozen direct N-body simulations of terrestrial planet formation with various initial conditions. To increase the realism of the simulations, a self-consistent planetesimal collision model was developed based on the planetesimal model developed and investigated in the parameter space studies summarized above. The results are compared to the best numerical simulations of planet formation in the literature (Kokubo and Ida 2002) in which no fragmentation is allowed---perfect merging is the only collision outcome. After 400,000 years of integration our results are virtually indistinguishable from those of (Kokubo and Ida 2002). We find that the number and masses of protoplanets, and time required to grow a protoplanet, depends strongly on the initial conditions of the disk and is consistent with oligarchic theory. In contrast to the suggestion by (Goldreich et al. 2004), there is negligible debris remaining at the end of oligarchic growth, where ``debris\" is defined to be those particles smaller than our resolution limit.",
+   "doi": null,
+   "provider": "OpenAlex",
+   "score": 0.8,
+   "sid": "S10"
+  },
+  "S11": {
+   "title": "The Elemental Abundances (with Uncertainties) of the Most Earth-like Planet",
+   "authors": [
+    "Haiyang S. Wang",
+    "Charles H. Lineweaver",
+    "Trevor R. Ireland"
+   ],
+   "year": 2017,
+   "url": "https://arxiv.org/abs/1708.08718v1",
+   "abstract": "To first order, the Earth as well as other rocky planets in the Solar System and rocky exoplanets orbiting other stars, are refractory pieces of the stellar nebula out of which they formed. To estimate the chemical composition of rocky exoplanets based on their stellar hosts' elemental abundances, we need a better understanding of the devolatilization that produced the Earth. To quantify the chemical relationships between the Earth, the Sun and other bodies in the Solar System, the elemental abundances of the bulk Earth are required. The key to comparing Earth's composition with those of other objects is to have a determination of the bulk composition with an appropriate estimate of uncertainties. Here we present concordance estimates (with uncertainties) of the elemental abundances of the bulk Earth, which can be used in such studies. First we compile, combine and renormalize a large set of heterogeneous literature values of the primitive mantle (PM) and of the core. We then integrate standard radial density profiles of the Earth and renormalize them to the current best estimate for the mass of the Earth. Using estimates of the uncertainties in i) the density profiles, ii) the core-mantle boundary and iii) the inner core boundary, we employ standard error propagation to obtain a core mass fraction of $32.5 \\pm 0.3$ wt%. Our bulk Earth abundances are the weighted sum of our concordance core abundances and concordance PM abundances. Our concordance estimates for the abundances of Mg, Sn, Br, B, Cd and Be are significantly lower than previous estimates of the bulk Earth. Our concordance estimates for the abundances of Na, K, Cl, Zn, Sr, F, Ga, Rb, Nb, Gd, Ta, He, Ar, and Kr are significantly higher. The uncertainties on our elemental abundances usefully calibrate the unresolved discrepancies between standard Earth models under various geochemical and geophysical assumptions.",
+   "doi": "10.1016/j.icarus.2017.08.024",
+   "provider": "arXiv",
+   "score": 0.85,
+   "sid": "S11"
+  },
+  "S12": {
+   "title": "Geophysical and geochemical constraints on geoneutrino fluxes from Earth's mantle",
+   "authors": [
+    "Ondřej Šrámek",
+    "William F. McDonough",
+    "Edwin S. Kite",
+    "Vedran Lekić",
+    "Steve Dye",
+    "Shijie Zhong"
+   ],
+   "year": 2012,
+   "url": "https://arxiv.org/abs/1207.0853v2",
+   "abstract": "Knowledge of the amount and distribution of radiogenic heating in the mantle is crucial for understanding the dynamics of the Earth, including its thermal evolution, the style and planform of mantle convection, and the energetics of the core. Although the flux of heat from the surface of the planet is robustly estimated, the contributions of radiogenic heating and secular cooling remain poorly defined. Constraining the amount of heat-producing elements in the Earth will provide clues to understanding nebula condensation and planetary formation processes in early Solar System. Mantle radioactivity supplies power for mantle convection and plate tectonics, but estimates of mantle radiogenic heat production vary by a factor of more than 20. Recent experimental results demonstrate the potential for direct assessment of mantle radioactivity through observations of geoneutrinos, which are emitted by naturally occurring radionuclides. Predictions of the geoneutrino signal from the mantle exist for several established estimates of mantle composition. Here we present novel analyses, illustrating surface variations of the mantle geoneutrino signal for models of the deep mantle structure, including those based on seismic tomography. These variations have measurable differences for some models, allowing new and meaningful constraints on the dynamics of the planet. An ocean based geoneutrino detector deployed at several strategic locations will be able to discriminate between competing compositional models of the bulk silicate Earth.",
+   "doi": "10.1016/j.epsl.2012.11.001",
+   "provider": "arXiv",
+   "score": 0.7167,
+   "sid": "S12"
+  },
+  "S13": {
+   "title": "Solar noble gases in an iron meteorite indicate terrestrial mantle signatures derive from Earth’s core",
+   "authors": [
+    "Manfred Vogt",
+    "Mario Trieloff",
+    "Ulrich Ott",
+    "Jens Hopp",
+    "Winfried H. Schwarz"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.1038/s43247-021-00162-2",
+   "abstract": "Abstract Noble gases are important tracers of planetary accretion and acquisition of volatiles to planetary atmospheres and interiors. Earth’s mantle hosts solar-type helium and neon for which 20 Ne/ 22 Ne ratios advocate either incorporation of solar wind irradiated solids or solar nebula gas dissolution into an early magma ocean. However, the exact source location of primordial signatures remains unclear. Here we use high-resolution stepwise heating gas extraction experiments to analyse interior samples of the iron meteorite Washington County and find that they contain striking excesses of solar helium and neon. We infer that the Washington County protolith was irradiated by solar wind and that implanted noble gases were partitioned into segregating metal melts. The corollary that solar signatures are able to enter the cores of differentiated planetesimals and protoplanets validates hypotheses that Earth’s core may have incorporated solar noble gases and may be contributing to the solar signatures observed in Earth’s mantle.",
+   "doi": "10.1038/s43247-021-00162-2",
+   "provider": "Crossref",
+   "score": 0.7167,
+   "sid": "S13"
+  },
+  "S14": {
+   "title": "Earths composition: origin, evolution and energy budget",
+   "authors": [
+    "William F McDonough"
+   ],
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2505.02641v2",
+   "abstract": "One in every two atoms in the Earth, Mars, and the Moon is oxygen; it is the third most abundant element in the solar system. The oxygen isotopic compositions of the terrestrial planets are different from those of the Sun and demonstrate that these planets are not direct compositional analogs of the solar photosphere. Likewise, the Suns O/Fe, Fe/Mg and Mg/Si values are distinct from those of inner solar system chondrites and terrestrial planets. These four elements (O, Fe, Mg, Si) make up about 94% by mass of the rocky planets and their abundances are determined uniquely using geophysical, geochemical and cosmochemical constraints. The rocky planets grew rapidly from planetesimals, most of which were differentiated, having a core and a mantle, before being accreted. Planetary growth in the early stages of protoplanetary disk evolution was rapid and was only partially recorded by the meteoritic record. The noncarbonaceous meteorites (NC) provide insights into the early history of the inner solar system and are used to construct a framework for how the rocky planets were assembled. NC chondrites have chondrule ages that are two to three million years younger than t_zero (the age of calcium-aluminum inclusions, CAI), documenting that chondrites are middle- to late-stage products of solar system evolution. The composition of the Earth, its current form of mantle convection, and the amount of radiogenic power that drives its engine remain controversial topics. Earths dynamics are driven by primordial and radiogenic heat sources. Measurement of the Earths geoneutrino flux defines its radiogenic power and restricts its bulk composition. Using the latest data from the KamLAND and Borexino geoneutrino experiments affirms that the Earth has 20 TW of radiogenic power and sets the proportions of refractory lithophile elements in the bulk silicate Earth at 2.5 to 2.7 times that in CI chondrites.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.65,
+   "sid": "S14"
+  },
+  "S15": {
+   "title": "The origins and concentrations of water, carbon, nitrogen and noble gases on Earth",
+   "authors": [
+    "Bernard Marty"
+   ],
+   "year": 2014,
+   "url": "https://arxiv.org/abs/1405.6336v1",
+   "abstract": "The isotopic compositions of terrestrial hydrogen and nitrogen are clearly different from those of the nebular gas from which the solar system formed, and also differ from most of cometary values. Terrestrial N and H isotopic compositions are in the range of values characterizing primitive meteorites, which suggests that water, nitrogen, and other volatile elements on Earth originated from a cosmochemical reservoir that also sourced the parent bodies of primitive meteorites. Remnants of the proto-solar nebula (PSN) are still present in the mantle, presumably signing the sequestration of PSN gas at an early stage of planetary growth. The contribution of cometary volatiles appears limited to a few percents at most of the total volatile inventory of the Earth. The isotope signatures of H, N, Ne and Ar can be explained by mixing between two end-members of solar and chondritic compositions, respectively, and do not require isotopic fractionation during hydrodynamic escape of an early atmosphere. The terrestrial inventory of 40Ar (produced by the decay of 40K throughout the Earth's history) suggests that a significant fraction of radiogenic argon may be still trapped in the silicate Earth. By normalizing other volatile element abundances to this isotope, it is proposed that the Earth is not as volatile-poor as previously thought. Our planet may indeed contain up to ~3000 ppm water (preferred range : 1000-3000 ppm), and up to ~500 ppm C, both largely sequestrated in the solid Earth. This volatile content is equivalent to a ~2 (+/-1) % contribution of carbonaceous chondrite (CI-CM) material to a dry proto-Earth, which is higher than the contribution of chondritic material advocated to account for the platinum group element budget of the mantle. Such a (relatively) high contribution of volatile-rich matter is consistent with the accretion of a few wet planetesimals during Earth accretion.",
+   "doi": "10.1016/j.epsl.2011.10.040",
+   "provider": "arXiv",
+   "score": 0.575,
+   "sid": "S15"
+  }
+ },
+ "evidence": {
+  "E1": {
+   "sub_question": 1,
+   "source_id": "S2",
+   "quote": "We study the formation of the protoplanetary disk by the collapse of a primordial molecular cloud, and how its evolution leads to the selection of specific types of planets.",
+   "statement": "The protoplanetary disk is formed by the collapse of a primordial molecular cloud.",
+   "eid": "E1"
+  },
+  "E2": {
+   "sub_question": 2,
+   "source_id": "S6",
+   "quote": "Abundant icy material would help the formation of planetesimals through enhancement of the dust amount.",
+   "statement": "An abundance of icy material aids in planetesimal formation by increasing the amount of dust.",
+   "eid": "E2"
+  },
+  "E3": {
+   "sub_question": 2,
+   "source_id": "S9",
+   "quote": "However, modern models of planetesimal formation predict that the first planetesimals naturally form in rings (Drazkowska et al., 2016; Morbidelli et al., 2022; Izidoro et al., 2022; Marchall and Morbidelli, 2024).",
+   "statement": "Modern models of planetesimal formation indicate that the initial planetesimals form naturally in rings.",
+   "eid": "E3"
+  },
+  "E4": {
+   "sub_question": 2,
+   "source_id": "S10",
+   "quote": "As a result, such extrapolations may give misleading results since much more energy is needed to disperse than to disrupt a planetesimal in the gravity regime.",
+   "statement": "Planetesimals are in the gravity regime where much more energy is required to disperse them than to disrupt them.",
+   "eid": "E4"
+  },
+  "E5": {
+   "sub_question": 2,
+   "source_id": "S10",
+   "quote": "For an average mass ratio of 1:5, the accretion probability is ~ 60% over all impact parameters.",
+   "statement": "Collisions involving an average mass ratio of 1:5 yield an accretion probability of roughly 60% across all impact parameters.",
+   "eid": "E5"
+  },
+  "E6": {
+   "sub_question": 3,
+   "source_id": "S14",
+   "quote": "The oxygen isotopic compositions of the terrestrial planets are different from those of the Sun and demonstrate that these planets are not direct compositional analogs of the solar photosphere.",
+   "statement": "The oxygen isotopic compositions of terrestrial planets differ from those of the Sun, showing they are not direct compositional analogs of the solar photosphere.",
+   "eid": "E6"
+  }
+ },
+ "rejected_quotes": [],
+ "sections": [
+  {
+   "heading": "Key findings",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ]
+  },
+  {
+   "heading": "Analysis",
+   "claim_ids": [
+    "C6"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The oxygen isotopic compositions of the terrestrial planets are different from those of the Sun.",
+   "type": "fact",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states the oxygen isotopic compositions of the terrestrial planets differ from those of the Sun.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "These compositions demonstrate that the terrestrial planets are not direct compositional analogs of the solar photosphere.",
+   "type": "fact",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence explicitly says these differences demonstrate the terrestrial planets are not direct compositional analogs of the solar photosphere.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Planet formation involves the study of the collapse of a primordial molecular cloud to form a protoplanetary disk and its evolution leading to planet selection.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence describes planet formation via collapse of a primordial molecular cloud into a protoplanetary disk and its evolution leading to planet selection, matching the claim.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Abundant icy material helps form planetesimals by enhancing the dust amount.",
+   "type": "fact",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence states abundant icy material would help planetesimal formation by enhancing dust amount, which aligns with the claim.",
+   "missing_numbers": [],
+   "citations": [
+    3
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Modern models predict that the first planetesimals naturally form in rings.",
+   "type": "fact",
+   "evidence_ids": [
+    "E3"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states modern models predict first planetesimals naturally form in rings.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The isotopic differences suggest that terrestrial planets did not originate directly from the sun's material.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence shows isotopic differences indicate terrestrial planets are not direct compositional analogs of the Sun.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  }
+ ],
+ "removed_claims": [],
+ "gaps": [
+  "The provided evidence does not explain the exact processes that caused the isotopic differences between the terrestrial planets and the sun."
+ ],
+ "references": [
+  {
+   "n": 1,
+   "sid": "S14",
+   "title": "Earths composition: origin, evolution and energy budget",
+   "authors": [
+    "William F McDonough"
+   ],
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2505.02641v2",
+   "doi": null,
+   "provider": "arXiv"
+  },
+  {
+   "n": 2,
+   "sid": "S2",
+   "title": "Building protoplanetary disks from the molecular cloud: redefining the disk timeline",
+   "authors": [
+    "Kevin Baillié",
+    "Joao Marques",
+    "Laurent Piau"
+   ],
+   "year": 2019,
+   "url": "https://arxiv.org/abs/1903.03540v1",
+   "doi": "10.1051/0004-6361/201730677",
+   "provider": "arXiv"
+  },
+  {
+   "n": 3,
+   "sid": "S6",
+   "title": "TERRESTRIAL PLANET FORMATION THROUGH ACCRETION OF SUBLIMATING ICY PLANETESIMALS IN A COLD NEBULA",
+   "authors": [
+    "Ryosuke Machida",
+    "Yutaka Abe"
+   ],
+   "year": 2010,
+   "url": "https://doi.org/10.1088/0004-637x/716/2/1252",
+   "doi": "10.1088/0004-637x/716/2/1252",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 4,
+   "sid": "S9",
+   "title": "Terrestrial planet formation from a ring of planetesimals (Invited)",
+   "authors": [
+    "Alessandro Morbidelli",
+    "Jason Woo",
+    "Max Goldberg",
+    "Katherine Dale",
+    "David Nesvorny"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.5194/epsc-dps2025-354",
+   "doi": "10.5194/epsc-dps2025-354",
+   "provider": "Crossref"
+  }
+ ],
+ "answer": {
+  "id": "A",
+  "stance": "no",
+  "text": "Earth is not made of the sun, as the oxygen isotopic compositions of the terrestrial planets differ from those of the Sun, showing they are not direct compositional analogs of the solar photosphere.",
+  "type": "answer",
+  "evidence_ids": [
+   "E6"
+  ],
+  "citations": [
+   1
+  ],
+  "reason": "The evidence states that oxygen isotopic compositions differ, indicating Earth is not a direct compositional analog of the Sun, which directly supports the claim and the 'no' stance.",
+  "missing_numbers": [],
+  "verdict": "SUPPORTED"
+ },
+ "metrics": {
+  "sources_read": 15,
+  "quotes_confirmed": 6,
+  "quotes_rejected": 0,
+  "draft_claims": 6,
+  "draft_supported": 6,
+  "draft_partial": 0,
+  "draft_unsupported": 0,
+  "not_checked": 0,
+  "repaired": 0,
+  "removed": 0,
+  "final_claims": 6,
+  "seconds": 8.2
+ },
+ "markdown": "# why is earth made of sun?\n\n**Short answer (no):** Earth is not made of the sun, as the oxygen isotopic compositions of the terrestrial planets differ from those of the Sun, showing they are not direct compositional analogs of the solar photosphere. [1]\n\n## Key findings\n- The oxygen isotopic compositions of the terrestrial planets are different from those of the Sun. [1] *(fact, supported)*\n- These compositions demonstrate that the terrestrial planets are not direct compositional analogs of the solar photosphere. [1] *(fact, supported)*\n- Planet formation involves the study of the collapse of a primordial molecular cloud to form a protoplanetary disk and its evolution leading to planet selection. [2] *(fact, supported)*\n- Abundant icy material helps form planetesimals by enhancing the dust amount. [3] *(fact, supported)*\n- Modern models predict that the first planetesimals naturally form in rings. [4] *(fact, supported)*\n\n## Analysis\n- The isotopic differences suggest that terrestrial planets did not originate directly from the sun's material. [1] *(interpretation, supported)*\n\n## Not covered by the evidence\n- The provided evidence does not explain the exact processes that caused the isotopic differences between the terrestrial planets and the sun.\n\n## References\n[1] William F McDonough (2025). Earths composition: origin, evolution and energy budget. https://arxiv.org/abs/2505.02641v2\n[2] Kevin Baillié, Joao Marques, Laurent Piau (2019). Building protoplanetary disks from the molecular cloud: redefining the disk timeline. https://arxiv.org/abs/1903.03540v1\n[3] Ryosuke Machida, Yutaka Abe (2010). TERRESTRIAL PLANET FORMATION THROUGH ACCRETION OF SUBLIMATING ICY PLANETESIMALS IN A COLD NEBULA. https://doi.org/10.1088/0004-637x/716/2/1252\n[4] Alessandro Morbidelli, Jason Woo, Max Goldberg (2025). Terrestrial planet formation from a ring of planetesimals (Invited). https://doi.org/10.5194/epsc-dps2025-354\n\n_Based on abstracts only. Automated verdicts can be wrong; check the sources._"
+}

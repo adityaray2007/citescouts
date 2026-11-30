@@ -1,0 +1,20 @@
+# Upload nothing except what is listed here, so keys and local data never leave this machine.
+/*
+!/app.py
+!/requirements.txt
+!/.python-version
+!/vercel.json
+!/code
+!/evaluation
+!/samples
+!/frontend
+/frontend/*
+!/frontend/src
+!/frontend/index.html
+!/frontend/package.json
+!/frontend/package-lock.json
+!/frontend/vite.config.js
+/code/tests
+**/__pycache__
+**/.env*
+**/.DS_Store

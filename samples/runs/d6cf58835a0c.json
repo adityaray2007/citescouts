@@ -1,0 +1,641 @@
+{
+ "id": "d6cf58835a0c",
+ "question": "How reliable are AI chatbots at citing sources?",
+ "created": "2026-11-29T13:31:38.738107+00:00",
+ "models": {
+  "writer": "gemini-3.5-flash-lite",
+  "judge": "openai/gpt-oss-120b"
+ },
+ "plan": {
+  "is_research_question": true,
+  "reason": "The question investigates an empirical and measurable aspect of artificial intelligence performance that has been studied in academic and technical literature.",
+  "language": "English",
+  "question_en": "How reliable are AI chatbots at citing sources?",
+  "sub_questions": [
+   {
+    "id": 1,
+    "facet": "Accuracy and Hallucination in References",
+    "question": "To what extent do AI chatbots generate fabricated or incorrect academic citations?",
+    "query": "artificial intelligence hallucination citation accuracy reference validation"
+   },
+   {
+    "id": 2,
+    "facet": "Comparative Tool Performance",
+    "question": "How do different language models vary in their ability to provide verifiable bibliographic references?",
+    "query": "large language models source attribution bibliography verification performance"
+   },
+   {
+    "id": 3,
+    "facet": "Impact on Academic Integrity and Research",
+    "question": "What are the implications of unreliable AI-generated citations for academic research and information seeking?",
+    "query": "academic integrity scholarly search chatbot citation reliability impact"
+   }
+  ]
+ },
+ "trace": [
+  {
+   "sub_question": 1,
+   "query": "artificial intelligence hallucination citation accuracy reference validation",
+   "sources": 5,
+   "quotes": 4
+  },
+  {
+   "sub_question": 2,
+   "query": "large language models source attribution bibliography verification performance",
+   "sources": 5,
+   "quotes": 0
+  },
+  {
+   "sub_question": 2,
+   "thought": "Try a broader query focusing on citation hallucination and bibliographic accuracy across different language models.",
+   "action": "search"
+  },
+  {
+   "sub_question": 2,
+   "query": "language models citation accuracy hallucination bibliography",
+   "sources": 5,
+   "quotes": 2
+  },
+  {
+   "sub_question": 3,
+   "query": "academic integrity scholarly search chatbot citation reliability impact",
+   "sources": 5,
+   "quotes": 1
+  }
+ ],
+ "warnings": [
+  "OpenAlex unavailable (HTTPStatusError)"
+ ],
+ "sources": {
+  "S1": {
+   "title": "Reference Hallucination Score for Medical Artificial Intelligence Chatbots: Development and Usability Study",
+   "authors": [
+    "Fadi Aljamaan",
+    "Mohamad-Hani A. Temsah",
+    "Ibraheem Altamimi",
+    "Ayman A. Al-Eyadhy",
+    "Amr A Jamal",
+    "Khalid Abdulaziz Alhasan"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.2196/54345",
+   "abstract": "BACKGROUND: Artificial intelligence (AI) chatbots have recently gained use in medical practice by health care practitioners. Interestingly, the output of these AI chatbots was found to have varying degrees of hallucination in content and references. Such hallucinations generate doubts about their output and their implementation. OBJECTIVE: The aim of our study was to propose a reference hallucination score (RHS) to evaluate the authenticity of AI chatbots' citations. METHODS: Six AI chatbots were challenged with the same 10 medical prompts, requesting 10 references per prompt. The RHS is composed of 6 bibliographic items and the reference's relevance to prompts' keywords. RHS was calculated for each reference, prompt, and type of prompt (basic vs complex). The average RHS was calculated for each AI chatbot and compared across the different types of prompts and AI chatbots. RESULTS: Bard failed to generate any references. ChatGPT 3.5 and Bing generated the highest RHS (score=11), while Elicit and SciSpace generated the lowest RHS (score=1), and Perplexity generated a middle RHS (score=7). The highest degree of hallucination was observed for reference relevancy to the prompt keywords (308/500, 61.6%), while the lowest was for reference titles (169/500, 33.8%). ChatGPT and Bing had comparable RHS (β coefficient=-0.069; P=.32), while Perplexity had significantly lower RHS than ChatGPT (β coefficient=-0.345; P<.001). AI chatbots generally had significantly higher RHS when prompted with scenarios or complex format prompts (β coefficient=0.486; P<.001). CONCLUSIONS: The variation in RHS underscores the necessity for a robust reference evaluation tool to improve the authenticity of AI chatbots. Further, the variations highlight the importance of verifying their output and citations. Elicit and SciSpace had negligible hallucination, while ChatGPT and Bing had critical hallucination levels. The proposed AI chatbots' RHS could contribute to ongoing efforts to enhance AI's general reliability in medical research.",
+   "doi": "10.2196/54345",
+   "provider": "OpenAlex",
+   "score": 0.8,
+   "sid": "S1"
+  },
+  "S2": {
+   "title": "Comparing the Accuracy of 4 Artificial Intelligence Models in PubMed Citation Generation for Glaucoma Research",
+   "authors": [
+    "Mustafa Civelekler",
+    "Mehmet Çıtırık"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1097/ijg.0000000000002716",
+   "abstract": "PRCIS: DeepSeek, a biomedically enriched AI model, achieved the highest accuracy in generating PubMed citations for glaucoma research, outperforming general-purpose models and highlighting the necessity of human oversight to mitigate AI-related citation errors. PURPOSE: This study evaluated the accuracy and reliability of 4 artificial intelligence (AI) models-ChatGPT (OpenAI GPT-3.5), Copilot (GitHub/Microsoft), DeepSeek (DeepSeek AI), and Gemini (Google AI)-in generating PubMed citations for glaucoma research. This study aimed to assess the potential of AI tools for academic reference generation and identify their limitations, particularly in specialized ophthalmology fields. METHODS: Thirty-five standardized clinical paragraphs from the Review of Ophthalmology (fourth edition) were used to test citation accuracy. Each model was instructed to generate AMA 11-style PubMed citations. Citations were evaluated for accuracy, DOI matching, and clinical relevance. An expert review validated the outputs and classified them as \"Fully Cited,\" \"Partially Cited,\" or \"Not Cited.\" RESULTS: DeepSeek, a biomedically enriched model, outperformed the others, with an accuracy of 92.0%. Copilot and Gemini achieved moderate accuracies of 66.7% and 25.8%, respectively, while ChatGPT achieved the lowest citation accuracy at 19.4%. Frequent errors included DOI mismatches, incorrect journal names, and irrelevant references. Expert review confirmed that even the best model produced citation errors, emphasizing the need for human oversight. We interpret this apparent advantage cautiously, as model details, updates, and changes in underlying data may influence performance. CONCLUSION: AI models-particularly biomedically enriched tools such as DeepSeek-can accelerate citation drafting, but citation hallucinations and metadata errors remain common. AI should serve as a decision support tool for reference retrieval and formatting, not a substitute for rigorous manual verification before submission.",
+   "doi": "10.1097/ijg.0000000000002716",
+   "provider": "OpenAlex",
+   "score": 0.7429,
+   "sid": "S2"
+  },
+  "S3": {
+   "title": "Responsibly Buying Artificial Intelligence: A ‘Regulatory Hallucination’",
+   "authors": [
+    "Albert Sanchez-Graells"
+   ],
+   "year": 2023,
+   "url": "https://doi.org/10.2139/ssrn.4643273",
+   "abstract": "Here, I focus on the UK’s approach to regulating public sector procurement and use of artificial intelligence (AI). Borrowing from the description of AI ‘hallucinations’ as plausible but incorrect answers given with high confidence by AI systems, I argue that UK policymaking is trapped in a ‘regulatory hallucination.’ The assertively promoted ‘pro-innovation’ regulatory approach is the incorrect answer to the challenge of regulating the procurement and use of AI by the public sector. I conceptualise the current strategy as ‘regulation by contract’ and identify two underpinning presumptions that make its deployment in the digital context particularly challenging. I show how neither the presumption of superiority of the public buyer over the tech provider, nor the related presumption that the public buyer is the rule-maker, necessarily hold in this context. In view of this, I argue that ‘regulating by contract’ public sector AI use is bound to be an ineffective strategy. Continuing with the pretence that public buyers can ‘confidently and responsibly procure AI technologies’ is an unjustified ‘regulatory hallucination’ that can generate individual harms and broader negative social effects as the public sector ramps up AI adoption and accumulates a potentially significant stock of AI deployments in a wide variety of areas of public sector activity. In view of the ineffectiveness of regulating public sector AI use by contract, I sketch an alternative strategy to boost the effectiveness of the goals of AI regulation and the protection of individual rights and collective interests through the creation of an independent authority.",
+   "doi": "10.2139/ssrn.4643273",
+   "provider": "Crossref",
+   "score": 0.6571,
+   "sid": "S3"
+  },
+  "S4": {
+   "title": "Hallucinations in Bibliographic Recommendation: Citation Frequency as a Proxy for Training Data Redundancy",
+   "authors": [
+    "Junichiro Niimi"
+   ],
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2510.25378v1",
+   "abstract": "Large language models (LLMs) have been increasingly applied to a wide range of tasks, from natural language understanding to code generation. While they have also been used to assist in bibliographic recommendation, the hallucination of non-existent papers remains a major issue. Building on prior studies, this study hypothesizes that an LLM's ability to correctly produce bibliographic information depends on whether the underlying knowledge is generated or memorized, with highly cited papers (i.e., more frequently appear in the training corpus) showing lower hallucination rates. We therefore assume citation count as a proxy for training data redundancy (i.e., the frequency with which a given bibliographic record is repeatedly represented in the pretraining corpus) and investigate how citation frequency affects hallucinated references in LLM outputs. Using GPT-4.1, we generated and manually verified 100 bibliographic records across twenty computer-science domains, and measured factual consistency via cosine similarity between generated and authentic metadata. The results revealed that (i) hallucination rates vary across research domains, (ii) citation count is strongly correlated with factual accuracy, and (iii) bibliographic information becomes almost verbatimly memorized beyond approximately 1,000 citations. These findings suggest that highly cited papers are nearly verbatimly retained in the model, indicating a threshold where generalization shifts into memorization.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.5857,
+   "sid": "S4"
+  },
+  "S5": {
+   "title": "Unmediated AI-Assisted Scholarly Citations",
+   "authors": [
+    "Stefan Szeider"
+   ],
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2602.01686v1",
+   "abstract": "Traditional bibliography databases require users to navigate search forms and manually copy citation data. Language models offer an alternative: a natural-language interface where researchers write text with informal citation fragments, which are automatically resolved to proper references. However, language models are not reliable for scholarly work as they generate fabricated (hallucinated) citations at substantial rates. We present an architectural approach that combines the natural-language interface of LLM chatbots with the accuracy of direct database access, implemented through the Model Context Protocol. Our system enables language models to search bibliographic databases, perform fuzzy matching, and export verified entries, all through conversational interaction. A key architectural principle bypasses the language model during final data export: entries are fetched directly from authoritative sources, with timeout protection, to guarantee accuracy. We demonstrate this approach with MCP-DBLP, a server providing access to the DBLP computer science bibliography. The system transforms form-based bibliographic services into conversational assistants that maintain scholarly integrity. This architecture is adaptable to other bibliographic databases and academic data sources.",
+   "doi": "10.52825/ocp.v8i.3161",
+   "provider": "arXiv",
+   "score": 0.575,
+   "sid": "S5"
+  },
+  "S6": {
+   "title": "Information retrieval reliability in large language models: a study of source verification",
+   "authors": [
+    "Harun Nabiyev"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.23900/ra.v24i120.2067",
+   "abstract": "Large language models (LLMs) have come into widespread use in recent years across domains ranging from education and journalism to academic research and everyday information seeking. Their ability to produce fluent, coherent-sounding answers in natural language creates the impression that these answers are accurate and trustworthy, yet the literature offers strong evidence that this impression does not always hold: models occasionally produce content that is factually wrong or unsupported by any source, a phenomenon known as hallucination. Drawing on recent academic work, this paper reviews reliability problems in the information retrieval processes of large language models and the source verification approaches developed to mitigate them. The paper examines, in turn, the concept of hallucination; the retrieval-augmented generation (RAG) architecture; methods for estimating source reliability; self-verification techniques such as chain-of-verification; semantic uncertainty estimation; context–memory conflict problems; and benchmark studies aimed at hallucination detection. It also discusses alternative approaches that propose generating information from the model itself rather than retrieving it from outside, considering how retrieval-based and generation-based strategies might complement one another. The findings indicate that while the RAG architecture reduces hallucination substantially, it can introduce new reliability problems tied to the quality, currency, and diversity of the sources used; that explicitly modelling source reliability, multi-step verification mechanisms, and independent benchmark datasets are effective in mitigating these problems. Written from the perspective of a high-school researcher, the paper concludes with criteria that students and general users should attend to when evaluating AI-assisted information sources, with particular attention to the difficulties faced in lower-resource languages and with recommendations for educational settings.",
+   "doi": "10.23900/ra.v24i120.2067",
+   "provider": "Crossref",
+   "score": 0.7,
+   "sid": "S6"
+  },
+  "S7": {
+   "title": "Citations as Queries: Source Attribution Using Language Models as Rerankers",
+   "authors": [
+    "Ryan Muther",
+    "David Smith"
+   ],
+   "year": 2023,
+   "url": "https://doi.org/10.48550/arxiv.2306.17322",
+   "abstract": "This paper explores new methods for locating the sources used to write a text, by fine-tuning a variety of language models to rerank candidate sources. After retrieving candidates sources using a baseline BM25 retrieval model, a variety of reranking methods are tested to see how effective they are at the task of source attribution. We conduct experiments on two datasets, English Wikipedia and medieval Arabic historical writing, and employ a variety of retrieval and generation based reranking models. In particular, we seek to understand how the degree of supervision required affects the performance of various reranking models. We find that semisupervised methods can be nearly as effective as fully supervised methods while avoiding potentially costly span-level annotation of the target and source documents.",
+   "doi": "10.48550/arxiv.2306.17322",
+   "provider": "OpenAlex",
+   "score": 0.6333,
+   "sid": "S7"
+  },
+  "S8": {
+   "title": "Decomposition-Enhanced Training for Post-Hoc Attributions In Language Models",
+   "authors": [
+    "Sriram Balasubramanian",
+    "Samyadeep Basu",
+    "Koustava Goswami",
+    "Ryan Rossi",
+    "Varun Manjunatha",
+    "Roshan Santhosh"
+   ],
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2510.25766v3",
+   "abstract": "Large language models (LLMs) are increasingly used for long-document question answering, where reliable attribution to sources is critical for trust. Existing post-hoc attribution methods work well for extractive QA but struggle in multi-hop, abstractive, and semi-extractive settings, where answers synthesize information across passages. To address these challenges, we argue that post-hoc attribution can be reframed as a reasoning problem, where answers are decomposed into constituent units, each tied to specific context. We first show that prompting models to generate such decompositions alongside attributions improves performance. Building on this, we introduce DecompTune, a post-training method that teaches models to produce answer decompositions as intermediate reasoning steps. We curate a diverse dataset of complex QA tasks, annotated with decompositions by a strong LLM, and post-train Qwen-2.5 (7B and 14B) using a two-stage SFT + GRPO pipeline with task-specific curated rewards. Across extensive experiments and ablations, DecompTune substantially improves attribution quality, outperforming prior methods and matching or exceeding state-of-the-art frontier models.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.6333,
+   "sid": "S8"
+  },
+  "S9": {
+   "title": "Benchmarking large language models for biomedical natural language processing applications and recommendations",
+   "authors": [
+    "Qingyu Chen",
+    "Yan Hu",
+    "Xueqing Peng",
+    "Qianqian Xie",
+    "Qiao Jin",
+    "Aidan Gilson"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.1038/s41467-025-56989-2",
+   "abstract": "The rapid growth of biomedical literature poses challenges for manual knowledge curation and synthesis. Biomedical Natural Language Processing (BioNLP) automates the process. While Large Language Models (LLMs) have shown promise in general domains, their effectiveness in BioNLP tasks remains unclear due to limited benchmarks and practical guidelines. We perform a systematic evaluation of four LLMs-GPT and LLaMA representatives-on 12 BioNLP benchmarks across six applications. We compare their zero-shot, few-shot, and fine-tuning performance with the traditional fine-tuning of BERT or BART models. We examine inconsistencies, missing information, hallucinations, and perform cost analysis. Here, we show that traditional fine-tuning outperforms zero- or few-shot LLMs in most tasks. However, closed-source LLMs like GPT-4 excel in reasoning-related tasks such as medical question answering. Open-source LLMs still require fine-tuning to close performance gaps. We find issues like missing information and hallucinations in LLM outputs. These results offer practical insights for applying LLMs in BioNLP.",
+   "doi": "10.1038/s41467-025-56989-2",
+   "provider": "OpenAlex",
+   "score": 0.4833,
+   "sid": "S9"
+  },
+  "S10": {
+   "title": "An Empirical Study of Gendered Stereotypes in Emotional Attributes for Bangla in Multilingual Large Language Models",
+   "authors": [
+    "Jayanta Sadhu",
+    "Maneesha Rani Saha",
+    "Rifat Shahriyar"
+   ],
+   "year": 2024,
+   "url": "https://arxiv.org/abs/2407.06432v1",
+   "abstract": "The influence of Large Language Models (LLMs) is rapidly growing, automating more jobs over time. Assessing the fairness of LLMs is crucial due to their expanding impact. Studies reveal the reflection of societal norms and biases in LLMs, which creates a risk of propagating societal stereotypes in downstream tasks. Many studies on bias in LLMs focus on gender bias in various NLP applications. However, there's a gap in research on bias in emotional attributes, despite the close societal link between emotion and gender. This gap is even larger for low-resource languages like Bangla. Historically, women are associated with emotions like empathy, fear, and guilt, while men are linked to anger, bravado, and authority. This pattern reflects societal norms in Bangla-speaking regions. We offer the first thorough investigation of gendered emotion attribution in Bangla for both closed and open source LLMs in this work. Our aim is to elucidate the intricate societal relationship between gender and emotion specifically within the context of Bangla. We have been successful in showing the existence of gender bias in the context of emotions in Bangla through analytical methods and also show how emotion attribution changes on the basis of gendered role selection in LLMs. All of our resources including code and data are made publicly available to support future research on Bangla NLP. Warning: This paper contains explicit stereotypical statements that many may find offensive.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.4833,
+   "sid": "S10"
+  },
+  "S11": {
+   "title": "Reference Hallucination, Citation Reliability, and Readability of Large Language Models in Anatomy‐Related Question Answering",
+   "authors": [
+    "Mehmet Ülkir",
+    "Bahattin Paslı"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1002/ca.70187",
+   "abstract": "ABSTRACT Large language models (LLMs) are increasingly used in medical education and academic writing. However, concerns remain regarding reference hallucination, citation, and the reliability of LLM‐generated content. This study aimed to evaluate the performance of ChatGPT 5.2, Gemini 3 Pro, and DeepSeek V3.2 in generating anatomy‐related responses by assessing bibliographic reference accuracy, citation content consistency, and the readability of LLM‐generated content. A total of 120 open‐ended anatomy questions covering six anatomical categories (neuroanatomy, musculoskeletal, respiratory and circulatory, gastrointestinal, urogenital and endocrine, head and neck) were submitted to each model. Individual citation components, including author names, article titles, journal names, publication details, and PMIDs, were verified against indexed sources. Citation content consistency was evaluated using a three‐point Likert scale. Readability was assessed using the Flesch Reading Ease score, Flesch–Kincaid Grade Level, Coleman–Liau, and Simple Measure of Gobbledygook indices. A total of 1800 references were analyzed. ChatGPT 5.2 demonstrated the lowest hallucination rate (23.2%), whereas Gemini 3 Pro and DeepSeek V3.2 exhibited substantially higher hallucination rates (45.8% and 47.5%, respectively). DeepSeek V3.2 achieved the highest accuracy for several individual bibliographic components, including author names, article titles, volumes, issues, pages, and journal names. PMID accuracy remained limited across all models, ranging from 25.1% to 57.6%. Citation content consistency differed significantly among the models ( p < 0.001), with ChatGPT 5.2 demonstrating the highest proportion of fully supported citations (67.2%), compared with Gemini 3 Pro (42.5%) and DeepSeek V3.2 (41.0%). Citation accuracy differed significantly across most anatomical subcategories, with the greatest intermodel discrepancy observed in head and neck anatomy. Readability analyses indicated that the generated responses generally required college‐level reading proficiency. Although LLMs can generate plausible anatomy‐related responses, substantial limitations remain regarding reference accuracy, hallucination, and citation reliability. Human verification remains essential before incorporating LLM‐generated references into academic or educational materials.",
+   "doi": "10.1002/ca.70187",
+   "provider": "Crossref",
+   "score": 0.6885,
+   "sid": "S11"
+  },
+  "S12": {
+   "title": "Source or It Didn't Happen: A Multi-Agent Framework for Citation Hallucination Detection",
+   "authors": [
+    "Mingzhe Li",
+    "Zhiqiang Lin",
+    "Shiqing Ma"
+   ],
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2605.08583v3",
+   "abstract": "Large language models are increasingly used in scientific writing, yet they can fabricate citation-shaped references that appear plausible but fail bibliographic verification. Existing detectors often reduce verification to binary found/not-found decisions and rely on brittle parsing or incomplete retrieval, offering little field-level signal to auditors. We reframe citation hallucination detection as taxonomy-aligned field-level adjudication and introduce a 12-code taxonomy spanning Real, Potential, and Hallucinated citations. Based on this taxonomy, we build CiteTracer, a cascading multi-agent detector that extracts structured citations from PDF and BibTeX, retrieves evidence through cache lookup, URL fetch, scholar connectors, and web search, applies deterministic field matching, and routes ambiguous cases to class-specialist judgers. We release a benchmark of 2,450 synthetic citations built from real seeds with controlled LLM mutations, paired with 957 real-world fabricated citations drawn from desk-rejected submissions at ICLR 2026 and an anonymous conference. CiteTracer reaches 97.1% accuracy on the synthetic benchmark, with class-level F1 scores of 97.0, 95.8, and 98.5 for Real, Potential, and Hallucinated, respectively, and detects 97.1% of fabrications on the real-world set without abstaining. Code: https://github.com/aaFrostnova/CiteTracer.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.6385,
+   "sid": "S12"
+  },
+  "S13": {
+   "title": "A Trust-Aware Framework for Hallucination Detection and Accuracy Paradox Analysis in Large Language Models",
+   "authors": [
+    "Vedeshvar L",
+    "Sudha SV"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.21203/rs.3.rs-10408506/v1",
+   "abstract": "Abstract Large language models (LLMs) have achieved remarkable success in natural language understanding and generation, enabling applications across scientific research, healthcare, education, and decision support systems. Despite these advances, LLMs frequently generate fluent but factually incorrect responses, a phenomenon commonly referred to as hallucination. Such behavior raises critical concerns regarding reliability, accountability, and safe deployment of generative AI systems. Existing approaches to mitigate hallucinations including retrieval-augmented generation, multi-agent debate frameworks, and confidence calibration techniques primarily focus on improving response quality but often lack a systematic mechanism for estimating the trustworthiness of model outputs. In particular, many current methods fail to address the problem of overconfident incorrect predictions, where models produce highly confident answers despite limited or inaccurate knowledge, a phenomenon we refer to as the accuracy paradox. In this research paper, we introduce TrustSLM , a trust-aware evaluation framework designed to assess and regulate responses generated by multiple large language models. The proposed framework integrates outputs from multiple base models and evaluates them using a set of reliability metrics that capture semantic consensus, response uncertainty, evidence consistency, answerability, manipulation signals, and overconfidence detection. These metrics are aggregated into a trust feature representation that is processed by a lightweight classifier to estimate an overall trust score for each generated response. Based on this trust score, the system determines whether the response should be accepted, hedged with uncertainty, or rejected through a controlled abstention policy. We evaluate the proposed framework using multiple prompt datasets and compare it against baseline approaches including single-model generation and majority voting across models. Experimental results demonstrate that TrustSLM significantly improves hallucination detection and trust calibration while reducing overconfident incorrect responses. The proposed architecture introduces a trust-aware control layer for large language model systems and contributes toward safer, more interpretable, and reliable deployment of generative AI technologies in high-stakes domains.",
+   "doi": "10.21203/rs.3.rs-10408506/v1",
+   "provider": "Crossref",
+   "score": 0.6077,
+   "sid": "S13"
+  },
+  "S14": {
+   "title": "Structural Hallucination in Large Language Models: A Network-Based Evaluation of Knowledge Organization and Citation Integrity",
+   "authors": [
+    "Moses Boudourides"
+   ],
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2603.01341v3",
+   "abstract": "Large Language Models (LLMs) increasingly mediate access to scholarly information, yet their outputs are typically evaluated at the level of individual statements rather than knowledge structure. This paper introduces structural hallucination: distortion of conceptual organization, relational architecture, and bibliographic grounding that remains invisible to sentence-level accuracy metrics. We develop a network-based stress test grounded in knowledge graph extraction, graph similarity analysis, centrality comparison, and citation integrity verification. The protocol is applied to three structured domains representing core forms of scholarly knowledge: Roget's Thesaurus (1911) as a historical knowledge organization system; Wikidata philosophers as a biographical knowledge graph; and bibliographic citation records from Dimensions.ai. Across all domains, substantial structural divergence is observed. In the lexical benchmark, pooled F1 scores range from 0.07 to 0.15; in the biographical benchmark, 40-90% of generated values are absent from Wikidata and DBpedia; and in the bibliometric benchmark, citation omission reaches 100%. Network-level comparison in the Roget reconstruction reveals node-set Jaccard similarity of 0.088 and a source-mismatch rate of 71%. These findings show that structural fidelity cannot be inferred from local fluency. The proposed stress test provides a reproducible instrument for evaluating the structural integrity of LLM-generated knowledge representations within knowledge organization and information quality research.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.5365,
+   "sid": "S14"
+  },
+  "S15": {
+   "title": "Ethical Practice in Scholarly Citation: Ensuring Integrity and Credibility in Academic Research",
+   "authors": [
+    "Nataliya Mekeko"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.56414/jeac.2023.2.39",
+   "abstract": "This editorial piece addresses the crucial role of correct citation practices in maintaining ethical standards in academic research. The article highlights the ethical implications of citation, emphasizing that accurate referencing is not just a procedural necessity but a fundamental aspect of scholarly integrity. It underscores the importance of proper citation in acknowledging the contributions of other researchers, preventing plagiarism, and fostering a culture of respect and honesty in the academic community. The article also discusses common challenges faced by scholars, such as unintentional plagiarism and citation errors, and provides practical strategies for researchers to ensure precision and compliance with ethical standards in their citation practices. By doing so, the piece aims to reinforce the value of ethical citation as a cornerstone of academic credibility and the advancement of knowledge. The article concludes with a call to action for academics, researchers, and institutions to prioritize citation ethics as a vital component of scholarly communication and research integrity.",
+   "doi": "10.56414/jeac.2023.2.39",
+   "provider": "Crossref",
+   "score": 0.7,
+   "sid": "S15"
+  },
+  "S16": {
+   "title": "CiteLLM: An Agentic Platform for Trustworthy Scientific Reference Discovery",
+   "authors": [
+    "Mengze Hong",
+    "Di Jiang",
+    "Chen Jason Zhang",
+    "Zichang Guo",
+    "Yawen Li",
+    "Jun Chen"
+   ],
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2602.23075v1",
+   "abstract": "Large language models (LLMs) have created new opportunities to enhance the efficiency of scholarly activities; however, challenges persist in the ethical deployment of AI assistance, including (1) the trustworthiness of AI-generated content, (2) preservation of academic integrity and intellectual property, and (3) protection of information privacy. In this work, we present CiteLLM, a specialized agentic platform designed to enable trustworthy reference discovery for grounding author-drafted claims and statements. The system introduces a novel interaction paradigm by embedding LLM utilities directly within the LaTeX editor environment, ensuring a seamless user experience and no data transmission outside the local system. To guarantee hallucination-free references, we employ dynamic discipline-aware routing to retrieve candidates exclusively from trusted web-based academic repositories, while leveraging LLMs solely for generating context-aware search queries, ranking candidates by relevance, and validating and explaining support through paragraph-level semantic matching and an integrated chatbot. Evaluation results demonstrate the superior performance of the proposed system in returning valid and highly usable references.",
+   "doi": null,
+   "provider": "arXiv",
+   "score": 0.6167,
+   "sid": "S16"
+  },
+  "S17": {
+   "title": "Detecting the Impact of Academics Self-Citations: Fi-Score",
+   "authors": [
+    "Luca Fiorillo"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.1007/s12109-024-09976-2",
+   "abstract": "The academic landscape has witnessed significant transformations in recent years, primarily attributed to advancements in IT tools, which have advantages and drawbacks in the world of publications. The transition from traditional university library searches to the digital era, with access to various information sources such as Pubmed, Scopus, Web of Science and Google Scholar, has revolutionized research practices. Thanks to technology, researchers, academics and students now enjoy rapid and vast information access, facilitating quicker manuscript preparation and boosting bibliometric parameters. To identify authors “self-distorted” bibliometric parameters, different indices following the Hirsch index (h-index) (based on citations) have been proposed. The new “fi-score” evaluates the reliability of citation counts for individual authors and validates the accuracy of their h-index, comparing the number of citations to the h-index value to highlight value that is not within the norm and probably influenced or distorted by authors themselves. It examines how authors’ citations impact their h-index, although they are not self-citing. The study calculated the fi-score on a sample of 194,983 researchers. It shows that the average value of the fi-score is 25.03 and that a maximum value admissible as good must not exceed 32. The fi-score complements existing indexes, shedding light on the actual scientific impact of researchers. In conclusion, bibliometric parameters have evolved significantly, offering valuable insights into researchers’ contributions. The fi-score emerges as a promising new metric, providing a more comprehensive and unbiased evaluation of scholarly impact. By accounting for the influence of citations and self-citations, the fi-score addresses the limitations of traditional indices, empowering academic communities to recognize better and acknowledge individual contributions.",
+   "doi": "10.1007/s12109-024-09976-2",
+   "provider": "OpenAlex",
+   "score": 0.5833,
+   "sid": "S17"
+  },
+  "S18": {
+   "title": "Accuracy and Reliability of Chatbot Responses to Physician Questions",
+   "authors": [
+    "Rachel S. Goodman",
+    "James Randall Patrinely",
+    "Cosby A. Stone",
+    "Eli E. Zimmerman",
+    "Rebecca Donald",
+    "Sam S. Chang"
+   ],
+   "year": 2023,
+   "url": "https://doi.org/10.1001/jamanetworkopen.2023.36483",
+   "abstract": "Importance: Natural language processing tools, such as ChatGPT (generative pretrained transformer, hereafter referred to as chatbot), have the potential to radically enhance the accessibility of medical information for health professionals and patients. Assessing the safety and efficacy of these tools in answering physician-generated questions is critical to determining their suitability in clinical settings, facilitating complex decision-making, and optimizing health care efficiency. Objective: To assess the accuracy and comprehensiveness of chatbot-generated responses to physician-developed medical queries, highlighting the reliability and limitations of artificial intelligence-generated medical information. Design, Setting, and Participants: Thirty-three physicians across 17 specialties generated 284 medical questions that they subjectively classified as easy, medium, or hard with either binary (yes or no) or descriptive answers. The physicians then graded the chatbot-generated answers to these questions for accuracy (6-point Likert scale with 1 being completely incorrect and 6 being completely correct) and completeness (3-point Likert scale, with 1 being incomplete and 3 being complete plus additional context). Scores were summarized with descriptive statistics and compared using the Mann-Whitney U test or the Kruskal-Wallis test. The study (including data analysis) was conducted from January to May 2023. Main Outcomes and Measures: Accuracy, completeness, and consistency over time and between 2 different versions (GPT-3.5 and GPT-4) of chatbot-generated medical responses. Results: Across all questions (n = 284) generated by 33 physicians (31 faculty members and 2 recent graduates from residency or fellowship programs) across 17 specialties, the median accuracy score was 5.5 (IQR, 4.0-6.0) (between almost completely and complete correct) with a mean (SD) score of 4.8 (1.6) (between mostly and almost completely correct). The median completeness score was 3.0 (IQR, 2.0-3.0) (complete and comprehensive) with a mean (SD) score of 2.5 (0.7). For questions rated easy, medium, and hard, the median accuracy scores were 6.0 (IQR, 5.0-6.0), 5.5 (IQR, 5.0-6.0), and 5.0 (IQR, 4.0-6.0), respectively (mean [SD] scores were 5.0 [1.5], 4.7 [1.7], and 4.6 [1.6], respectively; P = .05). Accuracy scores for binary and descriptive questions were similar (median score, 6.0 [IQR, 4.0-6.0] vs 5.0 [IQR, 3.4-6.0]; mean [SD] score, 4.9 [1.6] vs 4.7 [1.6]; P = .07). Of 36 questi",
+   "doi": "10.1001/jamanetworkopen.2023.36483",
+   "provider": "OpenAlex",
+   "score": 0.5667,
+   "sid": "S18"
+  }
+ },
+ "evidence": {
+  "E1": {
+   "sub_question": 1,
+   "source_id": "S1",
+   "quote": "Interestingly, the output of these AI chatbots was found to have varying degrees of hallucination in content and references.",
+   "statement": "AI chatbot outputs exhibit varying degrees of hallucination in their content and references.",
+   "eid": "E1"
+  },
+  "E2": {
+   "sub_question": 1,
+   "source_id": "S2",
+   "quote": "Frequent errors included DOI mismatches, incorrect journal names, and irrelevant references.",
+   "statement": "AI models frequently make errors such as DOI mismatches, incorrect journal names, and irrelevant references when generating citations.",
+   "eid": "E2"
+  },
+  "E3": {
+   "sub_question": 1,
+   "source_id": "S4",
+   "quote": "While they have also been used to assist in bibliographic recommendation, the hallucination of non-existent papers remains a major issue.",
+   "statement": "The hallucination of non-existent papers is a major issue when LLMs are used to assist in bibliographic recommendation.",
+   "eid": "E3"
+  },
+  "E4": {
+   "sub_question": 1,
+   "source_id": "S5",
+   "quote": "However, language models are not reliable for scholarly work as they generate fabricated (hallucinated) citations at substantial rates.",
+   "statement": "Language models generate fabricated citations at substantial rates, making them unreliable for scholarly work.",
+   "eid": "E4"
+  },
+  "E5": {
+   "sub_question": 2,
+   "source_id": "S11",
+   "quote": "ChatGPT 5.2 demonstrated the lowest hallucination rate (23.2%), whereas Gemini 3 Pro and DeepSeek V3.2 exhibited substantially higher hallucination rates (45.8% and 47.5%, respectively).",
+   "statement": "ChatGPT 5.2 had the lowest hallucination rate at 23.2%, while Gemini 3 Pro and DeepSeek V3.2 showed substantially higher hallucination rates of 45.8% and 47.5%, respectively.",
+   "eid": "E5"
+  },
+  "E6": {
+   "sub_question": 2,
+   "source_id": "S11",
+   "quote": "DeepSeek V3.2 achieved the highest accuracy for several individual bibliographic components, including author names, article titles, volumes, issues, pages, and journal names.",
+   "statement": "DeepSeek V3.2 achieved the highest accuracy for multiple individual bibliographic components such as author names, article titles, volumes, issues, pages, and journal names.",
+   "eid": "E6"
+  },
+  "E7": {
+   "sub_question": 3,
+   "source_id": "S5",
+   "quote": "However, language models are not reliable for scholarly work as they generate fabricated (hallucinated) citations at substantial rates.",
+   "statement": "Language models are deemed unreliable for scholarly tasks because they frequently produce fabricated or hallucinated citations.",
+   "eid": "E7"
+  }
+ },
+ "rejected_quotes": [],
+ "sections": [
+  {
+   "heading": "Key findings",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ]
+  },
+  {
+   "heading": "Analysis",
+   "claim_ids": [
+    "C7",
+    "C8"
+   ]
+  },
+  {
+   "heading": "Implications",
+   "claim_ids": [
+    "C9"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "AI chatbots exhibit varying degrees of hallucination in their content and references.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states the output has varying degrees of hallucination in content and references.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Frequent errors observed in chatbot citations include DOI mismatches, incorrect journal names, and irrelevant references.",
+   "type": "fact",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence lists DOI mismatches, incorrect journal names, and irrelevant references as frequent errors.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The hallucination of non-existent papers remains a major issue when these tools are used for bibliographic recommendation.",
+   "type": "fact",
+   "evidence_ids": [
+    "E3"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence notes that hallucination of non‑existent papers remains a major issue in bibliographic recommendation.",
+   "missing_numbers": [],
+   "citations": [
+    3
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Language models generate fabricated citations at substantial rates.",
+   "type": "fact",
+   "evidence_ids": [
+    "E4",
+    "E7"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence explicitly says language models generate fabricated citations at substantial rates.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "ChatGPT 5.2 demonstrated the lowest hallucination rate at 23.2 percent, whereas Gemini 3 Pro and DeepSeek V3.2 showed substantially higher hallucination rates of 45.8 percent and 47.5 percent, respectively.",
+   "type": "fact",
+   "evidence_ids": [
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states the same hallucination rates for each model as the claim.",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "DeepSeek V3.2 achieved the highest accuracy for several individual bibliographic components, such as author names, article titles, volumes, issues, pages, and journal names.",
+   "type": "fact",
+   "evidence_ids": [
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence exactly matches the claim about DeepSeek V3.2's highest accuracy on those components.",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The presence of substantial hallucination rates and fabricated citations suggests that language models are not reliable for scholarly work.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E4",
+    "E5",
+    "E7"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence asserts language models are not reliable due to substantial fabricated citations, aligning with the claim.",
+   "missing_numbers": [],
+   "citations": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Although certain models like DeepSeek V3.2 can achieve high accuracy for specific bibliographic components, their overall high hallucination rates indicate that performance varies widely across different models and tasks.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E5",
+    "E6"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence provides both the high accuracy of DeepSeek on specific components and its high hallucination rate, supporting the claim about varied performance.",
+   "missing_numbers": [],
+   "citations": [
+    5
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Users should exercise caution when relying on AI chatbots for academic referencing due to the persistent risk of incorrect or entirely fabricated sources.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E2",
+    "E3",
+    "E4"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "The evidence lists frequent errors and hallucinated citations, confirming a persistent risk of incorrect or fabricated sources, thus supporting the caution advised.",
+   "missing_numbers": [],
+   "citations": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "removed_claims": [],
+ "gaps": [
+  "The provided evidence does not cover the underlying technical causes of citation hallucinations in AI chatbots, nor does it evaluate user strategies to mitigate these errors."
+ ],
+ "references": [
+  {
+   "n": 1,
+   "sid": "S1",
+   "title": "Reference Hallucination Score for Medical Artificial Intelligence Chatbots: Development and Usability Study",
+   "authors": [
+    "Fadi Aljamaan",
+    "Mohamad-Hani A. Temsah",
+    "Ibraheem Altamimi",
+    "Ayman A. Al-Eyadhy",
+    "Amr A Jamal",
+    "Khalid Abdulaziz Alhasan"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.2196/54345",
+   "doi": "10.2196/54345",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 2,
+   "sid": "S2",
+   "title": "Comparing the Accuracy of 4 Artificial Intelligence Models in PubMed Citation Generation for Glaucoma Research",
+   "authors": [
+    "Mustafa Civelekler",
+    "Mehmet Çıtırık"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1097/ijg.0000000000002716",
+   "doi": "10.1097/ijg.0000000000002716",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 3,
+   "sid": "S4",
+   "title": "Hallucinations in Bibliographic Recommendation: Citation Frequency as a Proxy for Training Data Redundancy",
+   "authors": [
+    "Junichiro Niimi"
+   ],
+   "year": 2025,
+   "url": "https://arxiv.org/abs/2510.25378v1",
+   "doi": null,
+   "provider": "arXiv"
+  },
+  {
+   "n": 4,
+   "sid": "S5",
+   "title": "Unmediated AI-Assisted Scholarly Citations",
+   "authors": [
+    "Stefan Szeider"
+   ],
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2602.01686v1",
+   "doi": "10.52825/ocp.v8i.3161",
+   "provider": "arXiv"
+  },
+  {
+   "n": 5,
+   "sid": "S11",
+   "title": "Reference Hallucination, Citation Reliability, and Readability of Large Language Models in Anatomy‐Related Question Answering",
+   "authors": [
+    "Mehmet Ülkir",
+    "Bahattin Paslı"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1002/ca.70187",
+   "doi": "10.1002/ca.70187",
+   "provider": "Crossref"
+  }
+ ],
+ "metrics": {
+  "sources_read": 18,
+  "quotes_confirmed": 7,
+  "quotes_rejected": 0,
+  "draft_claims": 9,
+  "draft_supported": 9,
+  "draft_partial": 0,
+  "draft_unsupported": 0,
+  "not_checked": 0,
+  "repaired": 0,
+  "removed": 0,
+  "final_claims": 9,
+  "seconds": 35.2
+ },
+ "markdown": "# How reliable are AI chatbots at citing sources?\n\n## Key findings\n- AI chatbots exhibit varying degrees of hallucination in their content and references. [1] *(fact, supported)*\n- Frequent errors observed in chatbot citations include DOI mismatches, incorrect journal names, and irrelevant references. [2] *(fact, supported)*\n- The hallucination of non-existent papers remains a major issue when these tools are used for bibliographic recommendation. [3] *(fact, supported)*\n- Language models generate fabricated citations at substantial rates. [4] *(fact, supported)*\n- ChatGPT 5.2 demonstrated the lowest hallucination rate at 23.2 percent, whereas Gemini 3 Pro and DeepSeek V3.2 showed substantially higher hallucination rates of 45.8 percent and 47.5 percent, respectively. [5] *(fact, supported)*\n- DeepSeek V3.2 achieved the highest accuracy for several individual bibliographic components, such as author names, article titles, volumes, issues, pages, and journal names. [5] *(fact, supported)*\n\n## Analysis\n- The presence of substantial hallucination rates and fabricated citations suggests that language models are not reliable for scholarly work. [4][5] *(interpretation, supported)*\n- Although certain models like DeepSeek V3.2 can achieve high accuracy for specific bibliographic components, their overall high hallucination rates indicate that performance varies widely across different models and tasks. [5] *(interpretation, supported)*\n\n## Implications\n- Users should exercise caution when relying on AI chatbots for academic referencing due to the persistent risk of incorrect or entirely fabricated sources. [2][3][4] *(interpretation, supported)*\n\n## Not covered by the evidence\n- The provided evidence does not cover the underlying technical causes of citation hallucinations in AI chatbots, nor does it evaluate user strategies to mitigate these errors.\n\n## References\n[1] Fadi Aljamaan, Mohamad-Hani A. Temsah, Ibraheem Altamimi (2024). Reference Hallucination Score for Medical Artificial Intelligence Chatbots: Development and Usability Study. https://doi.org/10.2196/54345\n[2] Mustafa Civelekler, Mehmet Çıtırık (2026). Comparing the Accuracy of 4 Artificial Intelligence Models in PubMed Citation Generation for Glaucoma Research. https://doi.org/10.1097/ijg.0000000000002716\n[3] Junichiro Niimi (2025). Hallucinations in Bibliographic Recommendation: Citation Frequency as a Proxy for Training Data Redundancy. https://arxiv.org/abs/2510.25378v1\n[4] Stefan Szeider (2026). Unmediated AI-Assisted Scholarly Citations. https://arxiv.org/abs/2602.01686v1\n[5] Mehmet Ülkir, Bahattin Paslı (2026). Reference Hallucination, Citation Reliability, and Readability of Large Language Models in Anatomy‐Related Question Answering. https://doi.org/10.1002/ca.70187\n\n_Based on abstracts only. Automated verdicts can be wrong; check the sources._"
+}

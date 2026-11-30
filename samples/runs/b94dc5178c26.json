@@ -1,0 +1,530 @@
+{
+ "id": "b94dc5178c26",
+ "question": "Do mRNA vaccines show promise against pancreatic cancer?",
+ "created": "2026-11-29T13:42:32.287600+00:00",
+ "models": {
+  "writer": "gemini-3.5-flash-lite",
+  "judge": "openai/gpt-oss-120b"
+ },
+ "plan": {
+  "is_research_question": true,
+  "reason": "The question investigates the clinical efficacy and potential of mRNA-based vaccines in treating pancreatic cancer, which is a well-studied topic in medical oncology literature.",
+  "language": "English",
+  "question_en": "Do mRNA vaccines show promise against pancreatic cancer?",
+  "sub_questions": [
+   {
+    "id": 1,
+    "facet": "Clinical Efficacy",
+    "question": "What are the clinical trial outcomes of mRNA vaccines in pancreatic cancer patients?",
+    "query": "mrna vaccine clinical trials pancreatic cancer efficacy"
+   },
+   {
+    "id": 2,
+    "facet": "Mechanisms of Action",
+    "question": "How do mRNA cancer vaccines induce immune responses against pancreatic tumor antigens?",
+    "query": "mrna vaccine immunotherapy pancreatic tumor antigens immune response"
+   },
+   {
+    "id": 3,
+    "facet": "Combination Therapies",
+    "question": "How do mRNA vaccines perform when combined with checkpoint inhibitors or chemotherapy in pancreatic cancer treatment?",
+    "query": "mrna vaccine combination therapy chemotherapy checkpoint inhibitor pancreatic cancer"
+   }
+  ]
+ },
+ "trace": [
+  {
+   "sub_question": 1,
+   "query": "mrna vaccine clinical trials pancreatic cancer efficacy",
+   "sources": 5,
+   "quotes": 2
+  },
+  {
+   "sub_question": 2,
+   "query": "mrna vaccine immunotherapy pancreatic tumor antigens immune response",
+   "sources": 5,
+   "quotes": 1
+  },
+  {
+   "sub_question": 3,
+   "query": "mrna vaccine combination therapy chemotherapy checkpoint inhibitor pancreatic cancer",
+   "sources": 5,
+   "quotes": 2
+  }
+ ],
+ "warnings": [],
+ "sources": {
+  "S1": {
+   "title": "Revolutionizing Pancreatic Cancer With Personalized mRNA Vaccines",
+   "authors": [
+    "Lindsey Nolen"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.1097/01.cot.0000000000000104",
+   "abstract": "Pancreatic cancer is among the most aggressive and difficult-to-treat malignancies, with a five-year survival rate of just 13 percent, according to the American Cancer Society. Even for patients whose tumors are surgically removed, the risk of recurrence remains high, and existing therapies offer limited success in improving survival. Chemotherapy, radiation, and standard immunotherapy have all struggled to meaningfully alter outcomes in this patient population. In response, Memorial Sloan Kettering (MSK) Cancer Center researchers launched a Phase I clinical trial for a personalized mRNA-based cancer vaccine known as autogene cevumeran. The vaccine is designed to help the immune system recognize and attack cancer cells using tumor-specific mutations identified in each patient. Early findings from the trial published in Nature reveal that the vaccine induced sustained immune activity and correlated with delayed recurrence in some patients (2025; https://doi.org/10.1038/s41586-024-08508-4). Personalized Vaccine Design & Delivery Autogene cevumeran is a therapeutic vaccine that delivers mRNA encoding tumor neoantigens. These neoantigens are unique mutations that exist only in cancer cells and not in normal tissue, making them ideal for immune system targeting. “First, each patient's tumor is surgically removed and then sequenced to identify mutations (errors in the DNA of the cancer cells). Next, we apply computational methods to predict which mutations are more likely to encode neoantigens detectable by the immune system,” explained Pablo Guasp, PhD, Research Associate at the Vinod Balachandran Lab at MSK and co-first author of the study. “Then, an RNA molecule encoding those neoantigens is manufactured for each patient, encapsulated in lipid particles to increase stability and delivery, and delivered to the patient as a vaccine.” The personalization of the vaccine relies on rapid identification and selection of the right neoantigens. Researchers emphasized the importance of speed and precision, as each patient's vaccine must be engineered to stimulate the strongest possible immune response while minimizing delays. “Next-generation sequencing technologies and neoantigen prediction algorithms are essential to identify which neoantigens should be included in the vaccine, and RNA technology allows rapid manufacturing,” Guasp explained. “In our trial, the time from surgery to first vaccine dose was 9 weeks, and it may be possible to shorten this even further.” T",
+   "doi": "10.1097/01.cot.0000000000000104",
+   "provider": "OpenAlex",
+   "score": 0.9682,
+   "sid": "S1"
+  },
+  "S2": {
+   "title": "A personalized mRNA vaccine has exhibited potential in the treatment of pancreatic cancer",
+   "authors": [
+    "Ning Kang",
+    "Si Zhang",
+    "Yuzhuo Z. Wang"
+   ],
+   "year": 2023,
+   "url": "https://doi.org/10.1007/s44178-023-00042-z",
+   "abstract": "This commentary discusses a ground-breaking study on the use of personalized mRNA cancer vaccines for treating pancreatic ductal adenocarcinoma (PDAC), a highly malignant form of cancer. The study, which capitalizes on lipid nanoparticles for mRNA vaccine delivery, aims to induce an immune response against patient-specific neoantigens and offers a potential ray of hope for improving patient prognosis. Initial results from a Phase 1 clinical trial indicated a significant T cell response in half of the subjects, opening new avenues for PDAC treatment. However, despite the promising nature of these findings, the commentary emphasizes the challenges that remain. These include the complexity of identifying suitable antigens, the possibility of tumor immune escape, and the requirement for extensive large-scale trials to confirm long-term safety and efficacy. This commentary underscores the transformative potential of mRNA technology in oncology while highlighting the hurdles that need to be overcome for its widespread adoption.",
+   "doi": "10.1007/s44178-023-00042-z",
+   "provider": "OpenAlex",
+   "score": 0.9182,
+   "sid": "S2"
+  },
+  "S3": {
+   "title": "mRNA vaccines in the treatment of cancer",
+   "authors": [
+    "Natalia Galant",
+    "Natalia Krzyżanowska",
+    "Paweł Adam Krawczyk"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.5603/ocp.101582",
+   "abstract": "Even though studies on mRNA vaccines have been performed since the 1990s, the first clinical trials of their usage were conducted in the late 2010s. The COVID-19 pandemic created an urgent need for effective vaccine development and prompted large-scale research on mRNA vaccines. Large studies enabled the improvement of mRNA vaccine structure and optimization of their delivery platforms, which contributed to a rise in both their efficacy and safety. Currently, mRNA vaccines are used not only in infectious diseases but also are being tested in research on cancer patients. Using next-generation sequencing (NGS) in mRNA vaccine manufacture seems to be beneficial because it enables preparation of personalized vaccines encoding tumor-specific antigens (TSAs). Tumor-specific antigens-based vaccines are associated with a stronger immune response and lower toxicity compared to non-personalized vaccines. Currently, clinical trials on mRNA vaccines are performed in patients with various types of cancer: pancreatic, non-small-cell lung, prostate cancers as well as melanomas. Due to the benefits of mRNA cancer vaccine administration in monotherapy, their combination with chemotherapy, radiotherapy, or immune checkpoint inhibitors (ICIs) have been suggested. In this review, we highlight the latest findings on mRNA vaccine development, including the advantages of using NGS during their production. We also summarize the current Food and Drug Administration (FDA) indications, results of completed clinical trials, and future possibilities of using mRNA vaccines in treatment of cancer patients.",
+   "doi": "10.5603/ocp.101582",
+   "provider": "OpenAlex",
+   "score": 0.8932,
+   "sid": "S3"
+  },
+  "S4": {
+   "title": "mRNA Vaccine Candidate Shows Promise in Fight Against Pancreatic Cancer",
+   "authors": [
+    "Erin DiGirolamo"
+   ],
+   "year": 2024,
+   "url": "https://doi.org/10.1097/01.cot.0001095584.12003.f4",
+   "abstract": "mRNA Vaccine: mRNA VaccineThe development of an individualized mRNA vaccine candidate by researchers at Memorial Sloan Kettering (MSK) Cancer Center in collaboration with BioNTech, an immunotherapy company, and Genentech, a member of the Roche Group, represents a potential advance in the treatment of pancreatic cancer. This experimental vaccine—called autogene cevumeran—is designed to stimulate an immune response, training T cells to recognize cancer cells as foreign and destroy them. The approach draws on the principles of traditional vaccines to prevent disease, but tailored to combat the unique characteristics of eacah patient's cancer cells. The potential of such a vaccine to stimulate an immune response that may reduce recurrence of pancreatic cancer after surgery may inform broader therapeutic vaccine strategies, a potential step forward in the ongoing battle against pancreatic and similar hard-to-treat cancers. Customizing the Vaccine Under the leadership of Vinod Balachandran, MD, Hepatopancreatobiliary Surgeon and Director of The Olayan Center for Cancer Vaccines at MSK in New York, the Phase II clinical study recently began (NCT05968326). It will evaluate the efficacy and safety of autogene cevumeran, an mRNA-based therapeutic cancer vaccine, versus standard chemotherapy in patients with surgically removable pancreatic cancer. The new study seeks to enroll approximately 260 patients at various sites around the world. Autogene cevumeran is customized for each clinical trial participant, as it is based on the mutational profile of each individual tumor. The vaccine will train T cells to recognize unique neoantigens found only in a patient's pancreatic tumor, signaling to the immune system that these cells are foreign and prompting the body to defend against them. In some patients, it can cause immune cells to make the neoantigen proteins. In some cases, the dendritic cells also train the rest of the immune system, including T cells, to recognize and attack tumor cells that express these same proteins. With the T cells on high alert to destroy cells bearing these proteins, the cancer may have a lower chance of returning. This experimental mRNA vaccine could be an answer to one of the hardest-to-treat and deadliest cancers. Current medical interventions, such as surgery, radiation, and adjuvant chemotherapy, may prolong life or ease symptoms. However, pancreatic cancer often recurs. The 5-year relative survival rate for pancreatic cancer is notably l",
+   "doi": "10.1097/01.cot.0001095584.12003.f4",
+   "provider": "OpenAlex",
+   "score": 0.8557,
+   "sid": "S4"
+  },
+  "S5": {
+   "title": "Personalized pancreatic cancer therapy: from the perspective of mRNA vaccine",
+   "authors": [
+    "Xing Huang",
+    "Gang Zhang",
+    "Tianyu Tang",
+    "Xiang Gao",
+    "Tingbo Liang"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.1186/s40779-022-00416-w",
+   "abstract": "Pancreatic cancer is characterized by inter-tumoral and intra-tumoral heterogeneity, especially in genetic alteration and microenvironment. Conventional therapeutic strategies for pancreatic cancer usually suffer resistance, highlighting the necessity for personalized precise treatment. Cancer vaccines have become promising alternatives for pancreatic cancer treatment because of their multifaceted advantages including multiple targeting, minimal nonspecific effects, broad therapeutic window, low toxicity, and induction of persistent immunological memory. Multiple conventional vaccines based on the cells, microorganisms, exosomes, proteins, peptides, or DNA against pancreatic cancer have been developed; however, their overall efficacy remains unsatisfactory. Compared with these vaccine modalities, messager RNA (mRNA)-based vaccines offer technical and conceptional advances in personalized precise treatment, and thus represent a potentially cutting-edge option in novel therapeutic approaches for pancreatic cancer. This review summarizes the current progress on pancreatic cancer vaccines, highlights the superiority of mRNA vaccines over other conventional vaccines, and proposes the viable tactic for designing and applying personalized mRNA vaccines for the precise treatment of pancreatic cancer.",
+   "doi": "10.1186/s40779-022-00416-w",
+   "provider": "OpenAlex",
+   "score": 0.8455,
+   "sid": "S5"
+  },
+  "S6": {
+   "title": "Identification of tumor antigens and immune subtypes of pancreatic adenocarcinoma for mRNA vaccine development",
+   "authors": [
+    "Xing Huang",
+    "Gang Zhang",
+    "Tianyu Tang",
+    "Tingbo Liang"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.1186/s12943-021-01310-0",
+   "abstract": "BACKGROUND: Although mRNA vaccines have been effective against multiple cancers, their efficacy against pancreatic adenocarcinoma (PAAD) remains undefined. Accumulating evidence suggests that immunotyping can indicate the comprehensive immune status in tumors and their immune microenvironment, which is closely associated with therapeutic response and vaccination potential. The aim of this study was to identify potent antigens in PAAD for mRNA vaccine development, and further distinguish immune subtypes of PAAD to construct an immune landscape for selecting suitable patients for vaccination. METHODS: Gene expression profiles and clinical information of 239 PAAD datasets were extracted from ICGC, and RNA-Seq data of 103 samples were retrieved from TCGA. GEPIA was used to calculate differential expression levels and prognostic indices, cBioPortal program was used to compare genetic alterations, and TIMER was used to explore correlation between genes and immune infiltrating cells. Consensus cluster was used for consistency matrix construction and data clustering, DAVID was used for functional annotation, and graph learning-based dimensional reduction was used to depict immune landscape. RESULTS: Six overexpressed and mutated tumor antigens associated with poor prognosis and infiltration of antigen presenting cells were identified in PAAD, including ADAM9, EFNB2, MET, TMOD3, TPX2, and WNT7A. Furthermore, five immune subtypes (IS1-IS5) and nine immune gene modules of PAAD were identified that were consistent in both patient cohorts. The immune subtypes showed distinct molecular, cellular and clinical characteristics. IS1 and IS2 exhibited immune-activated phenotypes and correlated to better survival compared to the other subtypes. IS4 and IS5 tumors were immunologically cold and associated with higher tumor mutation burden. Immunogenic cell death modulators, immune checkpoints, and CA125 and CA199, were also differentially expressed among the five immune subtypes. Finally, the immune landscape of PAAD showed a high degree of heterogeneity between individual patients. CONCLUSIONS: ADAM9, EFNB2, MET, TMOD3, TPX2, and WNT7A are potent antigens for developing anti-PAAD mRNA vaccine, and patients with IS4 and IS5 tumors are suitable for vaccination.",
+   "doi": "10.1186/s12943-021-01310-0",
+   "provider": "OpenAlex",
+   "score": 0.9923,
+   "sid": "S6"
+  },
+  "S7": {
+   "title": "Identification of Tumor Antigens and Immune Subtypes of Acute Myeloid Leukemia for mRNA Vaccine Development",
+   "authors": [
+    "Fan Wang"
+   ],
+   "year": 2022,
+   "url": "https://doi.org/10.1101/2022.10.25.513524",
+   "abstract": "Abstract Background Acute myeloid leukemia (AML) is a highly aggressive hematological malignancy, and there has not been any significant improvement in therapy of AML over the past several decades. The mRNA vaccines have become a promising strategy against multiple cancers, however, its application on AML remains undefined. In this study, we aimed to identify novel antigens for developing mRNA vaccines against AML and explore the immune landscape of AML to select appropriate patients for vaccination. Methods The genomic data and clinical information were retrieved from TCGA and GEO, respectively. The gene mutation data of AML were obtained from cBioPortal. GEPIA2 was used to analyze differentially expressed genes. The single cell RNA-seq database Tumor Immune Single-cell Hub (TISCH) was used to explore the association between the potential tumor antigens and the infiltrating immune cells in the bone marrow. Consensus clustering analysis was applied to identify distinct immune subtypes. The correlation between the abundance of antigen presenting cells and the expression level of antigens was evaluated using Spearman correlation analysis. The characteristics of the tumor immune microenvironment in each subtype were investigated based on single-sample gene set enrichment analysis. Weighted gene co-expression network analysis (WGCNA) was performed to identify co-expression modules and screen the hub genes. Results Five potential tumor antigens were identified for mRNA vaccine from the pool of overexpressed and mutated genes, including CDH23, LRP1, MEFV, MYOF and SLC9A9, which were associated with infiltration of antigen-presenting immune cells (APCs). AML patients were stratified into two immune subtypes Cluster1 (C1) and Cluster2 (C2), which were characterized by distinct molecular and clinical features. Patients with C1 subtype showed higher expression level of the five candidate genes and worse prognosis compared with C2 subtype. Moreover, C1 subtype demonstrated an immune-hot and immunosuppressive phenotype, while the C1 subtype had an immune-cold phenotype. Furthermore, the two immune subtype showed remarkably different expression of immune checkpoints, immunogenic cell death modulators and human leukocyte antigens. Finally, WCGNA identified a module and five hub genes that can be used for predicting the response of AML patients to mRNA vaccine. Conclusion CDH23, LRP1, MEFV, MYOF and SLC9A9 were potential antigens for developing AML mRNA vaccine, and AML ",
+   "doi": "10.1101/2022.10.25.513524",
+   "provider": "Crossref",
+   "score": 0.9154,
+   "sid": "S7"
+  },
+  "S8": {
+   "title": "mRNA vaccine for cancer immunotherapy",
+   "authors": [
+    "Lei Miao",
+    "Yu Zhang",
+    "Leaf Huang"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.1186/s12943-021-01335-5",
+   "abstract": "mRNA vaccines have become a promising platform for cancer immunotherapy. During vaccination, naked or vehicle loaded mRNA vaccines efficiently express tumor antigens in antigen-presenting cells (APCs), facilitate APC activation and innate/adaptive immune stimulation. mRNA cancer vaccine precedes other conventional vaccine platforms due to high potency, safe administration, rapid development potentials, and cost-effective manufacturing. However, mRNA vaccine applications have been limited by instability, innate immunogenicity, and inefficient in vivo delivery. Appropriate mRNA structure modifications (i.e., codon optimizations, nucleotide modifications, self-amplifying mRNAs, etc.) and formulation methods (i.e., lipid nanoparticles (LNPs), polymers, peptides, etc.) have been investigated to overcome these issues. Tuning the administration routes and co-delivery of multiple mRNA vaccines with other immunotherapeutic agents (e.g., checkpoint inhibitors) have further boosted the host anti-tumor immunity and increased the likelihood of tumor cell eradication. With the recent U.S. Food and Drug Administration (FDA) approvals of LNP-loaded mRNA vaccines for the prevention of COVID-19 and the promising therapeutic outcomes of mRNA cancer vaccines achieved in several clinical trials against multiple aggressive solid tumors, we envision the rapid advancing of mRNA vaccines for cancer immunotherapy in the near future. This review provides a detailed overview of the recent progress and existing challenges of mRNA cancer vaccines and future considerations of applying mRNA vaccine for cancer immunotherapies.",
+   "doi": "10.1186/s12943-021-01335-5",
+   "provider": "OpenAlex",
+   "score": 0.8423,
+   "sid": "S8"
+  },
+  "S9": {
+   "title": "A Universal Lipid Nanoparticle-Free Self-Amplifying mRNA Vaccine for Bone Cancer Immunotherapy: Multi-Epitope Targeting of Tumor Progression, Metastasis, Angiogenesis, Immune Escape, and Cancer Stemness",
+   "authors": [
+    "Mohammed  Mahmoud Shawky Kassab"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.2139/ssrn.7008438",
+   "abstract": "Background Primary bone cancers, including osteosarcoma, Ewing sarcoma, chondrosarcoma, chordoma, and undifferentiated pleomorphic sarcoma, remain among the most aggressive and therapeutically challenging malignancies due to extensive tumor heterogeneity, metastatic dissemination, immune evasion, angiogenic activation, and cancer stem-cell enrichment. Current therapeutic modalities often fail to achieve durable responses in advanced disease, highlighting the need for innovative immunotherapeutic strategies. Messenger RNA (mRNA)-based cancer vaccines have emerged as promising platforms for inducing potent antitumor immunity; however, most existing approaches rely on lipid nanoparticle (LNP) delivery systems and target only a limited number of tumor antigens. Objective This study aimed to design and evaluate a universal lipid nanoparticle-free self-amplifying mRNA (saRNA) vaccine capable of simultaneously targeting multiple bone cancer subtypes through a multi-antigen, multi-epitope precision immunotherapy strategy. Highlights  A novel universal lipid nanoparticle-free self-amplifying mRNA vaccine was designed against multiple bone cancer subtypes including osteosarcoma, Ewing sarcoma, chondrosarcoma, chordoma, and undifferentiated pleomorphic sarcoma.  The vaccine integrates ten highly conserved tumor-associated antigens, including BIRC5, WT1, PRAME, NY-ESO-1, MAGE-A4, EZH2, VEGFA, CD276, SOX2, and ALDH1A1, enabling simultaneous targeting of tumor proliferation, angiogenesis, immune evasion, metastasis, and cancer stem-cell maintenance.  Immunoinformatics analysis identified 32 CTL epitopes, 18 HTL epitopes, and 10 B-cell epitopes with high antigenicity, strong HLA-binding affinity, and an estimated global population coverage of 98.4%.  Structural modeling, molecular docking, and molecular dynamics simulations demonstrated excellent vaccine stability and strong interactions with HLA molecules, TLR7, TLR8, RIG-I, and MDA5 innate immune receptors.  A biodegradable chitosan-protamine nanocomplex delivery system achieved predicted encapsulation efficiency exceeding 93%, providing an effective lipid nanoparticle-free platform for self-amplifying mRNA delivery.",
+   "doi": "10.2139/ssrn.7008438",
+   "provider": "Crossref",
+   "score": 0.8192,
+   "sid": "S9"
+  },
+  "S10": {
+   "title": "mRNA vaccines in cancer immunotherapy: current progress and perspectives in solid tumors and hematologic malignancies",
+   "authors": [
+    "N Qiao",
+    "Jingxian Chen",
+    "Yan Liu",
+    "Z. Jeffrey Chen",
+    "S. -J. Chen"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1007/s11684-026-1210-6",
+   "abstract": "The unprecedented success of mRNA vaccines during the COVID-19 pandemic has accelerated the development of nucleic acid-based therapeutics, particularly in oncology. Decades of foundational research on mRNA design, delivery, and immunogenicity have laid the groundwork for the application of mRNA vaccines in cancer treatment. Herein, we summarize the key principles of synthetic mRNA engineering, including the optimization of structural elements, nucleoside modification, and codon usage to improve stability, enhance translation efficiency, and modulate immune responses. We highlight diverse antigen strategies, including tumor-associated antigens; neoantigens; and novel sources, such as cryptic antigens, aberrant splicing variants, and transposable element-derived antigens. We discuss delivery platforms, particularly lipid nanoparticles (LNPs) and dendritic cell-based systems, in the context of improving mRNA biodistribution and immune activation. We further examine how mRNA vaccines stimulate antitumor responses by encoding antigens, modulating the tumor microenvironment, and supporting adoptive T cell therapies. We review preclinical and clinical advances in combining mRNA vaccine with immune checkpoint inhibitors for the treatment of solid tumors (e.g., melanoma, pancreatic cancer, and glioblastoma) and hematologic malignancies (e.g., acute myeloid leukemia, myelodysplastic syndrome, and multiple myeloma). Finally, we explore emerging innovations, such as targeted LNP platforms for in vivo chimeric antigen receptor T/T cell receptor T engineering and artificial intelligence-assisted vaccine design, underscoring the transformative potential of mRNA technology in cancer immunotherapy.",
+   "doi": "10.1007/s11684-026-1210-6",
+   "provider": "OpenAlex",
+   "score": 0.8067,
+   "sid": "S10"
+  },
+  "S11": {
+   "title": "A pilot study of a personalized cancer vaccine in combination with immune checkpoint inhibitor in advanced pancreatic cancer.",
+   "authors": [
+    "Fang Wang",
+    "Wenwen Zhang",
+    "Zhuochao Zhang",
+    "Gong Zhang",
+    "Cheng Liao",
+    "余秋琼"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e16434",
+   "abstract": "e16434 Background: Neoantigens, derived from somatic mutations, have emerged as a compelling therapeutic target. Vaccines targeting these neoantigens are designed to overcome current limitations in cancer therapy by activating tumor-specific T-cell responses. HRXG-K-1939 is a novel lipid nanoparticle (LNP)-encapsulated, mRNA-based personalized cancer vaccine (PCV). This investigator-initiated trial evaluated the safety, efficacy, and immunogenicity of HRXG-K-1939 in combination with immune checkpoint inhibitors (ICI) in patients with heavily pretreated advanced pancreatic cancer. Methods: Patients who had progressed after at least two lines of systemic therapy and had measurable disease (per RECIST v1.1) were enrolled and received up to 9 doses of HRXG-K-1939 (IM) combined with an ICI. Key endpoints were safety, clinical efficacy, immunogenicity assessed by ELISpot. Results: As of January 26, 2026, five eligible patients with advanced pancreatic cancer were enrolled: four had an ECOG performance status of 1, and one had a status of 0. In terms of prior therapies, four patients had received three lines of chemotherapy, and one had received two lines. All of them received at least one dose of PCV [0.14 mg (n = 3) and 0.4 mg (n = 2)] , shown a tolerable safety profile. All TRAEs were CTCAE grade 1-2, mainly including injection site reactions (100%) and fever (100%). No dose limiting toxicity was observed. Among the five patients, three experienced rapid disease progression following vaccination, while one achieved a partial response (PR) and one maintained stable disease (SD) resulting in an objective response rate (ORR) of 20%. Notably, both patients who achieved PR and SD completed the full course of nine vaccine doses. Patient-01, a 63-year-old male (0.14 mg cohort, post-3L treatment) maintained stable disease and remains alive with ongoing survival of 28.0 months since enrollment. Patient-02, a 33-year-old female (0.4 mg cohort, post-2L treatment) had a 31.7% reduction after nine doses vaccination, which enabled curative-intent surgery; she has been disease-free for > 5.4 months with an overall survival > 15 months since enrollment. Of note, immunogenicity analysis in these two patients revealed positive neoantigen-specific T-cell responses (ELISpot), with peptide response rates of 91.7% (11/12) and 100% (20/20). The responses emerged as early as cycle 3 and were sustained through cycle 9. Conclusions: HRXG-K-1939 combination with ICI demonstrated a manag",
+   "doi": "10.1200/jco.2026.44.16_suppl.e16434",
+   "provider": "OpenAlex",
+   "score": 1.0167,
+   "sid": "S11"
+  },
+  "S12": {
+   "title": "Abstract 4023: Combination therapy with immune checkpoint inhibitor and CCK-receptor blockade increases survival of pancreatic cancer",
+   "authors": [
+    "Jill P. Smith",
+    "Shangzi Wang",
+    "Ajina Reham",
+    "Sandra A. Jablonski",
+    "Louis M. Weiner"
+   ],
+   "year": 2016,
+   "url": "https://doi.org/10.1158/1538-7445.am2016-4023",
+   "abstract": "Abstract Introduction: Advanced pancreatic ductal adenocarcinoma (PDAC) has typically been resistant to chemotherapy and immune therapy; therefore, novel strategies are needed to enhance therapeutic response. Cholecystokinin receptors (CCKRs) are present on pancreatic cancer epithelial cells, fibroblasts of the microenvironment, and lymphocytes. We hypothesized that CCK receptor blockade would improve response to immune checkpoint blockade and survival by promoting influx of tumor infiltrating lymphocytes (TILs) and reducing fibrosis. Methods: Subcutaneous tumors were established using Panc02 murine pancreatic cancer cells (1.0- or 2.0 x10E6) in a syngeneic immune competent mouse model. Three separate experiments were performed with 40 mice each. Mice (C57BL/6) were divided into 4 groups (N = 10 mice each) and treated with PBS (control), a CCKR antagonist (L364,718 or proglumide), an immune checkpoint blockade antibody (PD-1 or CTLA-4; Im-Ab), or the combination of CCKR antagonist and immune checkpoint blockade antibody (combination). Tumor growth and animal survival were evaluated. Tumors were subjected to immunohistochemical staining for TILs, trichrome staining, and flow cytometry. Results: On day 50 after inoculation of 10E6 cells all control mice had died while 42%, 42% and 71% of L364,718, CTLA-4 mice, or combination-treated mice, respectively were alive (p = 0.02). By day 90 all mice died except one in the combination-treated group. In the experiment where mice were injected with 2×10E6 Panc02 cells, survival was also increased in mice receiving a proglumide and PD-1 antibody combination (p = 0.0009). CD8+TILs increased by 3-,6.3-,and 7.5-fold in CCKR antagonist, Im-Ab, and combination therapy, respectively compared to controls (p&lt;0.0001). CD4+ TILs also significantly increased (p = 0.001) in the tumors of mice treated with the combination. Trichrome stain analysis revealed 50% less fibrosis in mice treated with CCKR antagonist compared to PBS controls (p = 0.017). Conclusions: The combination of CCKR antagonism and immune checkpoint blockade antibodies significantly improve survival in a murine model of PDAC. The mechanism is associated with decreased fibrosis in the microenvironment and an accompanying influx of CD8+ and CD4+ TILs. Supported by NCI CA50633, CA51008, and CA194745 Citation Format: Jill P. Smith, Shangzi Wang, Ajina Reham, Sandra A. Jablonski, Louis M. Weiner. Combination therapy with immune checkpoint inhibitor and CCK-receptor b",
+   "doi": "10.1158/1538-7445.am2016-4023",
+   "provider": "Crossref",
+   "score": 0.7667,
+   "sid": "S12"
+  },
+  "S13": {
+   "title": "Safety and Efficacy of Therapeutic Cancer Vaccines Alone or in Combination With Immune Checkpoint Inhibitors in Cancer Treatment",
+   "authors": [
+    "Jing Zhao",
+    "Ye Chen",
+    "Zhenyu Ding",
+    "Jiyan Liu"
+   ],
+   "year": 2019,
+   "url": "https://doi.org/10.3389/fphar.2019.01184",
+   "abstract": "Therapeutic cancer vaccines have proven to seldom induce dramatic clinical response when used alone, and therefore, they are being studied in combination with additional treatment modalities to achieve optimal treatment activities. Growing preclinical data show that combining vaccines and immune checkpoint inhibitors (ICIs) can prime intensified immunogenicity and modulate immunosuppressive tumor microenvironment. Herein, we focus on the safety and efficacy of approved and promising cancer vaccines alone or combined with ICIs in the treatment of several malignancies. Generally, the majority of clinical trials support the concept of synergy that combination therapy of vaccines and ICIs holds maximized potential to improve clinical outcomes. Importantly, the combination has acceptable safety and minimal additional toxicity compared with single-agent vaccines or ICIs. Additionally, the potential strategies of combining personalized tumor vaccines with ICIs will become priority option and future direction of vaccine development and application and the urgent need to develop effective biomarkers to screen appropriate patient populations and predict response to combination therapy.",
+   "doi": "10.3389/fphar.2019.01184",
+   "provider": "OpenAlex",
+   "score": 0.7167,
+   "sid": "S13"
+  },
+  "S14": {
+   "title": "Combination of mRNA Vaccines and Immune Checkpoint Inhibitors for Cancer Treatment",
+   "authors": [
+    "Claire S. Zhu"
+   ],
+   "year": 2023,
+   "url": "https://doi.org/10.58445/rars.403",
+   "abstract": "Messenger RNA (mRNA) vaccines have emerged as one of the most promising immunotherapies for cancer due to their treatment efficacy, safety profile, and low development costs. Through the mRNA vaccine, cells are instructed to produce proteins associated with specific mutations in tumors, prompting the immune system to identify and attack these mutations. While mRNA vaccines are considered a rising solution in the field of cancer research, monotherapy trials in general have yet to show significant clinical success. Due to tumors’ ability to evade detection by the immune system, including impairing immune cell function and developing resistance to drugs, monotherapies are believed to be insufficient to treat multiple types of cancers. As a result, many scientists have shifted their strategies to prioritize the concept of combination therapy in order to maximize the benefits of clinical trials. The purpose of this paper is to evaluate the potential benefits of combining mRNA vaccines with immune checkpoint inhibitors for cancer treatment. Using data from past clinical trials combining mRNA vaccines with immune checkpoint inhibitors, as well as reviewing trials using immunotherapies alone, we will examine the design and procedures of the trials, as well as the results and data collected. Studies have demonstrated promising results from combining mRNA vaccines with immune checkpoint inhibitors, including improved distant metastasis-free survival (DMFS). These discoveries are vital to opening up a number of new avenues for the treatment of cancers of many types.",
+   "doi": "10.58445/rars.403",
+   "provider": "OpenAlex",
+   "score": 0.675,
+   "sid": "S14"
+  }
+ },
+ "evidence": {
+  "E1": {
+   "sub_question": 1,
+   "source_id": "S1",
+   "quote": "Early findings from the trial published in Nature reveal that the vaccine induced sustained immune activity and correlated with delayed recurrence in some patients",
+   "statement": "The personalized mRNA vaccine induced sustained immune activity and correlated with delayed recurrence in some pancreatic cancer patients.",
+   "eid": "E1"
+  },
+  "E2": {
+   "sub_question": 1,
+   "source_id": "S2",
+   "quote": "Initial results from a Phase 1 clinical trial indicated a significant T cell response in half of the subjects, opening new avenues for PDAC treatment.",
+   "statement": "A Phase 1 clinical trial of a personalized mRNA vaccine showed a significant T cell response in half of the subjects with pancreatic ductal adenocarcinoma.",
+   "eid": "E2"
+  },
+  "E3": {
+   "sub_question": 2,
+   "source_id": "S8",
+   "quote": "During vaccination, naked or vehicle loaded mRNA vaccines efficiently express tumor antigens in antigen-presenting cells (APCs), facilitate APC activation and innate/adaptive immune stimulation.",
+   "statement": "mRNA vaccines efficiently express tumor antigens in antigen-presenting cells while facilitating APC activation and stimulating both innate and adaptive immunity during vaccination.",
+   "eid": "E3"
+  },
+  "E4": {
+   "sub_question": 3,
+   "source_id": "S11",
+   "quote": "This investigator-initiated trial evaluated the safety, efficacy, and immunogenicity of HRXG-K-1939 in combination with immune checkpoint inhibitors (ICI) in patients with heavily pretreated advanced pancreatic cancer.",
+   "statement": "An investigator-initiated trial evaluated the safety, efficacy, and immunogenicity of the mRNA personalized cancer vaccine HRXG-K-1939 combined with immune checkpoint inhibitors in patients with heavily pretreated advanced pancreatic cancer.",
+   "eid": "E4"
+  },
+  "E5": {
+   "sub_question": 3,
+   "source_id": "S11",
+   "quote": "Among the five patients, three experienced rapid disease progression following vaccination, while one achieved a partial response (PR) and one maintained stable disease (SD) resulting in an objective response rate (ORR) of 20%.",
+   "statement": "Among five pancreatic cancer patients treated with the mRNA vaccine and immune checkpoint inhibitor combination, three had rapid disease progression, one achieved a partial response, and one had stable disease.",
+   "eid": "E5"
+  }
+ },
+ "rejected_quotes": [],
+ "sections": [
+  {
+   "heading": "Key findings",
+   "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+   ]
+  },
+  {
+   "heading": "Analysis",
+   "claim_ids": [
+    "C6",
+    "C7"
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Early findings from a trial published in Nature reveal that the vaccine induced sustained immune activity and correlated with delayed recurrence in some patients.",
+   "type": "fact",
+   "evidence_ids": [
+    "E1"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence directly states the vaccine induced sustained immune activity and correlated with delayed recurrence in some patients.",
+   "missing_numbers": [],
+   "citations": [
+    1
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Initial results from a Phase 1 clinical trial indicated a significant T cell response in half of the subjects.",
+   "type": "fact",
+   "evidence_ids": [
+    "E2"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence reports a significant T cell response in half of the subjects, matching the claim.",
+   "missing_numbers": [],
+   "citations": [
+    2
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "During vaccination, naked or vehicle loaded mRNA vaccines efficiently express tumor antigens in antigen-presenting cells, facilitate antigen-presenting cell activation, and stimulate innate and adaptive immunity.",
+   "type": "fact",
+   "evidence_ids": [
+    "E3"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence describes naked or vehicle‑loaded mRNA vaccines expressing tumor antigens in APCs, activating them and stimulating innate/adaptive immunity.",
+   "missing_numbers": [],
+   "citations": [
+    3
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "An investigator-evaluated trial tested the safety, efficacy, and immunogenicity of HRXG-K-1939 combined with immune checkpoint inhibitors in patients with heavily pretreated advanced pancreatic cancer.",
+   "type": "fact",
+   "evidence_ids": [
+    "E4"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence confirms the investigator‑initiated trial evaluated safety, efficacy, and immunogenicity of HRXG‑K‑1939 with checkpoint inhibitors in heavily pretreated advanced pancreatic cancer.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Among five patients in that trial, three experienced rapid disease progression following vaccination, while one achieved a partial response and one maintained stable disease, resulting in an objective response rate of 20%.",
+   "type": "fact",
+   "evidence_ids": [
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence exactly matches the claim.",
+   "missing_numbers": [],
+   "citations": [
+    4
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The ability of mRNA vaccines to induce sustained immune activity and significant T cell responses suggests that they may open new avenues for pancreatic ductal adenocarcinoma treatment.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "Evidence states sustained immune activity, significant T‑cell response, and mentions opening new avenues for PDAC.",
+   "missing_numbers": [],
+   "citations": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Among five patients, three experienced rapid disease progression following vaccination, while one achieved a partial response and one maintained stable disease.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E4",
+    "E5"
+   ],
+   "verdict": "SUPPORTED",
+   "reason": "The evidence directly states that among five patients, three had rapid disease progression, one had a partial response, and one had stable disease, matching the claim.",
+   "missing_numbers": [],
+   "original": {
+    "text": "Mixed clinical outcomes, including rapid disease progression in some heavily pretreated patients alongside partial responses and stable disease in others, suggest that efficacy may vary depending on patient characteristics and treatment history.",
+    "verdict": "PARTIALLY_SUPPORTED",
+    "reason": "Evidence shows mixed outcomes but does not explicitly link efficacy variation to patient characteristics or treatment history."
+   },
+   "citations": [
+    4
+   ]
+  }
+ ],
+ "removed_claims": [
+  {
+   "id": "C8",
+   "text": "The findings suggest that combining mRNA vaccines with immune checkpoint inhibitors and targeting antigen-presenting cells are viable strategies for further exploration in cancer treatment.",
+   "type": "interpretation",
+   "evidence_ids": [
+    "E3",
+    "E4"
+   ],
+   "verdict": "PARTIALLY_SUPPORTED",
+   "reason": "Evidence describes mRNA vaccine activity in APCs and a trial combining it with ICI, but does not explicitly claim these are viable strategies for further exploration.",
+   "missing_numbers": [],
+   "original": {
+    "text": "The findings suggest that combining mRNA vaccines with immune checkpoint inhibitors and targeting antigen-presenting cells are viable strategies for further exploration in cancer treatment.",
+    "verdict": "PARTIALLY_SUPPORTED",
+    "reason": "Evidence describes mRNA vaccine activity in APCs and a trial combining it with ICI, but does not explicitly claim these are viable strategies for further exploration."
+   }
+  }
+ ],
+ "gaps": [],
+ "references": [
+  {
+   "n": 1,
+   "sid": "S1",
+   "title": "Revolutionizing Pancreatic Cancer With Personalized mRNA Vaccines",
+   "authors": [
+    "Lindsey Nolen"
+   ],
+   "year": 2025,
+   "url": "https://doi.org/10.1097/01.cot.0000000000000104",
+   "doi": "10.1097/01.cot.0000000000000104",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 2,
+   "sid": "S2",
+   "title": "A personalized mRNA vaccine has exhibited potential in the treatment of pancreatic cancer",
+   "authors": [
+    "Ning Kang",
+    "Si Zhang",
+    "Yuzhuo Z. Wang"
+   ],
+   "year": 2023,
+   "url": "https://doi.org/10.1007/s44178-023-00042-z",
+   "doi": "10.1007/s44178-023-00042-z",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 3,
+   "sid": "S8",
+   "title": "mRNA vaccine for cancer immunotherapy",
+   "authors": [
+    "Lei Miao",
+    "Yu Zhang",
+    "Leaf Huang"
+   ],
+   "year": 2021,
+   "url": "https://doi.org/10.1186/s12943-021-01335-5",
+   "doi": "10.1186/s12943-021-01335-5",
+   "provider": "OpenAlex"
+  },
+  {
+   "n": 4,
+   "sid": "S11",
+   "title": "A pilot study of a personalized cancer vaccine in combination with immune checkpoint inhibitor in advanced pancreatic cancer.",
+   "authors": [
+    "Fang Wang",
+    "Wenwen Zhang",
+    "Zhuochao Zhang",
+    "Gong Zhang",
+    "Cheng Liao",
+    "余秋琼"
+   ],
+   "year": 2026,
+   "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e16434",
+   "doi": "10.1200/jco.2026.44.16_suppl.e16434",
+   "provider": "OpenAlex"
+  }
+ ],
+ "metrics": {
+  "sources_read": 14,
+  "quotes_confirmed": 5,
+  "quotes_rejected": 0,
+  "draft_claims": 8,
+  "draft_supported": 6,
+  "draft_partial": 2,
+  "draft_unsupported": 0,
+  "not_checked": 0,
+  "repaired": 1,
+  "removed": 1,
+  "final_claims": 7,
+  "seconds": 25.6
+ },
+ "markdown": "# Do mRNA vaccines show promise against pancreatic cancer?\n\n## Key findings\n- Early findings from a trial published in Nature reveal that the vaccine induced sustained immune activity and correlated with delayed recurrence in some patients. [1] *(fact, supported)*\n- Initial results from a Phase 1 clinical trial indicated a significant T cell response in half of the subjects. [2] *(fact, supported)*\n- During vaccination, naked or vehicle loaded mRNA vaccines efficiently express tumor antigens in antigen-presenting cells, facilitate antigen-presenting cell activation, and stimulate innate and adaptive immunity. [3] *(fact, supported)*\n- An investigator-evaluated trial tested the safety, efficacy, and immunogenicity of HRXG-K-1939 combined with immune checkpoint inhibitors in patients with heavily pretreated advanced pancreatic cancer. [4] *(fact, supported)*\n- Among five patients in that trial, three experienced rapid disease progression following vaccination, while one achieved a partial response and one maintained stable disease, resulting in an objective response rate of 20%. [4] *(fact, supported)*\n\n## Analysis\n- The ability of mRNA vaccines to induce sustained immune activity and significant T cell responses suggests that they may open new avenues for pancreatic ductal adenocarcinoma treatment. [1][2][3] *(interpretation, supported)*\n- Among five patients, three experienced rapid disease progression following vaccination, while one achieved a partial response and one maintained stable disease. [4] *(interpretation, supported)*\n\n## References\n[1] Lindsey Nolen (2025). Revolutionizing Pancreatic Cancer With Personalized mRNA Vaccines. https://doi.org/10.1097/01.cot.0000000000000104\n[2] Ning Kang, Si Zhang, Yuzhuo Z. Wang (2023). A personalized mRNA vaccine has exhibited potential in the treatment of pancreatic cancer. https://doi.org/10.1007/s44178-023-00042-z\n[3] Lei Miao, Yu Zhang, Leaf Huang (2021). mRNA vaccine for cancer immunotherapy. https://doi.org/10.1186/s12943-021-01335-5\n[4] Fang Wang, Wenwen Zhang, Zhuochao Zhang (2026). A pilot study of a personalized cancer vaccine in combination with immune checkpoint inhibitor in advanced pancreatic cancer.. https://doi.org/10.1200/jco.2026.44.16_suppl.e16434\n\n_Based on abstracts only. Automated verdicts can be wrong; check the sources._"
+}

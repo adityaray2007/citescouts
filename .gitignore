@@ -14,3 +14,21 @@ __pycache__/
 .venv/
 env/
 .DS_Store
+
+# Secrets
+.env
+.env.*
+
+# Engine runtime data
+.cache/
+/runs/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Vercel
+.vercel
+
+# Local editor settings
+.claude/

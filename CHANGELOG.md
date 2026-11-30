@@ -4,6 +4,17 @@ All notable technical evolutions, prompt iterations, and milestone achievements 
 
 ---
 
+### [Unreleased] — 2026-11-29
+#### Changed
+- Replaced the scripted Streamlit prototype with a real engine (Gemini, Groq, OpenAlex, arXiv, Crossref)
+  and a React interface. The Milestone 2 figures below came from the scripted prototype, not from model runs.
+
+#### Added
+- Quote existence check, number check, independent claim audit, repair step and citation checker.
+- Offline tests, benchmark scripts and measured results in `evaluation/`.
+
+---
+
 ### [Milestone 2] — 2026-11-22
 
 #### Added
