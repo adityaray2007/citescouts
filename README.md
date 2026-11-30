@@ -22,7 +22,7 @@
 * **Aayushman Mathpati** (`S24CSEU1033`) — *Verification Logic & NLI Entailment*: Implemented claim atomization logic, entailment classification rubric, and hallucination calculation. (20%)
 * **Shantanu Kumar** (`S24CSEU1041`) — *Benchmarking & Testing*: Formulated the 12-case test suite (7 normal, 3 edge, 2 invalid), edge-case validation, and prompt iteration logs. (20%)
 
----
+---           
 
 ## What CiteScout does
 
